@@ -1,50 +1,199 @@
-# Welcome to your Expo app 👋
+# 🧴 SkinSmart - AI-Powered Skincare Routine Generator
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+A Snapchat-style mobile app that helps users build personalized, affordable skincare routines using AI recommendations based on skin concerns, budget, and face analysis.
 
-## Get started
+## ✨ Features
 
-1. Install dependencies
+- **Snapchat-style Camera Interface** - Opens directly to camera for instant skin analysis
+- **AI-Powered Recommendations** - Personalized skincare routines based on symptoms and budget
+- **Affiliate Marketing Integration** - Product recommendations with affiliate links
+- **Dark Theme UI** - Rich black background with purple highlights
+- **Haptic Feedback** - Smooth, responsive interactions
+- **No Sign-up Required** - Instant access to skincare recommendations
 
+## 🎯 Target Audience
+
+- Ages 13–28 (Gen Z and young millennials)
+- Struggling with acne, breakouts, texture, oiliness, dryness, dark spots
+- Beauty/self-care aware, active on TikTok/Instagram
+- Wants instant, trusted skincare help without dermatologist visits
+
+## 🚀 Quick Start
+
+### Prerequisites
+
+- Node.js (v18 or higher)
+- npm or yarn
+- Expo CLI (`npm install -g @expo/cli`)
+- iOS Simulator (for iOS) or Android Emulator (for Android)
+
+### Installation
+
+1. **Clone the repository**
+   ```bash
+   git clone <repository-url>
+   cd SkinSmart
+   ```
+
+2. **Install dependencies**
    ```bash
    npm install
    ```
 
-2. Start the app
-
+3. **Start the development server**
    ```bash
-   npx expo start
+   npm start
    ```
 
-In the output, you'll find options to open the app in a
+4. **Run on device/simulator**
+   - Press `i` for iOS Simulator
+   - Press `a` for Android Emulator
+   - Scan QR code with Expo Go app on your phone
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+## 📱 App Flow
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+1. **Camera Screen** - Snapchat-style interface opens immediately
+2. **Photo Capture** - Take 3 photos (forehead, side profile, breakouts)
+3. **Symptom Selection** - Choose skin concerns with pill-style buttons
+4. **Budget Input** - Select budget range ($10-$50, $50-$100, $100+)
+5. **AI Analysis** - Get personalized morning & evening routines
+6. **Results** - View products with affiliate links, save/share routines
 
-## Get a fresh project
+## 🛠 Tech Stack
 
-When you're ready, run:
+- **Frontend**: React Native (Expo)
+- **Navigation**: Expo Router
+- **AI Integration**: OpenRouter API (Claude 3.5 Sonnet)
+- **Styling**: React Native StyleSheet
+- **Icons**: Expo Vector Icons (Ionicons)
+- **Haptics**: Expo Haptics
+- **Camera**: Expo Camera (planned)
 
-```bash
-npm run reset-project
+## 🎨 Design System
+
+- **Colors**: Dark theme with purple (#8B5CF6) accents
+- **Typography**: Inter/SF Pro Text
+- **Spacing**: 12-16px minimum between elements
+- **Animations**: Subtle fades and slide-ins
+- **Haptics**: Enabled for all interactions
+
+## 💰 Monetization
+
+- **Affiliate Marketing**: Amazon, Ulta, Rakuten affiliate programs
+- **Product Recommendations**: Each product includes affiliate link
+- **Revenue**: Generated from product clicks/purchases
+
+## 🔧 Configuration
+
+### Environment Variables
+
+Create a `.env` file in the root directory:
+
+```env
+OPENROUTER_API_KEY=your_openrouter_api_key_here
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+### OpenRouter API Setup
 
-## Learn more
+1. Sign up at [OpenRouter](https://openrouter.ai/)
+2. Get your API key
+3. Add to environment variables
+4. Update `services/ai.ts` to use real API calls
 
-To learn more about developing your project with Expo, look at the following resources:
+## 📁 Project Structure
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+```
+SkinSmart/
+├── app/                    # Expo Router screens
+│   ├── (tabs)/            # Tab navigation
+│   │   ├── index.tsx      # Camera screen (main)
+│   │   └── _layout.tsx    # Tab layout
+│   ├── symptoms.tsx       # Symptom selection
+│   └── results.tsx        # AI recommendations
+├── components/            # Reusable components
+├── services/              # Business logic
+│   └── ai.ts             # AI service
+├── constants/             # App constants
+│   └── Colors.ts         # Color scheme
+└── hooks/                # Custom hooks
+```
 
-## Join the community
+## 🚧 MVP Status
 
-Join our community of developers creating universal apps.
+### ✅ Completed
+- [x] Snapchat-style camera interface
+- [x] Symptom selection with pill buttons
+- [x] Budget input
+- [x] AI service with mock data
+- [x] Results screen with product cards
+- [x] Affiliate link integration
+- [x] Dark theme UI
+- [x] Haptic feedback
+- [x] Navigation flow
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+### 🔄 In Progress
+- [ ] Real camera integration
+- [ ] OpenRouter API integration
+- [ ] Image analysis
+- [ ] Routine saving
+- [ ] Sharing functionality
+
+### 📋 Planned
+- [ ] User accounts
+- [ ] Progress tracking
+- [ ] Dermatologist chat bot
+- [ ] Product reviews
+- [ ] Routine history
+
+## 🧪 Testing
+
+### Manual Testing Flow
+
+1. **Camera Screen**
+   - Tap capture button 3 times
+   - Verify haptic feedback
+   - Check progress dots update
+
+2. **Symptoms Screen**
+   - Select multiple symptoms
+   - Choose budget range
+   - Verify "Generate Routine" button enables
+
+3. **Results Screen**
+   - Check loading state
+   - Verify product cards display
+   - Test affiliate link buttons
+   - Test save/share buttons
+
+## 📊 Success Metrics
+
+- Time-to-first-result (<60 seconds)
+- Daily scans completed
+- Product link click-through rate
+- Number of saved routines
+- AI chat usage
+- Referral/sharing rate
+
+## 🤝 Contributing
+
+1. Fork the repository
+2. Create a feature branch
+3. Make your changes
+4. Test thoroughly
+5. Submit a pull request
+
+## 📄 License
+
+This project is licensed under the MIT License.
+
+## ⚠️ Disclaimer
+
+This app provides skincare recommendations for informational purposes only. It is not a substitute for professional medical advice. For serious skin conditions, consult a licensed dermatologist.
+
+## 🆘 Support
+
+For support, email support@skinsmart.app or create an issue in this repository.
+
+---
+
+**Built with ❤️ for the skincare community**
