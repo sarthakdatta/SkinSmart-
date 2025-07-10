@@ -1,0 +1,2182 @@
+{
+  "cleansers": [
+    {
+      "id": "cerave_foaming",
+      "name": "CeraVe Foaming Facial Cleanser",
+      "price": "$15.99",
+      "description": "Gentle foaming cleanser that removes excess oil and impurities while strengthening the skin barrier with ceramides. Helps reduce oiliness and prevents breakouts without stripping sensitive skin.",
+      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "category": "Cleanser",
+      "image": "🧴",
+      "ingredients": [
+        "Ceramides",
+        "Hyaluronic Acid",
+        "Niacinamide"
+      ],
+      "usage": "Use morning and evening, massage gently and rinse thoroughly",
+      "brand": "CeraVe",
+      "priceRange": "mid"
+    },
+    {
+      "id": "la_roche_posay_toleriane",
+      "name": "La Roche-Posay Toleriane Cleanser",
+      "price": "$19.99",
+      "description": "Soothing moisturizer specifically formulated for sensitive skin and rosacea. Calms redness and irritation while strengthening the skin barrier to prevent further sensitivity.",
+      "affiliateLink": "https://amazon.com/dp/B01N5IB20Q",
+      "category": "Cleanser",
+      "image": "🧴",
+      "ingredients": [
+        "Ceramide-3",
+        "Niacinamide",
+        "Glycerin"
+      ],
+      "usage": "Use morning and evening, avoid eye area",
+      "brand": "La Roche-Posay",
+      "priceRange": "mid"
+    },
+    {
+      "id": "fresh_soy_cleanser",
+      "name": "Fresh Soy Face Cleanser",
+      "price": "$38.00",
+      "description": "Gentle gel cleanser that brightens dull skin and evens skin tone with soy proteins and cucumber. Provides antioxidant protection while maintaining skin's natural moisture balance.",
+      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "category": "Cleanser",
+      "image": "🧴",
+      "ingredients": [
+        "Soy Proteins",
+        "Cucumber Extract",
+        "Rosewater"
+      ],
+      "usage": "Use morning and evening, leaves skin soft and balanced",
+      "brand": "Fresh",
+      "priceRange": "premium"
+    },
+    {
+      "id": "glossier_milky_jelly",
+      "name": "Glossier Milky Jelly Cleanser",
+      "price": "$18.00",
+      "description": "Gentle cream-to-foam cleanser that removes makeup and impurities without irritating sensitive skin. Soothes redness and maintains skin's natural pH balance.",
+      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "category": "Cleanser",
+      "image": "🧴",
+      "ingredients": [
+        "Rosewater",
+        "Glycerin",
+        "Allantoin"
+      ],
+      "usage": "Use morning and evening, gentle massage",
+      "brand": "Glossier",
+      "priceRange": "mid"
+    },
+    {
+      "id": "paulas_choice_earth_sourced",
+      "name": "Paula's Choice Earth Sourced Cleanser",
+      "price": "$22.00",
+      "description": "Natural cleanser with antioxidants that protect against environmental damage and free radicals. Helps repair sun damage and prevents premature aging while gently cleansing.",
+      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "category": "Cleanser",
+      "image": "🧴",
+      "ingredients": [
+        "Aloe Vera",
+        "Green Tea",
+        "Chamomile"
+      ],
+      "usage": "Use morning and evening, gentle circular motions",
+      "brand": "Paula's Choice",
+      "priceRange": "mid"
+    },
+    {
+      "id": "tatcha_pure_one_step",
+      "name": "Tatcha Pure One Step Camellia Cleansing Oil",
+      "price": "$48.00",
+      "description": "Gentle oil cleanser that dissolves makeup and impurities while nourishing dry skin. Helps reduce enlarged pores and improves skin texture without stripping natural oils.",
+      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "category": "Cleanser",
+      "image": "🧴",
+      "ingredients": [
+        "Camellia Oil",
+        "Rice Bran Oil",
+        "Green Tea"
+      ],
+      "usage": "Use as first step in double cleansing",
+      "brand": "Tatcha",
+      "priceRange": "premium"
+    },
+    {
+      "id": "innisfree_green_tea",
+      "name": "Innisfree Green Tea Foam Cleanser",
+      "price": "$12.00",
+      "description": "Hydrating cream with green tea that provides antioxidant protection and brightens dull skin. Helps reduce environmental damage while improving skin texture.",
+      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "category": "Cleanser",
+      "image": "🧴",
+      "ingredients": [
+        "Green Tea Extract",
+        "Glycerin",
+        "Betaine"
+      ],
+      "usage": "Use morning and evening, creates rich foam",
+      "brand": "Innisfree",
+      "priceRange": "budget"
+    },
+    {
+      "id": "cosrx_low_ph",
+      "name": "COSRX Low pH Good Morning Gel Cleanser",
+      "price": "$11.00",
+      "description": "Low pH cleanser that maintains skin's natural acidity to prevent acne and breakouts. Tea tree oil helps reduce inflammation and kill acne-causing bacteria.",
+      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "category": "Cleanser",
+      "image": "🧴",
+      "ingredients": [
+        "Tea Tree Oil",
+        "BHA",
+        "Betaine Salicylate"
+      ],
+      "usage": "Use morning and evening, gentle massage",
+      "brand": "COSRX",
+      "priceRange": "budget"
+    },
+    {
+      "id": "krave_matcha_hemp",
+      "name": "Krave Beauty Matcha Hemp Hydrating Cleanser",
+      "price": "$16.00",
+      "description": "Hydrating cleanser that soothes sensitive skin and reduces redness. Hemp seed oil provides essential fatty acids to repair the skin barrier and reduce inflammation.",
+      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "category": "Cleanser",
+      "image": "🧴",
+      "ingredients": [
+        "Matcha",
+        "Hemp Seed Oil",
+        "Glycerin"
+      ],
+      "usage": "Use morning and evening, gentle massage",
+      "brand": "Krave Beauty",
+      "priceRange": "mid"
+    },
+    {
+      "id": "youth_to_people_superfood",
+      "name": "Youth To The People Superfood Cleanser",
+      "price": "$36.00",
+      "description": "Broad-spectrum sunscreen that protects against sun damage and environmental damage. Superfood ingredients provide antioxidant protection.",
+      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "category": "Cleanser",
+      "image": "🧴",
+      "ingredients": [
+        "Kale",
+        "Spinach",
+        "Green Tea"
+      ],
+      "usage": "Use morning and evening, gentle massage",
+      "brand": "Youth To The People",
+      "priceRange": "premium"
+    },
+    {
+      "id": "drunk_elephant_beste",
+      "name": "Drunk Elephant Beste No. 9 Jelly Cleanser",
+      "price": "$32.00",
+      "description": "Gentle jelly cleanser that removes makeup and impurities without disrupting the skin barrier. Coconut oil provides hydration for dry skin while maintaining skin's natural balance.",
+      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "category": "Cleanser",
+      "image": "🧴",
+      "ingredients": [
+        "Coconut Oil",
+        "Glycerin",
+        "Cucumber Extract"
+      ],
+      "usage": "Use morning and evening, gentle massage",
+      "brand": "Drunk Elephant",
+      "priceRange": "premium"
+    },
+    {
+      "id": "sunday_riley_ceramic_slip",
+      "name": "Sunday Riley Ceramic Slip Cleanser",
+      "price": "$35.00",
+      "description": "Gentle clay cleanser that purifies pores and reduces oiliness without over-drying. French green clay absorbs excess oil and helps prevent acne breakouts.",
+      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "category": "Cleanser",
+      "image": "🧴",
+      "ingredients": [
+        "French Green Clay",
+        "Rice Bran Oil",
+        "Aloe Vera"
+      ],
+      "usage": "Use morning and evening, gentle massage",
+      "brand": "Sunday Riley",
+      "priceRange": "premium"
+    },
+    {
+      "id": "farmacy_green_clean",
+      "name": "Farmacy Green Clean Makeup Removing Cleansing Balm",
+      "price": "$34.00",
+      "description": "Melting cleansing balm that gently removes makeup and sunscreen while providing antioxidant protection. Green tea helps reduce inflammation and brighten skin tone.",
+      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "category": "Cleanser",
+      "image": "🧴",
+      "ingredients": [
+        "Green Tea",
+        "Sunflower Oil",
+        "Ginger Root Oil"
+      ],
+      "usage": "Use as first step in double cleansing",
+      "brand": "Farmacy",
+      "priceRange": "premium"
+    },
+    {
+      "id": "banila_co_clean_it_zero",
+      "name": "Banila Co Clean It Zero Cleansing Balm",
+      "price": "$18.00",
+      "description": "Popular Korean cleansing balm that melts away makeup and impurities. Gentle formula suitable for sensitive skin and helps prevent clogged pores and breakouts.",
+      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "category": "Cleanser",
+      "image": "🧴",
+      "ingredients": [
+        "Mineral Oil",
+        "Polyethylene",
+        "Ethylhexyl Palmitate"
+      ],
+      "usage": "Use as first step in double cleansing",
+      "brand": "Banila Co",
+      "priceRange": "mid"
+    },
+    {
+      "id": "simple_kind_to_skin",
+      "name": "Simple Kind To Skin Moisturizing Facial Wash",
+      "price": "$8.99",
+      "description": "Gentle cleanser specifically formulated for sensitive skin and eczema. Hypoallergenic formula soothes irritation and redness while maintaining skin's natural moisture.",
+      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "category": "Cleanser",
+      "image": "🧴",
+      "ingredients": [
+        "Glycerin",
+        "Panthenol",
+        "Allantoin"
+      ],
+      "usage": "Use morning and evening, gentle massage",
+      "brand": "Simple",
+      "priceRange": "budget"
+    },
+    {
+      "id": "aveeno_calm_restore",
+      "name": "Aveeno Calm + Restore Nourishing Oat Cleanser",
+      "price": "$11.99",
+      "description": "Soothing moisturizer with oat and feverfew that calms sensitive skin and reduces redness. Oat helps repair the skin barrier and reduce itchiness.",
+      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "category": "Cleanser",
+      "image": "🧴",
+      "ingredients": [
+        "Oat",
+        "Feverfew",
+        "Glycerin"
+      ],
+      "usage": "Use morning and evening, gentle massage",
+      "brand": "Aveeno",
+      "priceRange": "budget"
+    },
+    {
+      "id": "vanicream_gentle",
+      "name": "Vanicream Gentle Facial Cleanser",
+      "price": "$9.99",
+      "description": "Hypoallergenic cleanser designed for sensitive skin and rosacea. Free from common irritants, it soothes redness and inflammation while gently cleansing.",
+      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "category": "Cleanser",
+      "image": "🧴",
+      "ingredients": [
+        "Glycerin",
+        "Sodium Chloride",
+        "Purified Water"
+      ],
+      "usage": "Use morning and evening, gentle massage",
+      "brand": "Vanicream",
+      "priceRange": "budget"
+    },
+    {
+      "id": "cetaphil_gentle",
+      "name": "Cetaphil Gentle Skin Cleanser",
+      "price": "$12.99",
+      "description": "Classic gentle cleanser that maintains skin's natural pH balance. Suitable for all skin types, especially sensitive skin, and helps prevent irritation and redness.",
+      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "category": "Cleanser",
+      "image": "🧴",
+      "ingredients": [
+        "Glycerin",
+        "Cetyl Alcohol",
+        "Stearic Acid"
+      ],
+      "usage": "Use morning and evening, gentle massage",
+      "brand": "Cetaphil",
+      "priceRange": "budget"
+    },
+    {
+      "id": "neutrogena_ultra_gentle",
+      "name": "Neutrogena Ultra Gentle Daily Cleanser",
+      "price": "$13.99",
+      "description": "Gentle daily cleanser that removes impurities without irritating sensitive skin. Dermatologist-recommended formula helps reduce redness and maintain skin's natural barrier.",
+      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "category": "Cleanser",
+      "image": "🧴",
+      "ingredients": [
+        "Glycerin",
+        "Cocamidopropyl Betaine",
+        "Sodium Chloride"
+      ],
+      "usage": "Use morning and evening, gentle massage",
+      "brand": "Neutrogena",
+      "priceRange": "budget"
+    },
+    {
+      "id": "bioderma_sensibio",
+      "name": "Bioderma Sensibio H2O Micellar Water",
+      "price": "$16.99",
+      "description": "Soothing sunscreen that protects against sun damage while calming sensitive skin. Specifically formulated for rosacea and redness-prone skin.",
+      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "category": "Cleanser",
+      "image": "🧴",
+      "ingredients": [
+        "Cucumber Fruit Extract",
+        "Glycerin",
+        "Purified Water"
+      ],
+      "usage": "Use with cotton pad, no rinsing needed",
+      "brand": "Bioderma",
+      "priceRange": "mid"
+    }
+  ],
+  "serums": [
+    {
+      "id": "ordinary_niacinamide",
+      "name": "The Ordinary Niacinamide 10%",
+      "price": "$12.90",
+      "description": "Targets acne and breakouts by regulating sebum production and reducing inflammation. Helps minimize enlarged pores and brightens dark spots while improving overall skin texture.",
+      "affiliateLink": "https://amazon.com/dp/B06VSJ5C6F",
+      "category": "Serum",
+      "image": "💧",
+      "ingredients": [
+        "Niacinamide",
+        "Zinc PCA"
+      ],
+      "usage": "Apply after cleansing, before moisturizer",
+      "brand": "The Ordinary",
+      "priceRange": "budget"
+    },
+    {
+      "id": "drunk_elephant_vitamin_c",
+      "name": "Drunk Elephant C-Firma Vitamin C Serum",
+      "price": "$78.00",
+      "description": "Brightens dull skin and fades dark spots with 15% L-ascorbic acid. Protects against environmental damage and sun damage while improving skin texture and reducing fine lines.",
+      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "category": "Serum",
+      "image": "🍊",
+      "ingredients": [
+        "L-Ascorbic Acid",
+        "Ferulic Acid",
+        "Vitamin E"
+      ],
+      "usage": "Apply in morning after cleansing, before sunscreen",
+      "brand": "Drunk Elephant",
+      "priceRange": "premium"
+    },
+    {
+      "id": "ordinary_hyaluronic_acid",
+      "name": "The Ordinary Hyaluronic Acid 2% + B5",
+      "price": "$7.80",
+      "description": "Intensely hydrates dry and dehydrated skin by attracting and retaining moisture. Plumps fine lines and improves skin texture while strengthening the skin barrier.",
+      "affiliateLink": "https://amazon.com/dp/B06VSJ5C6F",
+      "category": "Serum",
+      "image": "💧",
+      "ingredients": [
+        "Hyaluronic Acid",
+        "Vitamin B5"
+      ],
+      "usage": "Apply after cleansing, before moisturizer",
+      "brand": "The Ordinary",
+      "priceRange": "budget"
+    },
+    {
+      "id": "ordinary_alpha_arbutin",
+      "name": "The Ordinary Alpha Arbutin 2% + HA",
+      "price": "$9.00",
+      "description": "Targets hyperpigmentation and dark spots by inhibiting melanin production. Brightens uneven skin tone and reduces the appearance of age spots and sun damage.",
+      "affiliateLink": "https://amazon.com/dp/B06VSJ5C6F",
+      "category": "Serum",
+      "image": "💧",
+      "ingredients": [
+        "Alpha Arbutin",
+        "Hyaluronic Acid"
+      ],
+      "usage": "Apply after cleansing, before moisturizer",
+      "brand": "The Ordinary",
+      "priceRange": "budget"
+    },
+    {
+      "id": "ordinary_azelaic_acid",
+      "name": "The Ordinary Azelaic Acid Suspension 10%",
+      "price": "$10.00",
+      "description": "Reduces acne breakouts and inflammation while brightening dark spots and improving skin texture. Helps with rosacea and reduces redness and uneven skin tone.",
+      "affiliateLink": "https://amazon.com/dp/B06VSJ5C6F",
+      "category": "Serum",
+      "image": "💧",
+      "ingredients": [
+        "Azelaic Acid",
+        "Dimethicone"
+      ],
+      "usage": "Apply after cleansing, before moisturizer",
+      "brand": "The Ordinary",
+      "priceRange": "budget"
+    },
+    {
+      "id": "ordinary_peptide",
+      "name": "The Ordinary Buffet + Copper Peptides 1%",
+      "price": "$18.80",
+      "description": "Anti-aging serum that reduces fine lines and wrinkles while improving skin firmness. Copper peptides help repair damaged skin and improve overall skin texture and tone.",
+      "affiliateLink": "https://amazon.com/dp/B06VSJ5C6F",
+      "category": "Serum",
+      "image": "💧",
+      "ingredients": [
+        "Copper Peptides",
+        "Amino Acids",
+        "Hyaluronic Acid"
+      ],
+      "usage": "Apply after cleansing, before moisturizer",
+      "brand": "The Ordinary",
+      "priceRange": "mid"
+    },
+    {
+      "id": "skinceuticals_ce_ferulic",
+      "name": "SkinCeuticals C E Ferulic",
+      "price": "$169.00",
+      "description": "Professional-grade vitamin C serum that brightens dull skin and fades dark spots. Protects against environmental damage and sun damage while reducing fine lines and improving skin texture.",
+      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "category": "Serum",
+      "image": "🍊",
+      "ingredients": [
+        "L-Ascorbic Acid",
+        "Ferulic Acid",
+        "Vitamin E"
+      ],
+      "usage": "Apply in morning after cleansing, before sunscreen",
+      "brand": "SkinCeuticals",
+      "priceRange": "premium"
+    },
+    {
+      "id": "skinceuticals_phyto_corrective",
+      "name": "SkinCeuticals Phyto Corrective Gel",
+      "price": "$89.00",
+      "description": "Soothing serum that calms sensitive skin and reduces redness and inflammation. Helps with rosacea and post-procedure irritation while improving skin's overall appearance.",
+      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "category": "Serum",
+      "image": "💧",
+      "ingredients": [
+        "Cucumber",
+        "Thyme",
+        "Olive Leaf Extract"
+      ],
+      "usage": "Apply after cleansing, before moisturizer",
+      "brand": "SkinCeuticals",
+      "priceRange": "premium"
+    },
+    {
+      "id": "paulas_choice_bha",
+      "name": "Paula's Choice 2% BHA Liquid Exfoliant",
+      "price": "$32.00",
+      "description": "Gentle exfoliating serum that unclogs pores and reduces blackheads and whiteheads. Salicylic acid penetrates deep into pores to prevent acne breakouts and improve skin texture.",
+      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "category": "Serum",
+      "image": "💧",
+      "ingredients": [
+        "Salicylic Acid",
+        "Methylpropanediol",
+        "Betaine Salicylate"
+      ],
+      "usage": "Apply after cleansing, before moisturizer",
+      "brand": "Paula's Choice",
+      "priceRange": "mid"
+    },
+    {
+      "id": "paulas_choice_niacinamide",
+      "name": "Paula's Choice 10% Niacinamide Booster",
+      "price": "$44.00",
+      "description": "Concentrated niacinamide serum that reduces acne breakouts and regulates oil production. Minimizes enlarged pores and brightens dark spots while improving skin texture.",
+      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "category": "Serum",
+      "image": "💧",
+      "ingredients": [
+        "Niacinamide",
+        "Hyaluronic Acid",
+        "Vitamin C"
+      ],
+      "usage": "Apply after cleansing, before moisturizer",
+      "brand": "Paula's Choice",
+      "priceRange": "mid"
+    },
+    {
+      "id": "glossier_super_bounce",
+      "name": "Glossier Super Bounce Hyaluronic Acid + Vitamin B5",
+      "price": "$28.00",
+      "description": "Hydrating serum that plumps dry and dehydrated skin with hyaluronic acid. Vitamin B5 helps repair the skin barrier and reduce fine lines while improving skin texture.",
+      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "category": "Serum",
+      "image": "💧",
+      "ingredients": [
+        "Hyaluronic Acid",
+        "Vitamin B5"
+      ],
+      "usage": "Apply after cleansing, before moisturizer",
+      "brand": "Glossier",
+      "priceRange": "mid"
+    },
+    {
+      "id": "glossier_super_glow",
+      "name": "Glossier Super Glow Vitamin C + Magnesium",
+      "price": "$28.00",
+      "description": "Brightening vitamin C serum that fades dark spots and evens skin tone. Magnesium ascorbyl phosphate is gentle on sensitive skin while providing antioxidant protection.",
+      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "category": "Serum",
+      "image": "🍊",
+      "ingredients": [
+        "Magnesium Ascorbyl Phosphate",
+        "Magnesium"
+      ],
+      "usage": "Apply in morning after cleansing, before sunscreen",
+      "brand": "Glossier",
+      "priceRange": "mid"
+    },
+    {
+      "id": "tatcha_violet_c",
+      "name": "Tatcha Violet-C Brightening Serum",
+      "price": "$88.00",
+      "description": "Brightening serum that fades dark spots and improves uneven skin tone with vitamin C and AHAs. Japanese beautyberry provides additional antioxidant protection against environmental damage.",
+      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "category": "Serum",
+      "image": "🍊",
+      "ingredients": [
+        "Ascorbic Acid",
+        "Alpha Hydroxy Acids",
+        "Japanese Beautyberry"
+      ],
+      "usage": "Apply in morning after cleansing, before sunscreen",
+      "brand": "Tatcha",
+      "priceRange": "premium"
+    },
+    {
+      "id": "sunday_riley_good_genes",
+      "name": "Sunday Riley Good Genes All-In-One Lactic Acid Treatment",
+      "price": "$122.00",
+      "description": "Exfoliating and brightening serum that improves skin texture and reduces fine lines. Lactic acid gently exfoliates while licorice brightens dark spots and evens skin tone.",
+      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "category": "Serum",
+      "image": "💧",
+      "ingredients": [
+        "Lactic Acid",
+        "Licorice",
+        "Lemongrass"
+      ],
+      "usage": "Apply after cleansing, before moisturizer",
+      "brand": "Sunday Riley",
+      "priceRange": "premium"
+    },
+    {
+      "id": "sunday_riley_ceo",
+      "name": "Sunday Riley C.E.O. 15% Vitamin C Brightening Serum",
+      "price": "$85.00",
+      "description": "Brightening vitamin C serum that fades dark spots and improves uneven skin tone. THD ascorbate is stable and gentle while providing powerful antioxidant protection.",
+      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "category": "Serum",
+      "image": "🍊",
+      "ingredients": [
+        "THD Ascorbate",
+        "Squalane",
+        "Grapefruit Extract"
+      ],
+      "usage": "Apply in morning after cleansing, before sunscreen",
+      "brand": "Sunday Riley",
+      "priceRange": "premium"
+    },
+    {
+      "id": "drunk_elephant_b_hydra",
+      "name": "Drunk Elephant B-Hydra Intensive Hydration Serum",
+      "price": "$48.00",
+      "description": "Intensive hydration serum that plumps dry and dehydrated skin. Vitamin B5 and pineapple ceramide help repair the skin barrier and reduce fine lines.",
+      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "category": "Serum",
+      "image": "💧",
+      "ingredients": [
+        "Vitamin B5",
+        "Sodium Hyaluronate",
+        "Pineapple Ceramide"
+      ],
+      "usage": "Apply after cleansing, before moisturizer",
+      "brand": "Drunk Elephant",
+      "priceRange": "premium"
+    },
+    {
+      "id": "drunk_elephant_tlc",
+      "name": "Drunk Elephant T.L.C. Framboos Glycolic Night Serum",
+      "price": "$90.00",
+      "description": "Exfoliating night serum that improves skin texture and reduces fine lines. Glycolic acid gently exfoliates while salicylic acid unclogs pores and prevents breakouts.",
+      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "category": "Serum",
+      "image": "💧",
+      "ingredients": [
+        "Glycolic Acid",
+        "Salicylic Acid",
+        "Lactic Acid"
+      ],
+      "usage": "Apply in evening after cleansing, before moisturizer",
+      "brand": "Drunk Elephant",
+      "priceRange": "premium"
+    },
+    {
+      "id": "farmacy_honeymoon_glow",
+      "name": "Farmacy Honeymoon Glow AHA Resurfacing Night Serum",
+      "price": "$58.00",
+      "description": "Exfoliating night serum that improves skin texture and reduces fine lines. AHAs and BHA work together to exfoliate and brighten while hyaluronic acid provides hydration.",
+      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "category": "Serum",
+      "image": "💧",
+      "ingredients": [
+        "Alpha Hydroxy Acids",
+        "Beta Hydroxy Acid",
+        "Hyaluronic Acid"
+      ],
+      "usage": "Apply in evening after cleansing, before moisturizer",
+      "brand": "Farmacy",
+      "priceRange": "premium"
+    },
+    {
+      "id": "youth_to_people_adaptogen",
+      "name": "Youth To The People Adaptogen Deep Moisture Cream",
+      "price": "$48.00",
+      "description": "Adaptogen-rich moisturizer that helps skin adapt to stress and environmental damage. Provides long-lasting hydration for dry skin while protecting against free radicals.",
+      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "category": "Serum",
+      "image": "💧",
+      "ingredients": [
+        "Adaptogens",
+        "Hyaluronic Acid",
+        "Squalane"
+      ],
+      "usage": "Apply after cleansing, before moisturizer",
+      "brand": "Youth To The People",
+      "priceRange": "premium"
+    },
+    {
+      "id": "krave_great_barrier_relief",
+      "name": "Krave Beauty Great Barrier Relief",
+      "price": "$28.00",
+      "description": "Barrier-repairing serum that strengthens sensitive skin and reduces redness. Tamanu oil provides anti-inflammatory benefits while niacinamide regulates oil production.",
+      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "category": "Serum",
+      "image": "💧",
+      "ingredients": [
+        "Tamanu Oil",
+        "Niacinamide",
+        "Squalane"
+      ],
+      "usage": "Apply after cleansing, before moisturizer",
+      "brand": "Krave Beauty",
+      "priceRange": "mid"
+    },
+    {
+      "id": "cosrx_snail_mucin",
+      "name": "COSRX Advanced Snail 96 Mucin Power Essence",
+      "price": "$25.00",
+      "description": "Hydrating serum with snail mucin that repairs damaged skin and improves texture. Helps fade scars and dark spots while providing intense hydration for dry skin.",
+      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "category": "Serum",
+      "image": "💧",
+      "ingredients": [
+        "Snail Secretion Filtrate",
+        "Sodium Hyaluronate",
+        "Betaine"
+      ],
+      "usage": "Apply after cleansing, before moisturizer",
+      "brand": "COSRX",
+      "priceRange": "mid"
+    },
+    {
+      "id": "cosrx_propolis",
+      "name": "COSRX Full Fit Propolis Light Ampoule",
+      "price": "$28.00",
+      "description": "Brightening serum with propolis that soothes sensitive skin and reduces inflammation. Honey extract provides antibacterial benefits while brightening dark spots.",
+      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "category": "Serum",
+      "image": "💧",
+      "ingredients": [
+        "Propolis Extract",
+        "Honey Extract",
+        "Betaine"
+      ],
+      "usage": "Apply after cleansing, before moisturizer",
+      "brand": "COSRX",
+      "priceRange": "mid"
+    },
+    {
+      "id": "innisfree_green_tea_seed",
+      "name": "Innisfree Green Tea Seed Serum",
+      "price": "$18.00",
+      "description": "Hydrating serum with green tea seeds that provides antioxidant protection and brightens dull skin. Helps reduce environmental damage while improving skin texture.",
+      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "category": "Serum",
+      "image": "💧",
+      "ingredients": [
+        "Green Tea Seed Oil",
+        "Green Tea Extract",
+        "Hyaluronic Acid"
+      ],
+      "usage": "Apply after cleansing, before moisturizer",
+      "brand": "Innisfree",
+      "priceRange": "budget"
+    },
+    {
+      "id": "cerave_skin_renewing",
+      "name": "CeraVe Skin Renewing Vitamin C Serum",
+      "price": "$19.99",
+      "description": "Night moisturizer with retinol that reduces fine lines and wrinkles while improving skin texture. Ceramides help strengthen the skin barrier and reduce irritation.",
+      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "category": "Serum",
+      "image": "🍊",
+      "ingredients": [
+        "Vitamin C",
+        "Ceramides",
+        "Hyaluronic Acid"
+      ],
+      "usage": "Apply in morning after cleansing, before sunscreen",
+      "brand": "CeraVe",
+      "priceRange": "mid"
+    },
+    {
+      "id": "la_roche_posay_hyalu_b5",
+      "name": "La Roche-Posay Hyalu B5 Pure Hyaluronic Acid Serum",
+      "price": "$29.99",
+      "description": "Hydrating serum that plumps dry and dehydrated skin with hyaluronic acid. Vitamin B5 and madecassoside help repair damaged skin and reduce fine lines.",
+      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "category": "Serum",
+      "image": "💧",
+      "ingredients": [
+        "Hyaluronic Acid",
+        "Vitamin B5",
+        "Madecassoside"
+      ],
+      "usage": "Apply after cleansing, before moisturizer",
+      "brand": "La Roche-Posay",
+      "priceRange": "mid"
+    },
+    {
+      "id": "neutrogena_rapid_wrinkle",
+      "name": "Neutrogena Rapid Wrinkle Repair Regenerating Cream",
+      "price": "$24.99",
+      "description": "Retinol serum that reduces fine lines and wrinkles while improving skin texture. Hyaluronic acid helps minimize irritation while providing anti-aging benefits.",
+      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "category": "Serum",
+      "image": "💧",
+      "ingredients": [
+        "Retinol",
+        "Hyaluronic Acid",
+        "Glucose Complex"
+      ],
+      "usage": "Apply in evening after cleansing, before moisturizer",
+      "brand": "Neutrogena",
+      "priceRange": "mid"
+    }
+  ],
+  "moisturizers": [
+    {
+      "id": "cerave_pm",
+      "name": "CeraVe PM Facial Moisturizer",
+      "price": "$19.99",
+      "description": "Lightweight night moisturizer that strengthens the skin barrier with ceramides. Niacinamide helps reduce redness and regulate oil production while hyaluronic acid provides hydration for dry skin.",
+      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "category": "Moisturizer",
+      "image": "🌙",
+      "ingredients": [
+        "Ceramides",
+        "Niacinamide",
+        "Hyaluronic Acid"
+      ],
+      "usage": "Apply as final step in evening routine",
+      "brand": "CeraVe",
+      "priceRange": "mid"
+    },
+    {
+      "id": "tatcha_dew_cream",
+      "name": "Tatcha The Dewy Skin Cream",
+      "price": "$68.00",
+      "description": "Rich cream that deeply hydrates dry and dehydrated skin with Japanese purple rice. Provides long-lasting moisture and plumps fine lines while improving skin texture and tone.",
+      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "category": "Moisturizer",
+      "image": "💧",
+      "ingredients": [
+        "Purple Rice",
+        "Hyaluronic Acid",
+        "Squalane"
+      ],
+      "usage": "Apply morning and evening after serums",
+      "brand": "Tatcha",
+      "priceRange": "premium"
+    },
+    {
+      "id": "cerave_am",
+      "name": "CeraVe AM Facial Moisturizer with SPF 30",
+      "price": "$16.99",
+      "description": "Morning moisturizer with SPF 30 that protects against sun damage and environmental damage. Ceramides strengthen the skin barrier while niacinamide helps reduce redness and regulate oil production.",
+      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "category": "Moisturizer",
+      "image": "☀️",
+      "ingredients": [
+        "Ceramides",
+        "Niacinamide",
+        "Zinc Oxide"
+      ],
+      "usage": "Apply as final step in morning routine",
+      "brand": "CeraVe",
+      "priceRange": "mid"
+    },
+    {
+      "id": "cerave_daily",
+      "name": "CeraVe Daily Moisturizing Lotion",
+      "price": "$14.99",
+      "description": "Lightweight daily moisturizer that hydrates dry skin and strengthens the skin barrier with ceramides. Hyaluronic acid provides intense hydration while glycerin helps maintain moisture balance.",
+      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "category": "Moisturizer",
+      "image": "💧",
+      "ingredients": [
+        "Ceramides",
+        "Hyaluronic Acid",
+        "Glycerin"
+      ],
+      "usage": "Apply morning and evening after serums",
+      "brand": "CeraVe",
+      "priceRange": "budget"
+    },
+    {
+      "id": "la_roche_posay_double_repair",
+      "name": "La Roche-Posay Double Repair Face Moisturizer",
+      "price": "$19.99",
+      "description": "Barrier-repairing moisturizer that strengthens sensitive skin and reduces redness. Ceramides and niacinamide work together to repair damage and regulate oil production.",
+      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "category": "Moisturizer",
+      "image": "💧",
+      "ingredients": [
+        "Ceramide-3",
+        "Niacinamide",
+        "Glycerin"
+      ],
+      "usage": "Apply morning and evening after serums",
+      "brand": "La Roche-Posay",
+      "priceRange": "mid"
+    },
+    {
+      "id": "la_roche_posay_toleriane",
+      "name": "La Roche-Posay Toleriane Double Repair Face Moisturizer",
+      "price": "$22.99",
+      "description": "Soothing moisturizer specifically formulated for sensitive skin and rosacea. Calms redness and irritation while strengthening the skin barrier to prevent further sensitivity.",
+      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "category": "Moisturizer",
+      "image": "💧",
+      "ingredients": [
+        "Ceramide-3",
+        "Niacinamide",
+        "Glycerin"
+      ],
+      "usage": "Apply morning and evening after serums",
+      "brand": "La Roche-Posay",
+      "priceRange": "mid"
+    },
+    {
+      "id": "glossier_priming",
+      "name": "Glossier Priming Moisturizer",
+      "price": "$22.00",
+      "description": "Lightweight priming moisturizer that hydrates dry skin without feeling heavy. Squalane provides long-lasting moisture while allantoin soothes sensitive skin.",
+      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "category": "Moisturizer",
+      "image": "💧",
+      "ingredients": [
+        "Glycerin",
+        "Squalane",
+        "Allantoin"
+      ],
+      "usage": "Apply morning and evening after serums",
+      "brand": "Glossier",
+      "priceRange": "mid"
+    },
+    {
+      "id": "glossier_priming_rich",
+      "name": "Glossier Priming Moisturizer Rich",
+      "price": "$35.00",
+      "description": "Rich moisturizer that deeply hydrates dry and dehydrated skin. Shea butter provides intense moisture while squalane helps repair the skin barrier and reduce fine lines.",
+      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "category": "Moisturizer",
+      "image": "💧",
+      "ingredients": [
+        "Squalane",
+        "Shea Butter",
+        "Glycerin"
+      ],
+      "usage": "Apply morning and evening after serums",
+      "brand": "Glossier",
+      "priceRange": "premium"
+    },
+    {
+      "id": "paulas_choice_omega",
+      "name": "Paula's Choice Omega+ Complex Moisturizer",
+      "price": "$32.00",
+      "description": "Barrier-repairing moisturizer with omega fatty acids that strengthen sensitive skin and reduce redness. Helps repair damage from environmental stressors and improves skin texture.",
+      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "category": "Moisturizer",
+      "image": "💧",
+      "ingredients": [
+        "Omega Fatty Acids",
+        "Ceramides",
+        "Hyaluronic Acid"
+      ],
+      "usage": "Apply morning and evening after serums",
+      "brand": "Paula's Choice",
+      "priceRange": "mid"
+    },
+    {
+      "id": "tatcha_water_cream",
+      "name": "Tatcha The Water Cream",
+      "price": "$68.00",
+      "description": "Lightweight gel cream that hydrates oily and combination skin without feeling heavy. Japanese wild rose helps control oil production while providing antioxidant protection.",
+      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "category": "Moisturizer",
+      "image": "💧",
+      "ingredients": [
+        "Japanese Wild Rose",
+        "Leopard Lily",
+        "Hyaluronic Acid"
+      ],
+      "usage": "Apply morning and evening after serums",
+      "brand": "Tatcha",
+      "priceRange": "premium"
+    },
+    {
+      "id": "sunday_riley_ice",
+      "name": "Sunday Riley ICE Ceramide Moisturizing Cream",
+      "price": "$65.00",
+      "description": "Barrier-repairing cream that strengthens sensitive skin and reduces redness. Ceramides help repair damage while squalane provides long-lasting hydration for dry skin.",
+      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "category": "Moisturizer",
+      "image": "💧",
+      "ingredients": [
+        "Ceramides",
+        "Hyaluronic Acid",
+        "Squalane"
+      ],
+      "usage": "Apply morning and evening after serums",
+      "brand": "Sunday Riley",
+      "priceRange": "premium"
+    },
+    {
+      "id": "drunk_elephant_protini",
+      "name": "Drunk Elephant Protini Polypeptide Cream",
+      "price": "$68.00",
+      "description": "Peptide-rich moisturizer that reduces fine lines and wrinkles while improving skin firmness. Signal peptides help repair damaged skin and improve overall texture.",
+      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "category": "Moisturizer",
+      "image": "💧",
+      "ingredients": [
+        "Signal Peptides",
+        "Growth Factors",
+        "Amino Acids"
+      ],
+      "usage": "Apply morning and evening after serums",
+      "brand": "Drunk Elephant",
+      "priceRange": "premium"
+    },
+    {
+      "id": "drunk_elephant_lala",
+      "name": "Drunk Elephant Lala Retro Whipped Cream",
+      "price": "$60.00",
+      "description": "Rich whipped cream that deeply hydrates dry and dehydrated skin with six African oils. Provides intense moisture and helps repair the skin barrier while reducing fine lines.",
+      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "category": "Moisturizer",
+      "image": "💧",
+      "ingredients": [
+        "Six African Oils",
+        "Ceramides",
+        "Hyaluronic Acid"
+      ],
+      "usage": "Apply morning and evening after serums",
+      "brand": "Drunk Elephant",
+      "priceRange": "premium"
+    },
+    {
+      "id": "farmacy_honey_halo",
+      "name": "Farmacy Honey Halo Ultra-Hydrating Ceramide Moisturizer",
+      "price": "$48.00",
+      "description": "Ultra-hydrating cream that deeply moisturizes dry skin with honey and ceramides. Honey provides antibacterial benefits while ceramides strengthen the skin barrier.",
+      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "category": "Moisturizer",
+      "image": "🍯",
+      "ingredients": [
+        "Honey",
+        "Ceramides",
+        "Hyaluronic Acid"
+      ],
+      "usage": "Apply morning and evening after serums",
+      "brand": "Farmacy",
+      "priceRange": "premium"
+    },
+    {
+      "id": "youth_to_people_adaptogen",
+      "name": "Youth To The People Adaptogen Deep Moisture Cream",
+      "price": "$48.00",
+      "description": "Adaptogen-rich moisturizer that helps skin adapt to stress and environmental damage. Provides long-lasting hydration for dry skin while protecting against free radicals.",
+      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "category": "Moisturizer",
+      "image": "💧",
+      "ingredients": [
+        "Adaptogens",
+        "Hyaluronic Acid",
+        "Squalane"
+      ],
+      "usage": "Apply morning and evening after serums",
+      "brand": "Youth To The People",
+      "priceRange": "premium"
+    },
+    {
+      "id": "krave_oats",
+      "name": "Krave Beauty Oat So Simple Water Cream",
+      "price": "$28.00",
+      "description": "Simple moisturizer with oat extract",
+      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "category": "Moisturizer",
+      "image": "💧",
+      "ingredients": [
+        "Oat Extract",
+        "Glycerin",
+        "Squalane"
+      ],
+      "usage": "Apply morning and evening after serums",
+      "brand": "Krave Beauty",
+      "priceRange": "mid"
+    },
+    {
+      "id": "cosrx_advanced_snail",
+      "name": "COSRX Advanced Snail 92 All In One Cream",
+      "price": "$25.00",
+      "description": "Hydrating cream with snail mucin that repairs damaged skin and improves texture. Helps fade scars and dark spots while providing intense hydration for dry skin.",
+      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "category": "Moisturizer",
+      "image": "💧",
+      "ingredients": [
+        "Snail Secretion Filtrate",
+        "Sodium Hyaluronate",
+        "Betaine"
+      ],
+      "usage": "Apply morning and evening after serums",
+      "brand": "COSRX",
+      "priceRange": "mid"
+    },
+    {
+      "id": "innisfree_green_tea",
+      "name": "Innisfree Green Tea Seed Cream",
+      "price": "$18.00",
+      "description": "Hydrating cream with green tea that provides antioxidant protection and brightens dull skin. Helps reduce environmental damage while improving skin texture.",
+      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "category": "Moisturizer",
+      "image": "💧",
+      "ingredients": [
+        "Green Tea Seed Oil",
+        "Green Tea Extract",
+        "Hyaluronic Acid"
+      ],
+      "usage": "Apply morning and evening after serums",
+      "brand": "Innisfree",
+      "priceRange": "budget"
+    },
+    {
+      "id": "neutrogena_hydro_boost",
+      "name": "Neutrogena Hydro Boost Water Gel",
+      "price": "$19.99",
+      "description": "Hydrating gel cream that plumps dry and dehydrated skin with hyaluronic acid. Provides intense hydration and helps reduce fine lines while improving texture.",
+      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "category": "Moisturizer",
+      "image": "💧",
+      "ingredients": [
+        "Hyaluronic Acid",
+        "Glycerin",
+        "Dimethicone"
+      ],
+      "usage": "Apply morning and evening after serums",
+      "brand": "Neutrogena",
+      "priceRange": "mid"
+    },
+    {
+      "id": "olay_regenerist",
+      "name": "Olay Regenerist Micro-Sculpting Cream",
+      "price": "$24.99",
+      "description": "Anti-aging moisturizer with peptides",
+      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "category": "Moisturizer",
+      "image": "💧",
+      "ingredients": [
+        "Peptides",
+        "Niacinamide",
+        "Amino Peptides"
+      ],
+      "usage": "Apply morning and evening after serums",
+      "brand": "Olay",
+      "priceRange": "mid"
+    },
+    {
+      "id": "aveeno_calm_restore",
+      "name": "Aveeno Calm + Restore Oat Gel Moisturizer",
+      "price": "$18.99",
+      "description": "Soothing moisturizer with oat and feverfew that calms sensitive skin and reduces redness. Oat helps repair the skin barrier and reduce itchiness.",
+      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "category": "Moisturizer",
+      "image": "💧",
+      "ingredients": [
+        "Oat",
+        "Feverfew",
+        "Glycerin"
+      ],
+      "usage": "Apply morning and evening after serums",
+      "brand": "Aveeno",
+      "priceRange": "budget"
+    },
+    {
+      "id": "vanicream_daily",
+      "name": "Vanicream Daily Facial Moisturizer",
+      "price": "$12.99",
+      "description": "Gentle daily moisturizer for sensitive skin",
+      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "category": "Moisturizer",
+      "image": "💧",
+      "ingredients": [
+        "Glycerin",
+        "Squalane",
+        "Ceramides"
+      ],
+      "usage": "Apply morning and evening after serums",
+      "brand": "Vanicream",
+      "priceRange": "budget"
+    },
+    {
+      "id": "cetaphil_daily",
+      "name": "Cetaphil Daily Hydrating Lotion",
+      "price": "$15.99",
+      "description": "Gentle daily moisturizer that maintains skin's natural moisture balance. Suitable for all skin types, especially sensitive skin, and helps prevent dryness.",
+      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "category": "Moisturizer",
+      "image": "💧",
+      "ingredients": [
+        "Hyaluronic Acid",
+        "Glycerin",
+        "Vitamin E"
+      ],
+      "usage": "Apply morning and evening after serums",
+      "brand": "Cetaphil",
+      "priceRange": "budget"
+    },
+    {
+      "id": "simple_kind",
+      "name": "Simple Kind To Skin Replenishing Rich Moisturizer",
+      "price": "$9.99",
+      "description": "Gentle moisturizer for sensitive skin",
+      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "category": "Moisturizer",
+      "image": "💧",
+      "ingredients": [
+        "Glycerin",
+        "Panthenol",
+        "Allantoin"
+      ],
+      "usage": "Apply morning and evening after serums",
+      "brand": "Simple",
+      "priceRange": "budget"
+    },
+    {
+      "id": "fresh_rose",
+      "name": "Fresh Rose Deep Hydration Face Cream",
+      "price": "$42.00",
+      "description": "Hydrating cream with rosewater",
+      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "category": "Moisturizer",
+      "image": "🌹",
+      "ingredients": [
+        "Rosewater",
+        "Hyaluronic Acid",
+        "Squalane"
+      ],
+      "usage": "Apply morning and evening after serums",
+      "brand": "Fresh",
+      "priceRange": "premium"
+    },
+    {
+      "id": "kiehls_ultra",
+      "name": "Kiehl's Ultra Facial Cream",
+      "price": "$32.00",
+      "description": "Classic moisturizer with squalane",
+      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "category": "Moisturizer",
+      "image": "💧",
+      "ingredients": [
+        "Squalane",
+        "Glycerin",
+        "Glacial Glycoprotein"
+      ],
+      "usage": "Apply morning and evening after serums",
+      "brand": "Kiehl's",
+      "priceRange": "mid"
+    },
+    {
+      "id": "clinique_dramatically",
+      "name": "Clinique Dramatically Different Moisturizing Lotion+",
+      "price": "$28.00",
+      "description": "Classic lightweight moisturizer",
+      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "category": "Moisturizer",
+      "image": "💧",
+      "ingredients": [
+        "Glycerin",
+        "Squalane",
+        "Hyaluronic Acid"
+      ],
+      "usage": "Apply morning and evening after serums",
+      "brand": "Clinique",
+      "priceRange": "mid"
+    }
+  ],
+  "sunscreens": [
+    {
+      "id": "neutrogena_ultra_sheer",
+      "name": "Neutrogena Ultra Sheer SPF 50",
+      "price": "$18.99",
+      "description": "Ultra-sheer sunscreen that protects against sun damage without feeling heavy. Provides broad-spectrum protection while being suitable for oily skin.",
+      "affiliateLink": "https://amazon.com/dp/B001E96KVE",
+      "category": "Sunscreen",
+      "image": "☀️",
+      "ingredients": [
+        "Avobenzone",
+        "Octisalate",
+        "Octocrylene"
+      ],
+      "usage": "Apply as final step in morning routine, reapply every 2 hours",
+      "brand": "Neutrogena",
+      "priceRange": "budget"
+    },
+    {
+      "id": "supergoop_play",
+      "name": "Supergoop! Play SPF 50",
+      "price": "$22.00",
+      "description": "Lightweight, non-greasy sunscreen",
+      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "category": "Sunscreen",
+      "image": "☀️",
+      "ingredients": [
+        "Avobenzone",
+        "Octisalate",
+        "Octocrylene"
+      ],
+      "usage": "Apply as final step in morning routine",
+      "brand": "Supergoop!",
+      "priceRange": "mid"
+    },
+    {
+      "id": "supergoop_unseen",
+      "name": "Supergoop! Unseen Sunscreen SPF 40",
+      "price": "$34.00",
+      "description": "Invisible, weightless sunscreen",
+      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "category": "Sunscreen",
+      "image": "☀️",
+      "ingredients": [
+        "Avobenzone",
+        "Octisalate",
+        "Octocrylene"
+      ],
+      "usage": "Apply as final step in morning routine",
+      "brand": "Supergoop!",
+      "priceRange": "premium"
+    },
+    {
+      "id": "supergoop_glow",
+      "name": "Supergoop! Glowscreen SPF 40",
+      "price": "$36.00",
+      "description": "Illuminating sunscreen with vitamin B5",
+      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "category": "Sunscreen",
+      "image": "☀️",
+      "ingredients": [
+        "Avobenzone",
+        "Octisalate",
+        "Octocrylene",
+        "Vitamin B5"
+      ],
+      "usage": "Apply as final step in morning routine",
+      "brand": "Supergoop!",
+      "priceRange": "premium"
+    },
+    {
+      "id": "la_roche_posay_anthelios",
+      "name": "La Roche-Posay Anthelios Melt-In Milk SPF 60",
+      "price": "$36.99",
+      "description": "Broad-spectrum sunscreen that protects against sun damage and environmental damage. Lightweight formula suitable for sensitive skin and helps prevent age spots.",
+      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "category": "Sunscreen",
+      "image": "☀️",
+      "ingredients": [
+        "Avobenzone",
+        "Octisalate",
+        "Octocrylene",
+        "Cell-Ox Shield"
+      ],
+      "usage": "Apply as final step in morning routine, reapply every 2 hours",
+      "brand": "La Roche-Posay",
+      "priceRange": "mid"
+    },
+    {
+      "id": "la_roche_posay_double_repair",
+      "name": "La Roche-Posay Double Repair Face Moisturizer with SPF 30",
+      "price": "$24.99",
+      "description": "Barrier-repairing moisturizer that strengthens sensitive skin and reduces redness. Ceramides and niacinamide work together to repair damage and regulate oil production.",
+      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "category": "Sunscreen",
+      "image": "☀️",
+      "ingredients": [
+        "Avobenzone",
+        "Octisalate",
+        "Octocrylene",
+        "Ceramides"
+      ],
+      "usage": "Apply as final step in morning routine",
+      "brand": "La Roche-Posay",
+      "priceRange": "mid"
+    },
+    {
+      "id": "cerave_am",
+      "name": "CeraVe AM Facial Moisturizer with SPF 30",
+      "price": "$16.99",
+      "description": "Moisturizer with sunscreen",
+      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "category": "Sunscreen",
+      "image": "☀️",
+      "ingredients": [
+        "Zinc Oxide",
+        "Titanium Dioxide",
+        "Ceramides"
+      ],
+      "usage": "Apply as final step in morning routine",
+      "brand": "CeraVe",
+      "priceRange": "mid"
+    },
+    {
+      "id": "cerave_ultra_light",
+      "name": "CeraVe Ultra-Light Moisturizing Lotion SPF 30",
+      "price": "$18.99",
+      "description": "Lightweight sunscreen that protects against sun damage and environmental damage. Niacinamide helps reduce redness while providing broad-spectrum protection.",
+      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "category": "Sunscreen",
+      "image": "☀️",
+      "ingredients": [
+        "Zinc Oxide",
+        "Titanium Dioxide",
+        "Ceramides"
+      ],
+      "usage": "Apply as final step in morning routine",
+      "brand": "CeraVe",
+      "priceRange": "mid"
+    },
+    {
+      "id": "paulas_choice_resist",
+      "name": "Paula's Choice Resist Super-Light Wrinkle Defense SPF 30",
+      "price": "$33.00",
+      "description": "Broad-spectrum sunscreen that protects against sun damage and environmental damage. Antioxidants help prevent premature aging while providing protection.",
+      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "category": "Sunscreen",
+      "image": "☀️",
+      "ingredients": [
+        "Zinc Oxide",
+        "Titanium Dioxide",
+        "Antioxidants"
+      ],
+      "usage": "Apply as final step in morning routine",
+      "brand": "Paula's Choice",
+      "priceRange": "mid"
+    },
+    {
+      "id": "tatcha_silk",
+      "name": "Tatcha Silken Pore Perfecting Sunscreen SPF 35",
+      "price": "$65.00",
+      "description": "Silky sunscreen that protects against sun damage while providing a smooth base for makeup. Helps prevent age spots and environmental damage.",
+      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "category": "Sunscreen",
+      "image": "☀️",
+      "ingredients": [
+        "Zinc Oxide",
+        "Titanium Dioxide",
+        "Silk"
+      ],
+      "usage": "Apply as final step in morning routine",
+      "brand": "Tatcha",
+      "priceRange": "premium"
+    },
+    {
+      "id": "drunk_elephant_umbra",
+      "name": "Drunk Elephant Umbra Sheer Physical Daily Defense SPF 30",
+      "price": "$34.00",
+      "description": "Mineral sunscreen that protects against sun damage and environmental damage. Zinc oxide provides broad-spectrum protection while being gentle on sensitive skin.",
+      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "category": "Sunscreen",
+      "image": "☀️",
+      "ingredients": [
+        "Zinc Oxide",
+        "Titanium Dioxide",
+        "Antioxidants"
+      ],
+      "usage": "Apply as final step in morning routine",
+      "brand": "Drunk Elephant",
+      "priceRange": "premium"
+    },
+    {
+      "id": "farmacy_green_defense",
+      "name": "Farmacy Green Defense Daily Mineral Sunscreen SPF 30",
+      "price": "$36.00",
+      "description": "Broad-spectrum sunscreen that protects against sun damage and environmental damage. Green tea provides antioxidant protection while preventing age spots.",
+      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "category": "Sunscreen",
+      "image": "☀️",
+      "ingredients": [
+        "Zinc Oxide",
+        "Titanium Dioxide",
+        "Green Tea"
+      ],
+      "usage": "Apply as final step in morning routine",
+      "brand": "Farmacy",
+      "priceRange": "premium"
+    },
+    {
+      "id": "youth_to_people_superfood",
+      "name": "Youth To The People Superfood Air-Whip Moisture Cream with SPF 40",
+      "price": "$48.00",
+      "description": "Broad-spectrum sunscreen that protects against sun damage and environmental damage. Superfood ingredients provide antioxidant protection.",
+      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "category": "Sunscreen",
+      "image": "☀️",
+      "ingredients": [
+        "Zinc Oxide",
+        "Titanium Dioxide",
+        "Superfoods"
+      ],
+      "usage": "Apply as final step in morning routine",
+      "brand": "Youth To The People",
+      "priceRange": "premium"
+    },
+    {
+      "id": "krave_beat_the_sun",
+      "name": "Krave Beauty The Beet Shield SPF 50+ PA++++",
+      "price": "$28.00",
+      "description": "Korean sunscreen with beet extract",
+      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "category": "Sunscreen",
+      "image": "☀️",
+      "ingredients": [
+        "Beet Extract",
+        "Hyaluronic Acid",
+        "Chemical Filters"
+      ],
+      "usage": "Apply as final step in morning routine",
+      "brand": "Krave Beauty",
+      "priceRange": "mid"
+    },
+    {
+      "id": "cosrx_aloe",
+      "name": "COSRX Aloe Soothing Sun Cream SPF 50+ PA+++",
+      "price": "$18.00",
+      "description": "Soothing sunscreen that protects against sun damage while calming sensitive skin. Aloe vera helps reduce redness and irritation while providing protection.",
+      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "category": "Sunscreen",
+      "image": "☀️",
+      "ingredients": [
+        "Aloe Vera",
+        "Chemical Filters",
+        "Hyaluronic Acid"
+      ],
+      "usage": "Apply as final step in morning routine",
+      "brand": "COSRX",
+      "priceRange": "budget"
+    },
+    {
+      "id": "innisfree_daily",
+      "name": "Innisfree Daily UV Defense Sunscreen SPF 36",
+      "price": "$15.00",
+      "description": "Daily sunscreen that protects against sun damage and environmental damage. Green tea provides antioxidant protection while preventing age spots.",
+      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "category": "Sunscreen",
+      "image": "☀️",
+      "ingredients": [
+        "Green Tea Extract",
+        "Chemical Filters",
+        "Hyaluronic Acid"
+      ],
+      "usage": "Apply as final step in morning routine",
+      "brand": "Innisfree",
+      "priceRange": "budget"
+    },
+    {
+      "id": "neutrogena_hydro_boost",
+      "name": "Neutrogena Hydro Boost Water Gel Lotion SPF 50",
+      "price": "$19.99",
+      "description": "Hydrating gel cream that plumps dry and dehydrated skin with hyaluronic acid. Provides intense hydration and helps reduce fine lines while improving texture.",
+      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "category": "Sunscreen",
+      "image": "☀️",
+      "ingredients": [
+        "Hyaluronic Acid",
+        "Chemical Filters",
+        "Glycerin"
+      ],
+      "usage": "Apply as final step in morning routine",
+      "brand": "Neutrogena",
+      "priceRange": "mid"
+    },
+    {
+      "id": "aveeno_positively",
+      "name": "Aveeno Positively Radiant Daily Moisturizer SPF 30",
+      "price": "$16.99",
+      "description": "Brightening moisturizer with sunscreen",
+      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "category": "Sunscreen",
+      "image": "☀️",
+      "ingredients": [
+        "Soy Complex",
+        "Chemical Filters",
+        "Glycerin"
+      ],
+      "usage": "Apply as final step in morning routine",
+      "brand": "Aveeno",
+      "priceRange": "budget"
+    },
+    {
+      "id": "olay_complete",
+      "name": "Olay Complete All Day Moisturizer with SPF 30",
+      "price": "$14.99",
+      "description": "Complete moisturizer with sunscreen",
+      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "category": "Sunscreen",
+      "image": "☀️",
+      "ingredients": [
+        "Vitamin E",
+        "Chemical Filters",
+        "Glycerin"
+      ],
+      "usage": "Apply as final step in morning routine",
+      "brand": "Olay",
+      "priceRange": "budget"
+    },
+    {
+      "id": "cetaphil_daily",
+      "name": "Cetaphil Daily Facial Moisturizer with SPF 35",
+      "price": "$18.99",
+      "description": "Gentle daily moisturizer that maintains skin's natural moisture balance. Suitable for all skin types, especially sensitive skin, and helps prevent dryness.",
+      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "category": "Sunscreen",
+      "image": "☀️",
+      "ingredients": [
+        "Hyaluronic Acid",
+        "Chemical Filters",
+        "Vitamin E"
+      ],
+      "usage": "Apply as final step in morning routine",
+      "brand": "Cetaphil",
+      "priceRange": "budget"
+    },
+    {
+      "id": "clinique_city",
+      "name": "Clinique City Block Sheer Oil-Free Daily Face Protector SPF 25",
+      "price": "$26.00",
+      "description": "Oil-free sunscreen for city life",
+      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "category": "Sunscreen",
+      "image": "☀️",
+      "ingredients": [
+        "Chemical Filters",
+        "Antioxidants",
+        "Glycerin"
+      ],
+      "usage": "Apply as final step in morning routine",
+      "brand": "Clinique",
+      "priceRange": "mid"
+    },
+    {
+      "id": "kiehls_ultra",
+      "name": "Kiehl's Ultra Facial Cream SPF 30",
+      "price": "$32.00",
+      "description": "Moisturizer with sunscreen",
+      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "category": "Sunscreen",
+      "image": "☀️",
+      "ingredients": [
+        "Squalane",
+        "Chemical Filters",
+        "Glacial Glycoprotein"
+      ],
+      "usage": "Apply as final step in morning routine",
+      "brand": "Kiehl's",
+      "priceRange": "mid"
+    },
+    {
+      "id": "fresh_rose",
+      "name": "Fresh Rose Morning Sunscreen SPF 30",
+      "price": "$42.00",
+      "description": "Rose-infused sunscreen",
+      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "category": "Sunscreen",
+      "image": "☀️",
+      "ingredients": [
+        "Rosewater",
+        "Chemical Filters",
+        "Hyaluronic Acid"
+      ],
+      "usage": "Apply as final step in morning routine",
+      "brand": "Fresh",
+      "priceRange": "premium"
+    },
+    {
+      "id": "glossier_invisible",
+      "name": "Glossier Invisible Shield Daily Sunscreen SPF 35",
+      "price": "$25.00",
+      "description": "Invisible daily sunscreen",
+      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "category": "Sunscreen",
+      "image": "☀️",
+      "ingredients": [
+        "Chemical Filters",
+        "Antioxidants",
+        "Glycerin"
+      ],
+      "usage": "Apply as final step in morning routine",
+      "brand": "Glossier",
+      "priceRange": "mid"
+    }
+  ],
+  "treatments": [
+    {
+      "id": "ordinary_retinol",
+      "name": "The Ordinary Retinol 0.5%",
+      "price": "$9.80",
+      "description": "Gentle retinol serum that reduces fine lines and wrinkles while improving skin texture. Helps fade dark spots and improve uneven skin tone with minimal irritation.",
+      "affiliateLink": "https://amazon.com/dp/B06VSJ5C6F",
+      "category": "Retinol",
+      "image": "🌟",
+      "ingredients": [
+        "Retinol",
+        "Squalane"
+      ],
+      "usage": "Use only in evening, start 2-3 times per week",
+      "brand": "The Ordinary",
+      "priceRange": "budget"
+    },
+    {
+      "id": "sunday_riley_luna",
+      "name": "Sunday Riley Luna Retinol Sleeping Night Oil",
+      "price": "$105.00",
+      "description": "Night retinol oil that reduces fine lines and wrinkles while improving skin texture. Blue tansy helps soothe irritation while providing anti-aging benefits.",
+      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "category": "Retinol",
+      "image": "🌟",
+      "ingredients": [
+        "Retinol",
+        "Blue Tansy",
+        "Chia Seed Oil"
+      ],
+      "usage": "Use only in evening, start 2-3 times per week",
+      "brand": "Sunday Riley",
+      "priceRange": "premium"
+    },
+    {
+      "id": "ordinary_retinol_1",
+      "name": "The Ordinary Retinol 1%",
+      "price": "$12.80",
+      "description": "Higher strength retinol for experienced users",
+      "affiliateLink": "https://amazon.com/dp/B06VSJ5C6F",
+      "category": "Retinol",
+      "image": "🌟",
+      "ingredients": [
+        "Retinol",
+        "Squalane"
+      ],
+      "usage": "Use only in evening, start 2-3 times per week",
+      "brand": "The Ordinary",
+      "priceRange": "budget"
+    },
+    {
+      "id": "ordinary_granactive_retinoid",
+      "name": "The Ordinary Granactive Retinoid 2% Emulsion",
+      "price": "$13.80",
+      "description": "Gentle retinoid alternative",
+      "affiliateLink": "https://amazon.com/dp/B06VSJ5C6F",
+      "category": "Retinol",
+      "image": "🌟",
+      "ingredients": [
+        "Granactive Retinoid",
+        "Squalane"
+      ],
+      "usage": "Use only in evening, start 2-3 times per week",
+      "brand": "The Ordinary",
+      "priceRange": "budget"
+    },
+    {
+      "id": "paulas_choice_1_retinol",
+      "name": "Paula's Choice Clinical 1% Retinol Treatment",
+      "price": "$58.00",
+      "description": "Clinical strength retinol with antioxidants",
+      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "category": "Retinol",
+      "image": "🌟",
+      "ingredients": [
+        "Retinol",
+        "Antioxidants",
+        "Peptides"
+      ],
+      "usage": "Use only in evening, start 2-3 times per week",
+      "brand": "Paula's Choice",
+      "priceRange": "premium"
+    },
+    {
+      "id": "drunk_elephant_a_passioni",
+      "name": "Drunk Elephant A-Passioni Retinol Cream",
+      "price": "$74.00",
+      "description": "Concentrated retinol serum that reduces fine lines and wrinkles while improving skin texture. Helps fade dark spots and improve overall skin tone.",
+      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "category": "Retinol",
+      "image": "🌟",
+      "ingredients": [
+        "Retinol",
+        "Vitamin F",
+        "Peptides"
+      ],
+      "usage": "Use only in evening, start 2-3 times per week",
+      "brand": "Drunk Elephant",
+      "priceRange": "premium"
+    },
+    {
+      "id": "tatcha_violet_c",
+      "name": "Tatcha The Deep Cleanse",
+      "price": "$38.00",
+      "description": "Gentle exfoliating cleanser with AHAs",
+      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "category": "Exfoliant",
+      "image": "🌟",
+      "ingredients": [
+        "Alpha Hydroxy Acids",
+        "Japanese Wild Rose",
+        "Leopard Lily"
+      ],
+      "usage": "Use 2-3 times per week, gentle massage",
+      "brand": "Tatcha",
+      "priceRange": "premium"
+    },
+    {
+      "id": "ordinary_aha_bha",
+      "name": "The Ordinary AHA 30% + BHA 2% Peeling Solution",
+      "price": "$8.20",
+      "description": "Weekly exfoliating treatment",
+      "affiliateLink": "https://amazon.com/dp/B06VSJ5C6F",
+      "category": "Exfoliant",
+      "image": "🌟",
+      "ingredients": [
+        "Alpha Hydroxy Acids",
+        "Beta Hydroxy Acid",
+        "Hyaluronic Acid"
+      ],
+      "usage": "Use once per week, leave on for 10 minutes",
+      "brand": "The Ordinary",
+      "priceRange": "budget"
+    },
+    {
+      "id": "ordinary_lactic_acid",
+      "name": "The Ordinary Lactic Acid 10% + HA",
+      "price": "$8.80",
+      "description": "Gentle exfoliating serum",
+      "affiliateLink": "https://amazon.com/dp/B06VSJ5C6F",
+      "category": "Exfoliant",
+      "image": "🌟",
+      "ingredients": [
+        "Lactic Acid",
+        "Hyaluronic Acid",
+        "Tasmanian Pepperberry"
+      ],
+      "usage": "Use 2-3 times per week, after cleansing",
+      "brand": "The Ordinary",
+      "priceRange": "budget"
+    },
+    {
+      "id": "ordinary_glycolic_acid",
+      "name": "The Ordinary Glycolic Acid 7% Toning Solution",
+      "price": "$8.70",
+      "description": "Gentle exfoliating toner",
+      "affiliateLink": "https://amazon.com/dp/B06VSJ5C6F",
+      "category": "Exfoliant",
+      "image": "🌟",
+      "ingredients": [
+        "Glycolic Acid",
+        "Amino Acids",
+        "Aloe Vera"
+      ],
+      "usage": "Use daily after cleansing, before serums",
+      "brand": "The Ordinary",
+      "priceRange": "budget"
+    },
+    {
+      "id": "paulas_choice_8_aha",
+      "name": "Paula's Choice Skin Perfecting 8% AHA Gel Exfoliant",
+      "price": "$32.00",
+      "description": "Gentle daily exfoliant",
+      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "category": "Exfoliant",
+      "image": "🌟",
+      "ingredients": [
+        "Glycolic Acid",
+        "Lactic Acid",
+        "Malic Acid"
+      ],
+      "usage": "Use daily after cleansing, before serums",
+      "brand": "Paula's Choice",
+      "priceRange": "mid"
+    },
+    {
+      "id": "glossier_solution",
+      "name": "Glossier Solution",
+      "price": "$24.00",
+      "description": "Gentle exfoliating toner",
+      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "category": "Exfoliant",
+      "image": "🌟",
+      "ingredients": [
+        "Alpha Hydroxy Acids",
+        "Beta Hydroxy Acid",
+        "Polyhydroxy Acids"
+      ],
+      "usage": "Use daily after cleansing, before serums",
+      "brand": "Glossier",
+      "priceRange": "mid"
+    },
+    {
+      "id": "farmacy_honeymoon_glow",
+      "name": "Farmacy Honeymoon Glow AHA Resurfacing Night Serum",
+      "price": "$58.00",
+      "description": "Exfoliating night serum that improves skin texture and reduces fine lines. AHAs and BHA work together to exfoliate and brighten while hyaluronic acid provides hydration.",
+      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "category": "Exfoliant",
+      "image": "🌟",
+      "ingredients": [
+        "Alpha Hydroxy Acids",
+        "Beta Hydroxy Acid",
+        "Hyaluronic Acid"
+      ],
+      "usage": "Use 2-3 times per week in evening",
+      "brand": "Farmacy",
+      "priceRange": "premium"
+    },
+    {
+      "id": "youth_to_people_mandelic",
+      "name": "Youth To The People Mandelic Acid + Superfood Unity Exfoliant",
+      "price": "$44.00",
+      "description": "Gentle exfoliant with mandelic acid",
+      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "category": "Exfoliant",
+      "image": "🌟",
+      "ingredients": [
+        "Mandelic Acid",
+        "Superfoods",
+        "Hyaluronic Acid"
+      ],
+      "usage": "Use 2-3 times per week, after cleansing",
+      "brand": "Youth To The People",
+      "priceRange": "premium"
+    },
+    {
+      "id": "krave_kale_lalu",
+      "name": "Krave Beauty Kale-Lalu-yAHA",
+      "price": "$25.00",
+      "description": "Gentle exfoliating toner with kale",
+      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "category": "Exfoliant",
+      "image": "🌟",
+      "ingredients": [
+        "Glycolic Acid",
+        "Kale Extract",
+        "Hyaluronic Acid"
+      ],
+      "usage": "Use 2-3 times per week, after cleansing",
+      "brand": "Krave Beauty",
+      "priceRange": "mid"
+    },
+    {
+      "id": "cosrx_whitehead",
+      "name": "COSRX BHA Blackhead Power Liquid",
+      "price": "$23.00",
+      "description": "Gentle BHA exfoliant for blackheads",
+      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "category": "Exfoliant",
+      "image": "🌟",
+      "ingredients": [
+        "Betaine Salicylate",
+        "Willow Bark Water",
+        "Niacinamide"
+      ],
+      "usage": "Use 2-3 times per week, after cleansing",
+      "brand": "COSRX",
+      "priceRange": "mid"
+    },
+    {
+      "id": "cosrx_whitehead",
+      "name": "COSRX AHA 7 Whitehead Power Liquid",
+      "price": "$23.00",
+      "description": "Gentle AHA exfoliant for whiteheads",
+      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "category": "Exfoliant",
+      "image": "🌟",
+      "ingredients": [
+        "Glycolic Acid",
+        "Apple Water",
+        "Niacinamide"
+      ],
+      "usage": "Use 2-3 times per week, after cleansing",
+      "brand": "COSRX",
+      "priceRange": "mid"
+    },
+    {
+      "id": "innisfree_volcanic",
+      "name": "Innisfree Super Volcanic Pore Clay Mask",
+      "price": "$15.00",
+      "description": "Deep cleansing clay mask",
+      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "category": "Mask",
+      "image": "🌟",
+      "ingredients": [
+        "Volcanic Clusters",
+        "Willow Bark",
+        "Kaolin"
+      ],
+      "usage": "Use 1-2 times per week, leave on 10-15 minutes",
+      "brand": "Innisfree",
+      "priceRange": "budget"
+    },
+    {
+      "id": "glossier_mega",
+      "name": "Glossier Mega Greens Galaxy Pack",
+      "price": "$22.00",
+      "description": "Detoxifying clay mask",
+      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "category": "Mask",
+      "image": "🌟",
+      "ingredients": [
+        "Kaolin Clay",
+        "Super Greens",
+        "Aloe Vera"
+      ],
+      "usage": "Use 1-2 times per week, leave on 5-20 minutes",
+      "brand": "Glossier",
+      "priceRange": "mid"
+    },
+    {
+      "id": "fresh_rose",
+      "name": "Fresh Rose Face Mask",
+      "price": "$62.00",
+      "description": "Hydrating rose mask",
+      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "category": "Mask",
+      "image": "🌟",
+      "ingredients": [
+        "Rose Petals",
+        "Rosewater",
+        "Cucumber Extract"
+      ],
+      "usage": "Use 2-3 times per week, leave on 5-10 minutes",
+      "brand": "Fresh",
+      "priceRange": "premium"
+    },
+    {
+      "id": "tatcha_violet",
+      "name": "Tatcha Violet-C Radiance Mask",
+      "price": "$68.00",
+      "description": "Brightening vitamin C mask",
+      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "category": "Mask",
+      "image": "🌟",
+      "ingredients": [
+        "Ascorbic Acid",
+        "Alpha Hydroxy Acids",
+        "Japanese Beautyberry"
+      ],
+      "usage": "Use 1-2 times per week, leave on 10 minutes",
+      "brand": "Tatcha",
+      "priceRange": "premium"
+    },
+    {
+      "id": "sunday_riley_saturn",
+      "name": "Sunday Riley Saturn Sulfur Acne Treatment Mask",
+      "price": "$55.00",
+      "description": "Acne-fighting sulfur mask",
+      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "category": "Mask",
+      "image": "🌟",
+      "ingredients": [
+        "Sulfur",
+        "Niacinamide",
+        "Zinc PCA"
+      ],
+      "usage": "Use 1-2 times per week, leave on 3 minutes",
+      "brand": "Sunday Riley",
+      "priceRange": "premium"
+    },
+    {
+      "id": "drunk_elephant_babyfacial",
+      "name": "Drunk Elephant T.L.C. Sukari Babyfacial",
+      "price": "$80.00",
+      "description": "Professional-grade exfoliating mask",
+      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "category": "Mask",
+      "image": "🌟",
+      "ingredients": [
+        "Alpha Hydroxy Acids",
+        "Beta Hydroxy Acid",
+        "Glycolic Acid"
+      ],
+      "usage": "Use once per week, leave on 20 minutes",
+      "brand": "Drunk Elephant",
+      "priceRange": "premium"
+    },
+    {
+      "id": "farmacy_honey",
+      "name": "Farmacy Honey Potion Renewing Antioxidant Hydration Mask",
+      "price": "$58.00",
+      "description": "Hydrating honey mask",
+      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "category": "Mask",
+      "image": "🌟",
+      "ingredients": [
+        "Honey",
+        "Propolis",
+        "Royal Jelly"
+      ],
+      "usage": "Use 1-2 times per week, leave on 10-15 minutes",
+      "brand": "Farmacy",
+      "priceRange": "premium"
+    },
+    {
+      "id": "youth_to_people_superberry",
+      "name": "Youth To The People Superberry Hydrate + Glow Dream Mask",
+      "price": "$48.00",
+      "description": "Hydrating overnight mask",
+      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "category": "Mask",
+      "image": "🌟",
+      "ingredients": [
+        "Superberries",
+        "Hyaluronic Acid",
+        "Vitamin C"
+      ],
+      "usage": "Use 2-3 times per week, leave on overnight",
+      "brand": "Youth To The People",
+      "priceRange": "premium"
+    },
+    {
+      "id": "ordinary_peeling",
+      "name": "The Ordinary Salicylic Acid 2% Masque",
+      "price": "$12.00",
+      "description": "Exfoliating clay mask",
+      "affiliateLink": "https://amazon.com/dp/B06VSJ5C6F",
+      "category": "Mask",
+      "image": "🌟",
+      "ingredients": [
+        "Salicylic Acid",
+        "Kaolin",
+        "Bentonite"
+      ],
+      "usage": "Use 1-2 times per week, leave on 10 minutes",
+      "brand": "The Ordinary",
+      "priceRange": "budget"
+    },
+    {
+      "id": "paulas_choice_clay",
+      "name": "Paula's Choice Skin Balancing Oil-Absorbing Mask",
+      "price": "$18.00",
+      "description": "Oil-absorbing clay mask",
+      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "category": "Mask",
+      "image": "🌟",
+      "ingredients": [
+        "Kaolin",
+        "Bentonite",
+        "Glycerin"
+      ],
+      "usage": "Use 1-2 times per week, leave on 10-15 minutes",
+      "brand": "Paula's Choice",
+      "priceRange": "budget"
+    },
+    {
+      "id": "neutrogena_rapid",
+      "name": "Neutrogena Rapid Wrinkle Repair Night Moisturizer",
+      "price": "$24.99",
+      "description": "Retinol night moisturizer",
+      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "category": "Retinol",
+      "image": "🌟",
+      "ingredients": [
+        "Retinol",
+        "Hyaluronic Acid",
+        "Glucose Complex"
+      ],
+      "usage": "Use only in evening, start 2-3 times per week",
+      "brand": "Neutrogena",
+      "priceRange": "mid"
+    },
+    {
+      "id": "olay_regenerist",
+      "name": "Olay Regenerist Retinol 24 Night Moisturizer",
+      "price": "$22.99",
+      "description": "Retinol night moisturizer",
+      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "category": "Retinol",
+      "image": "🌟",
+      "ingredients": [
+        "Retinol",
+        "Niacinamide",
+        "Peptides"
+      ],
+      "usage": "Use only in evening, start 2-3 times per week",
+      "brand": "Olay",
+      "priceRange": "mid"
+    },
+    {
+      "id": "cerave_resurfacing",
+      "name": "CeraVe Resurfacing Retinol Serum",
+      "price": "$19.99",
+      "description": "Gentle retinol serum with ceramides",
+      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "category": "Retinol",
+      "image": "🌟",
+      "ingredients": [
+        "Retinol",
+        "Ceramides",
+        "Niacinamide"
+      ],
+      "usage": "Use only in evening, start 2-3 times per week",
+      "brand": "CeraVe",
+      "priceRange": "mid"
+    },
+    {
+      "id": "la_roche_posay_retinol",
+      "name": "La Roche-Posay Retinol B3 Serum",
+      "price": "$39.99",
+      "description": "Gentle retinol serum that reduces fine lines and wrinkles while improving skin texture. Niacinamide helps minimize irritation while providing anti-aging benefits.",
+      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "category": "Retinol",
+      "image": "🌟",
+      "ingredients": [
+        "Retinol",
+        "Niacinamide",
+        "Hyaluronic Acid"
+      ],
+      "usage": "Use only in evening, start 2-3 times per week",
+      "brand": "La Roche-Posay",
+      "priceRange": "mid"
+    }
+  ]
+}

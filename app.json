@@ -33,6 +33,20 @@
           "resizeMode": "contain",
           "backgroundColor": "#ffffff"
         }
+      ],
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow SkinSmart to access your camera to analyze your skin.",
+          "microphonePermission": "Allow SkinSmart to access your microphone."
+        }
+      ],
+      [
+        "expo-media-library",
+        {
+          "photosPermission": "Allow SkinSmart to access your photos to save your skincare routine.",
+          "savePhotosPermission": "Allow SkinSmart to save photos to your library."
+        }
       ]
     ],
     "experiments": {

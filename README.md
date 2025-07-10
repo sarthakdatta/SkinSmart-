@@ -93,6 +93,20 @@ Create a `.env` file in the root directory:
 OPENROUTER_API_KEY=your_openrouter_api_key_here
 ```
 
+### Rate Limiting & API Issues
+
+The app includes built-in protection against OpenRouter API rate limiting:
+
+- **Automatic Fallback**: When API calls fail (429/408 errors), the app automatically uses mock data
+- **Rate Limiting**: Built-in rate limiting (5 calls per minute) to prevent API abuse
+- **User Control**: Toggle in Settings to enable/disable real AI recommendations
+- **Mock Data**: High-quality mock recommendations when AI is unavailable
+
+To enable real AI:
+1. Set `USE_REAL_AI: true` in `config/ai.ts`
+2. Add your OpenRouter API key to `.env`
+3. Be aware of rate limits (429 errors) - the app will handle them gracefully
+
 ### OpenRouter API Setup
 
 1. Sign up at [OpenRouter](https://openrouter.ai/)
@@ -126,6 +140,8 @@ SkinSmart/
 - [x] Budget input
 - [x] AI service with mock data
 - [x] Results screen with product cards
+- [x] Rate limiting protection for OpenRouter API
+- [x] Fallback to mock data when API fails
 - [x] Affiliate link integration
 - [x] Dark theme UI
 - [x] Haptic feedback
