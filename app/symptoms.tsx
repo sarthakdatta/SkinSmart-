@@ -23,6 +23,8 @@ const symptomCategories = [
       { id: 'unevenTone', label: 'Uneven Skin Tone', icon: '🎨', color: '#F97316' },
       { id: 'dullness', label: 'Dullness', icon: '🌫️', color: '#8B5CF6' },
       { id: 'roughness', label: 'Roughness', icon: '🪨', color: '#6B7280' },
+      { id: 'cloggedPores', label: 'Clogged Pores', icon: '🔘', color: '#6B7280' },
+      { id: 'flakiness', label: 'Flakiness', icon: '❄️', color: '#3B82F6' },
     ]
   },
   {
@@ -38,6 +40,8 @@ const symptomCategories = [
       { id: 'rosacea', label: 'Rosacea', icon: '🌹', color: '#EC4899' },
       { id: 'eczema', label: 'Eczema', icon: '🔴', color: '#EF4444' },
       { id: 'itchiness', label: 'Itchiness', icon: '🦗', color: '#10B981' },
+      { id: 'burning', label: 'Burning', icon: '🔥', color: '#F97316' },
+      { id: 'stinging', label: 'Stinging', icon: '💉', color: '#EF4444' },
     ]
   },
   {
@@ -51,6 +55,22 @@ const symptomCategories = [
       { id: 'sagging', label: 'Sagging Skin', icon: '📉', color: '#EF4444' },
       { id: 'sunDamage', label: 'Sun Damage', icon: '☀️', color: '#F97316' },
       { id: 'ageSpots', label: 'Age Spots', icon: '🌞', color: '#F59E0B' },
+      { id: 'crowFeet', label: 'Crow\'s Feet', icon: '👁️', color: '#8B5CF6' },
+      { id: 'foreheadLines', label: 'Forehead Lines', icon: '📝', color: '#6B7280' },
+      { id: 'marionetteLines', label: 'Marionette Lines', icon: '😐', color: '#F59E0B' },
+    ]
+  },
+  {
+    id: 'specific-areas',
+    title: 'Specific Areas',
+    description: 'Targeted concerns',
+    symptoms: [
+      { id: 'eyeBags', label: 'Eye Bags', icon: '👁️', color: '#8B5CF6' },
+      { id: 'darkCircles', label: 'Dark Circles', icon: '🌙', color: '#1F2937' },
+      { id: 'puffyEyes', label: 'Puffy Eyes', icon: '🥚', color: '#F59E0B' },
+      { id: 'dryLips', label: 'Dry Lips', icon: '👄', color: '#EC4899' },
+      { id: 'chappedLips', label: 'Chapped Lips', icon: '💋', color: '#EF4444' },
+      { id: 'lipLines', label: 'Lip Lines', icon: '👄', color: '#8B5CF6' },
     ]
   },
   {

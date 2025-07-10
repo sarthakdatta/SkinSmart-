@@ -211,7 +211,7 @@ export default function ResultsScreen() {
           />
         </View>
         <View style={styles.productInfo}>
-          <Text style={[styles.productName, { color: textColor }]}>
+          <Text style={[styles.productName, { color: textColor }]} numberOfLines={2}>
             {product.name}
           </Text>
           <View style={styles.productMeta}>
@@ -223,9 +223,11 @@ export default function ResultsScreen() {
             </Text>
           </View>
         </View>
-        <Text style={[styles.productPrice, { color: purpleColor }]}>
-          {product.price}
-        </Text>
+        <View style={styles.priceContainer}>
+          <Text style={[styles.productPrice, { color: purpleColor }]}>
+            {product.price}
+          </Text>
+        </View>
       </View>
       
       <Text style={[styles.productDescription, { color: textColor, opacity: 0.8 }]}>
@@ -700,7 +702,7 @@ const styles = StyleSheet.create({
   },
   productHeader: {
     flexDirection: 'row',
-    alignItems: 'center',
+    alignItems: 'flex-start',
     marginBottom: 12,
   },
   productImageContainer: {
@@ -711,6 +713,7 @@ const styles = StyleSheet.create({
     justifyContent: 'center',
     alignItems: 'center',
     marginRight: 12,
+    flexShrink: 0,
   },
   productImage: {
     fontSize: 24,
@@ -718,11 +721,13 @@ const styles = StyleSheet.create({
   },
   productInfo: {
     flex: 1,
+    marginRight: 12,
   },
   productName: {
     fontSize: 16,
     fontWeight: 'bold',
     marginBottom: 4,
+    flexShrink: 1,
   },
   productMeta: {
     flexDirection: 'row',
@@ -735,10 +740,6 @@ const styles = StyleSheet.create({
   },
   productCategory: {
     fontSize: 14,
-  },
-  productPrice: {
-    fontSize: 16,
-    fontWeight: 'bold',
   },
   productDescription: {
     fontSize: 14,
@@ -872,6 +873,14 @@ const styles = StyleSheet.create({
   },
   tipsTitle: {
     fontSize: 18,
+    fontWeight: 'bold',
+  },
+  priceContainer: {
+    flexShrink: 0,
+    alignItems: 'flex-end',
+  },
+  productPrice: {
+    fontSize: 16,
     fontWeight: 'bold',
   },
 }); 

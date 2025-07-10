@@ -344,15 +344,15 @@ Keep the response concise and practical. Focus on evidence-based recommendations
   ): ProductRecommendation {
     const categoryGuidance = aiInsights?.categoryGuidance?.[category];
     
-    let personalizedDescription = product.description;
-    
     // Get relevant symptoms for this category
     const relevantSymptoms = this.getRelevantSymptomsForCategory(symptoms, category);
     const symptomBenefits = this.getSymptomBenefitsForCategory(relevantSymptoms, category);
     
-    if (symptomBenefits.length > 0) {
-      personalizedDescription = `${product.description}\n\n${symptomBenefits.join('\n')}`;
-    }
+    // Remove duplicates and create unique bullet points
+    const uniqueBenefits = [...new Set(symptomBenefits)];
+    
+    // Only show bullet points, no paragraph description
+    const personalizedDescription = uniqueBenefits.length > 0 ? uniqueBenefits.join('\n') : '';
     
     return {
       ...product,
@@ -363,11 +363,11 @@ Keep the response concise and practical. Focus on evidence-based recommendations
   private getRelevantSymptomsForCategory(symptoms: string[], category: string): string[] {
     // Map symptoms to categories they're most relevant for
     const categorySymptomMap: { [key: string]: string[] } = {
-      'cleanser': ['acne', 'oiliness', 'sensitivity', 'dryness', 'redness', 'enlargedPores', 'dullness', 'texture', 'roughness'],
-      'serum': ['darkSpots', 'fineLines', 'acne', 'dryness', 'lossFirmness', 'hyperpigmentation', 'redness', 'oiliness', 'enlargedPores', 'dullness', 'texture'],
-      'moisturizer': ['dryness', 'sensitivity', 'oiliness', 'lossFirmness', 'redness', 'enlargedPores', 'texture', 'roughness'],
-      'sunscreen': ['darkSpots', 'fineLines', 'sensitivity', 'hyperpigmentation', 'acne', 'oiliness', 'lossFirmness'],
-      'treatments': ['acne', 'fineLines', 'darkSpots', 'redness', 'lossFirmness', 'hyperpigmentation', 'enlargedPores', 'dullness', 'texture', 'roughness']
+      'cleanser': ['acne', 'oiliness', 'sensitivity', 'dryness', 'redness', 'enlargedPores', 'dullness', 'texture', 'roughness', 'cloggedPores', 'flakiness', 'burning', 'stinging', 'crowFeet', 'foreheadLines', 'marionetteLines', 'eyeBags', 'darkCircles', 'puffyEyes', 'dryLips', 'chappedLips', 'lipLines'],
+      'serum': ['darkSpots', 'fineLines', 'acne', 'dryness', 'lossFirmness', 'hyperpigmentation', 'redness', 'oiliness', 'enlargedPores', 'dullness', 'texture', 'cloggedPores', 'flakiness', 'burning', 'stinging', 'crowFeet', 'foreheadLines', 'marionetteLines', 'eyeBags', 'darkCircles', 'puffyEyes', 'dryLips', 'chappedLips', 'lipLines'],
+      'moisturizer': ['dryness', 'sensitivity', 'oiliness', 'lossFirmness', 'redness', 'enlargedPores', 'texture', 'roughness', 'cloggedPores', 'flakiness', 'burning', 'stinging', 'crowFeet', 'foreheadLines', 'marionetteLines', 'eyeBags', 'darkCircles', 'puffyEyes', 'dryLips', 'chappedLips', 'lipLines'],
+      'sunscreen': ['darkSpots', 'fineLines', 'sensitivity', 'hyperpigmentation', 'acne', 'oiliness', 'lossFirmness', 'crowFeet', 'foreheadLines', 'marionetteLines', 'eyeBags', 'darkCircles', 'puffyEyes', 'dryLips', 'chappedLips', 'lipLines'],
+      'treatments': ['acne', 'fineLines', 'darkSpots', 'redness', 'lossFirmness', 'hyperpigmentation', 'enlargedPores', 'dullness', 'texture', 'roughness', 'cloggedPores', 'flakiness', 'burning', 'stinging', 'crowFeet', 'foreheadLines', 'marionetteLines', 'eyeBags', 'darkCircles', 'puffyEyes', 'dryLips', 'chappedLips', 'lipLines']
     };
     
     const relevantSymptoms = categorySymptomMap[category] || [];
@@ -421,14 +421,14 @@ Keep the response concise and practical. Focus on evidence-based recommendations
         'treatments': '• Targets melanin production'
       },
       'fineLines': {
-        'cleanser': '• Prepares for active ingredients',
+        'cleanser': '• Gentle cleansing for aging skin',
         'serum': '• Stimulates collagen',
         'moisturizer': '• Plumps fine lines',
         'sunscreen': '• Prevents photoaging',
         'treatments': '• Increases cell turnover'
       },
       'lossFirmness': {
-        'cleanser': '• Prepares skin',
+        'cleanser': '• Gentle cleansing for mature skin',
         'serum': '• Boosts collagen synthesis',
         'moisturizer': '• Improves elasticity',
         'sunscreen': '• Prevents collagen breakdown',
@@ -468,6 +468,97 @@ Keep the response concise and practical. Focus on evidence-based recommendations
         'moisturizer': '• Improves texture',
         'sunscreen': '• Smooth finish',
         'treatments': '• Removes dead cells'
+      },
+      'cloggedPores': {
+        'cleanser': '• Deep cleansing action',
+        'serum': '• Dissolves pore buildup',
+        'moisturizer': '• Non-comedogenic',
+        'sunscreen': '• Won\'t clog pores',
+        'treatments': '• Chemical exfoliation'
+      },
+      'flakiness': {
+        'cleanser': '• Gentle exfoliation',
+        'serum': '• Hydrates dry patches',
+        'moisturizer': '• Repairs skin barrier',
+        'sunscreen': '• Moisturizing formula',
+        'treatments': '• Removes dead skin'
+      },
+      'burning': {
+        'cleanser': '• Cooling formula',
+        'serum': '• Soothes irritation',
+        'moisturizer': '• Calms burning',
+        'sunscreen': '• Gentle protection',
+        'treatments': '• Reduces inflammation'
+      },
+      'stinging': {
+        'cleanser': '• pH-balanced formula',
+        'serum': '• Strengthens barrier',
+        'moisturizer': '• Soothes stinging',
+        'sunscreen': '• Non-irritating',
+        'treatments': '• Gentle ingredients'
+      },
+      'crowFeet': {
+        'cleanser': '• Gentle eye area cleansing',
+        'serum': '• Targets fine lines',
+        'moisturizer': '• Plumps eye area',
+        'sunscreen': '• Prevents eye aging',
+        'treatments': '• Stimulates collagen'
+      },
+      'foreheadLines': {
+        'cleanser': '• Gentle cleansing for expression lines',
+        'serum': '• Smooths forehead',
+        'moisturizer': '• Plumps lines',
+        'sunscreen': '• Prevents aging',
+        'treatments': '• Reduces expression lines'
+      },
+      'marionetteLines': {
+        'cleanser': '• Gentle cleansing for mouth area',
+        'serum': '• Lifts mouth area',
+        'moisturizer': '• Plumps lines',
+        'sunscreen': '• Prevents aging',
+        'treatments': '• Stimulates collagen'
+      },
+      'eyeBags': {
+        'cleanser': '• Gentle eye area cleansing',
+        'serum': '• Reduces puffiness',
+        'moisturizer': '• Depuffs eye area',
+        'sunscreen': '• Prevents eye aging',
+        'treatments': '• Stimulates drainage'
+      },
+      'darkCircles': {
+        'cleanser': '• Gentle eye area cleansing',
+        'serum': '• Brightens under eyes',
+        'moisturizer': '• Conceals darkness',
+        'sunscreen': '• Prevents darkening',
+        'treatments': '• Reduces pigmentation'
+      },
+      'puffyEyes': {
+        'cleanser': '• Gentle eye area cleansing',
+        'serum': '• Reduces swelling',
+        'moisturizer': '• Depuffs eyes',
+        'sunscreen': '• Prevents eye aging',
+        'treatments': '• Stimulates drainage'
+      },
+      'dryLips': {
+        'cleanser': '• Gentle on lips',
+        'serum': '• Hydrates lips',
+        'moisturizer': '• Moisturizes lips',
+        'sunscreen': '• Protects lips',
+        'treatments': '• Repairs lip barrier'
+      },
+      'chappedLips': {
+        'cleanser': '• Gentle on lips',
+        'serum': '• Heals chapped lips',
+        'moisturizer': '• Repairs lip barrier',
+        'sunscreen': '• Protects lips',
+        'treatments': '• Exfoliates dead skin'
+      },
+      'lipLines': {
+        'cleanser': '• Gentle lip area cleansing',
+        'serum': '• Smooths lip lines',
+        'moisturizer': '• Plumps lip area',
+        'sunscreen': '• Prevents lip aging',
+        'treatments': '• Stimulates collagen'
       }
     };
     
@@ -488,17 +579,18 @@ Keep the response concise and practical. Focus on evidence-based recommendations
     );
     
     // Prioritize based on symptoms with more specific targeting
-    if (symptoms.includes('sensitivity') || symptoms.includes('rosacea')) {
+    if (symptoms.includes('sensitivity') || symptoms.includes('rosacea') || symptoms.includes('burning') || symptoms.includes('stinging')) {
       const sensitiveOptions = suitableCleansers.filter(cleanser => 
         cleanser.brand === 'Aveeno' || cleanser.brand === 'La Roche-Posay' || cleanser.brand === 'Cetaphil' ||
-        cleanser.ingredients.includes('Ceramides') || cleanser.ingredients.includes('Glycerin')
+        cleanser.ingredients.includes('Ceramides') || cleanser.ingredients.includes('Glycerin') ||
+        cleanser.ingredients.includes('Panthenol') || cleanser.ingredients.includes('Aloe Vera')
       );
       if (sensitiveOptions.length > 0) {
         return this.getRandomProduct(sensitiveOptions, 'Cleanser');
       }
     }
     
-    if (symptoms.includes('acne') || symptoms.includes('oiliness')) {
+    if (symptoms.includes('acne') || symptoms.includes('oiliness') || symptoms.includes('cloggedPores')) {
       const acneOptions = suitableCleansers.filter(cleanser => 
         (cleanser.brand === 'CeraVe' || cleanser.brand === 'La Roche-Posay') ||
         cleanser.ingredients.includes('Niacinamide') || cleanser.ingredients.includes('Salicylic Acid') ||
@@ -509,23 +601,35 @@ Keep the response concise and practical. Focus on evidence-based recommendations
       }
     }
     
-    if (symptoms.includes('dryness')) {
+    if (symptoms.includes('dryness') || symptoms.includes('flakiness') || symptoms.includes('dryLips') || symptoms.includes('chappedLips')) {
       const hydratingOptions = suitableCleansers.filter(cleanser => 
         cleanser.ingredients.includes('Hyaluronic Acid') || cleanser.ingredients.includes('Glycerin') ||
-        cleanser.ingredients.includes('Ceramides') || cleanser.brand === 'CeraVe'
+        cleanser.ingredients.includes('Ceramides') || cleanser.brand === 'CeraVe' ||
+        cleanser.ingredients.includes('Squalane') || cleanser.ingredients.includes('Jojoba Oil')
       );
       if (hydratingOptions.length > 0) {
         return this.getRandomProduct(hydratingOptions, 'Cleanser');
       }
     }
     
-    if (symptoms.includes('enlargedPores')) {
+    if (symptoms.includes('enlargedPores') || symptoms.includes('cloggedPores')) {
       const poreOptions = suitableCleansers.filter(cleanser => 
         cleanser.ingredients.includes('Salicylic Acid') || cleanser.ingredients.includes('BHA') ||
         cleanser.ingredients.includes('Clay') || cleanser.brand === 'COSRX'
       );
       if (poreOptions.length > 0) {
         return this.getRandomProduct(poreOptions, 'Cleanser');
+      }
+    }
+    
+    if (symptoms.includes('eyeBags') || symptoms.includes('darkCircles') || symptoms.includes('puffyEyes') || symptoms.includes('crowFeet')) {
+      const gentleOptions = suitableCleansers.filter(cleanser => 
+        cleanser.brand === 'Aveeno' || cleanser.brand === 'Cetaphil' || cleanser.brand === 'La Roche-Posay' ||
+        cleanser.ingredients.includes('Ceramides') || cleanser.ingredients.includes('Glycerin') ||
+        !cleanser.ingredients.includes('Fragrance')
+      );
+      if (gentleOptions.length > 0) {
+        return this.getRandomProduct(gentleOptions, 'Cleanser');
       }
     }
     
@@ -539,7 +643,7 @@ Keep the response concise and practical. Focus on evidence-based recommendations
     const budgetRange = this.getBudgetRangeFromPrice(budget);
     
     // Morning serums - more precise ingredient targeting
-    if (symptoms.includes('acne') || symptoms.includes('oiliness') || symptoms.includes('blackheads')) {
+    if (symptoms.includes('acne') || symptoms.includes('oiliness') || symptoms.includes('blackheads') || symptoms.includes('cloggedPores')) {
       const niacinamideOptions = productDatabase.serums.filter(serum => 
         serum.priceRange === budgetRange && 
         (serum.name.toLowerCase().includes('niacinamide') || 
@@ -551,7 +655,7 @@ Keep the response concise and practical. Focus on evidence-based recommendations
       }
     }
     
-    if (symptoms.includes('darkSpots') || symptoms.includes('hyperpigmentation') || symptoms.includes('dullness')) {
+    if (symptoms.includes('darkSpots') || symptoms.includes('hyperpigmentation') || symptoms.includes('dullness') || symptoms.includes('darkCircles')) {
       const vitaminCOptions = productDatabase.serums.filter(serum => 
         serum.priceRange === budgetRange && 
         (serum.name.toLowerCase().includes('vitamin c') || 
@@ -564,7 +668,7 @@ Keep the response concise and practical. Focus on evidence-based recommendations
       }
     }
     
-    if (symptoms.includes('dryness') || symptoms.includes('dehydration')) {
+    if (symptoms.includes('dryness') || symptoms.includes('dehydration') || symptoms.includes('flakiness') || symptoms.includes('dryLips') || symptoms.includes('chappedLips')) {
       const hyaluronicOptions = productDatabase.serums.filter(serum => 
         serum.priceRange === budgetRange && 
         (serum.name.toLowerCase().includes('hyaluronic') || 
@@ -576,7 +680,7 @@ Keep the response concise and practical. Focus on evidence-based recommendations
       }
     }
     
-    if (symptoms.includes('lossFirmness') || symptoms.includes('fineLines')) {
+    if (symptoms.includes('lossFirmness') || symptoms.includes('fineLines') || symptoms.includes('crowFeet') || symptoms.includes('foreheadLines') || symptoms.includes('marionetteLines') || symptoms.includes('lipLines')) {
       const peptideOptions = productDatabase.serums.filter(serum => 
         serum.priceRange === budgetRange && 
         (serum.ingredients.includes('Peptides') ||
@@ -589,21 +693,34 @@ Keep the response concise and practical. Focus on evidence-based recommendations
       }
     }
     
-    if (symptoms.includes('redness') || symptoms.includes('sensitivity')) {
+    if (symptoms.includes('redness') || symptoms.includes('sensitivity') || symptoms.includes('burning') || symptoms.includes('stinging') || symptoms.includes('rosacea')) {
       const calmingOptions = productDatabase.serums.filter(serum => 
         serum.priceRange === budgetRange && 
         (serum.ingredients.includes('Centella') ||
          serum.ingredients.includes('Madecassoside') ||
          serum.ingredients.includes('Panthenol') ||
-         serum.ingredients.includes('Aloe Vera'))
+         serum.ingredients.includes('Aloe Vera') ||
+         serum.ingredients.includes('Niacinamide'))
       );
       if (calmingOptions.length > 0) {
         morning.push(this.getRandomProduct(calmingOptions, 'Serum'));
       }
     }
     
+    if (symptoms.includes('eyeBags') || symptoms.includes('puffyEyes')) {
+      const caffeineOptions = productDatabase.serums.filter(serum => 
+        serum.priceRange === budgetRange && 
+        (serum.ingredients.includes('Caffeine') ||
+         serum.name.toLowerCase().includes('eye') ||
+         serum.name.toLowerCase().includes('depuff'))
+      );
+      if (caffeineOptions.length > 0) {
+        morning.push(this.getRandomProduct(caffeineOptions, 'Serum'));
+      }
+    }
+    
     // Evening serums - more precise targeting
-    if (symptoms.includes('fineLines') || symptoms.includes('wrinkles') || symptoms.includes('texture')) {
+    if (symptoms.includes('fineLines') || symptoms.includes('wrinkles') || symptoms.includes('texture') || symptoms.includes('crowFeet') || symptoms.includes('foreheadLines') || symptoms.includes('marionetteLines') || symptoms.includes('lipLines')) {
       const retinolOptions = productDatabase.treatments.filter(treatment => 
         treatment.priceRange === budgetRange && 
         (treatment.category === 'Retinol' || 
@@ -615,7 +732,7 @@ Keep the response concise and practical. Focus on evidence-based recommendations
       }
     }
     
-    if (symptoms.includes('acne') || symptoms.includes('redness')) {
+    if (symptoms.includes('acne') || symptoms.includes('redness') || symptoms.includes('rosacea')) {
       const azelaicOptions = productDatabase.treatments.filter(treatment => 
         treatment.priceRange === budgetRange && 
         treatment.ingredients.includes('Azelaic Acid')
@@ -625,12 +742,14 @@ Keep the response concise and practical. Focus on evidence-based recommendations
       }
     }
     
-    if (symptoms.includes('enlargedPores') || symptoms.includes('texture')) {
+    if (symptoms.includes('enlargedPores') || symptoms.includes('texture') || symptoms.includes('cloggedPores')) {
       const exfoliantOptions = productDatabase.treatments.filter(treatment => 
         treatment.priceRange === budgetRange && 
         (treatment.ingredients.includes('Glycolic Acid') ||
          treatment.ingredients.includes('Lactic Acid') ||
-         treatment.ingredients.includes('AHA'))
+         treatment.ingredients.includes('AHA') ||
+         treatment.ingredients.includes('Salicylic Acid') ||
+         treatment.ingredients.includes('BHA'))
       );
       if (exfoliantOptions.length > 0) {
         evening.push(this.getRandomProduct(exfoliantOptions, 'Treatment'));
@@ -646,29 +765,30 @@ Keep the response concise and practical. Focus on evidence-based recommendations
       moisturizer.priceRange === budgetRange
     );
     
-    if (symptoms.includes('dryness') || symptoms.includes('dehydration')) {
+    if (symptoms.includes('dryness') || symptoms.includes('dehydration') || symptoms.includes('flakiness') || symptoms.includes('dryLips') || symptoms.includes('chappedLips')) {
       const hydratingOptions = suitableMoisturizers.filter(moisturizer => 
         moisturizer.brand === 'Neutrogena' || moisturizer.brand === 'Aveeno' || moisturizer.brand === 'First Aid Beauty' ||
         moisturizer.ingredients.includes('Hyaluronic Acid') || moisturizer.ingredients.includes('Glycerin') ||
-        moisturizer.ingredients.includes('Ceramides')
+        moisturizer.ingredients.includes('Ceramides') || moisturizer.ingredients.includes('Squalane') ||
+        moisturizer.ingredients.includes('Jojoba Oil')
       );
       if (hydratingOptions.length > 0) {
         return this.getRandomProduct(hydratingOptions, 'Moisturizer');
       }
     }
     
-    if (symptoms.includes('sensitivity') || symptoms.includes('rosacea')) {
+    if (symptoms.includes('sensitivity') || symptoms.includes('rosacea') || symptoms.includes('burning') || symptoms.includes('stinging')) {
       const sensitiveOptions = suitableMoisturizers.filter(moisturizer => 
         moisturizer.brand === 'Aveeno' || moisturizer.brand === 'First Aid Beauty' || moisturizer.brand === 'CeraVe' ||
         moisturizer.ingredients.includes('Ceramides') || moisturizer.ingredients.includes('Panthenol') ||
-        !moisturizer.ingredients.includes('Fragrance')
+        moisturizer.ingredients.includes('Aloe Vera') || !moisturizer.ingredients.includes('Fragrance')
       );
       if (sensitiveOptions.length > 0) {
         return this.getRandomProduct(sensitiveOptions, 'Moisturizer');
       }
     }
     
-    if (symptoms.includes('oiliness')) {
+    if (symptoms.includes('oiliness') || symptoms.includes('cloggedPores')) {
       const oilControlOptions = suitableMoisturizers.filter(moisturizer => 
         moisturizer.ingredients.includes('Niacinamide') || moisturizer.ingredients.includes('Zinc') ||
         moisturizer.name.toLowerCase().includes('gel') || moisturizer.name.toLowerCase().includes('lightweight')
@@ -678,13 +798,23 @@ Keep the response concise and practical. Focus on evidence-based recommendations
       }
     }
     
-    if (symptoms.includes('lossFirmness')) {
+    if (symptoms.includes('lossFirmness') || symptoms.includes('fineLines') || symptoms.includes('crowFeet') || symptoms.includes('foreheadLines') || symptoms.includes('marionetteLines') || symptoms.includes('lipLines')) {
       const firmingOptions = suitableMoisturizers.filter(moisturizer => 
         moisturizer.ingredients.includes('Peptides') || moisturizer.ingredients.includes('Collagen') ||
-        moisturizer.ingredients.includes('Elastin')
+        moisturizer.ingredients.includes('Retinol') || moisturizer.ingredients.includes('Matrixyl')
       );
       if (firmingOptions.length > 0) {
         return this.getRandomProduct(firmingOptions, 'Moisturizer');
+      }
+    }
+    
+    if (symptoms.includes('eyeBags') || symptoms.includes('darkCircles') || symptoms.includes('puffyEyes')) {
+      const eyeOptions = suitableMoisturizers.filter(moisturizer => 
+        moisturizer.ingredients.includes('Caffeine') || moisturizer.ingredients.includes('Vitamin K') ||
+        moisturizer.name.toLowerCase().includes('eye') || moisturizer.name.toLowerCase().includes('depuff')
+      );
+      if (eyeOptions.length > 0) {
+        return this.getRandomProduct(eyeOptions, 'Moisturizer');
       }
     }
     
@@ -698,34 +828,53 @@ Keep the response concise and practical. Focus on evidence-based recommendations
       sunscreen.priceRange === budgetRange
     );
     
-    if (symptoms.includes('sensitivity') || symptoms.includes('rosacea')) {
-      const sensitiveOptions = suitableSunscreens.filter(sunscreen => 
-        sunscreen.brand === 'CeraVe' || sunscreen.brand === 'Aveeno' || sunscreen.brand === 'La Roche-Posay' ||
+    if (symptoms.includes('sensitivity') || symptoms.includes('rosacea') || symptoms.includes('burning') || symptoms.includes('stinging')) {
+      const mineralOptions = suitableSunscreens.filter(sunscreen => 
         sunscreen.ingredients.includes('Zinc Oxide') || sunscreen.ingredients.includes('Titanium Dioxide') ||
-        !sunscreen.ingredients.includes('Fragrance')
+        sunscreen.brand === 'Aveeno' || sunscreen.brand === 'La Roche-Posay' || sunscreen.brand === 'CeraVe'
       );
-      if (sensitiveOptions.length > 0) {
-        return this.getRandomProduct(sensitiveOptions, 'Sunscreen');
+      if (mineralOptions.length > 0) {
+        return this.getRandomProduct(mineralOptions, 'Sunscreen');
       }
     }
     
-    if (symptoms.includes('acne') || symptoms.includes('oiliness')) {
-      const acneOptions = suitableSunscreens.filter(sunscreen => 
-        sunscreen.ingredients.includes('Niacinamide') || sunscreen.name.toLowerCase().includes('oil-free') ||
-        sunscreen.name.toLowerCase().includes('matte')
+    if (symptoms.includes('acne') || symptoms.includes('oiliness') || symptoms.includes('cloggedPores')) {
+      const nonComedogenicOptions = suitableSunscreens.filter(sunscreen => 
+        sunscreen.name.toLowerCase().includes('oil free') || sunscreen.name.toLowerCase().includes('non comedogenic') ||
+        sunscreen.ingredients.includes('Niacinamide') || sunscreen.brand === 'Neutrogena'
       );
-      if (acneOptions.length > 0) {
-        return this.getRandomProduct(acneOptions, 'Sunscreen');
+      if (nonComedogenicOptions.length > 0) {
+        return this.getRandomProduct(nonComedogenicOptions, 'Sunscreen');
       }
     }
     
-    if (symptoms.includes('darkSpots') || symptoms.includes('hyperpigmentation')) {
-      const brighteningOptions = suitableSunscreens.filter(sunscreen => 
-        sunscreen.ingredients.includes('Vitamin C') || sunscreen.ingredients.includes('Niacinamide') ||
-        sunscreen.name.toLowerCase().includes('brightening')
+    if (symptoms.includes('darkSpots') || symptoms.includes('hyperpigmentation') || symptoms.includes('darkCircles')) {
+      const broadSpectrumOptions = suitableSunscreens.filter(sunscreen => 
+        sunscreen.ingredients.includes('Zinc Oxide') || sunscreen.ingredients.includes('Titanium Dioxide') ||
+        sunscreen.ingredients.includes('Avobenzone') || sunscreen.name.toLowerCase().includes('broad spectrum')
       );
-      if (brighteningOptions.length > 0) {
-        return this.getRandomProduct(brighteningOptions, 'Sunscreen');
+      if (broadSpectrumOptions.length > 0) {
+        return this.getRandomProduct(broadSpectrumOptions, 'Sunscreen');
+      }
+    }
+    
+    if (symptoms.includes('dryness') || symptoms.includes('flakiness') || symptoms.includes('dryLips') || symptoms.includes('chappedLips')) {
+      const hydratingOptions = suitableSunscreens.filter(sunscreen => 
+        sunscreen.ingredients.includes('Hyaluronic Acid') || sunscreen.ingredients.includes('Glycerin') ||
+        sunscreen.ingredients.includes('Ceramides') || sunscreen.name.toLowerCase().includes('moisturizing')
+      );
+      if (hydratingOptions.length > 0) {
+        return this.getRandomProduct(hydratingOptions, 'Sunscreen');
+      }
+    }
+    
+    if (symptoms.includes('fineLines') || symptoms.includes('crowFeet') || symptoms.includes('foreheadLines') || symptoms.includes('marionetteLines') || symptoms.includes('lipLines')) {
+      const antiAgingOptions = suitableSunscreens.filter(sunscreen => 
+        sunscreen.ingredients.includes('Peptides') || sunscreen.ingredients.includes('Antioxidants') ||
+        sunscreen.ingredients.includes('Vitamin C') || sunscreen.ingredients.includes('Vitamin E')
+      );
+      if (antiAgingOptions.length > 0) {
+        return this.getRandomProduct(antiAgingOptions, 'Sunscreen');
       }
     }
     
@@ -737,23 +886,72 @@ Keep the response concise and practical. Focus on evidence-based recommendations
     const treatments: ProductRecommendation[] = [];
     const budgetRange = this.getBudgetRangeFromPrice(budget);
     
-    if (symptoms.includes('texture') || symptoms.includes('roughness') || symptoms.includes('enlargedPores')) {
-      const exfoliantOptions = productDatabase.treatments.filter(treatment => 
+    if (symptoms.includes('acne') || symptoms.includes('blackheads') || symptoms.includes('whiteheads') || symptoms.includes('cloggedPores')) {
+      const acneTreatments = productDatabase.treatments.filter(treatment => 
         treatment.priceRange === budgetRange && 
-        (treatment.ingredients.includes('Glycolic Acid') || treatment.ingredients.includes('Salicylic Acid') || treatment.ingredients.includes('AHA') || treatment.ingredients.includes('BHA'))
+        (treatment.ingredients.includes('Salicylic Acid') || treatment.ingredients.includes('Benzoyl Peroxide') ||
+         treatment.ingredients.includes('Tea Tree Oil') || treatment.ingredients.includes('Azelaic Acid'))
       );
-      if (exfoliantOptions.length > 0) {
-        treatments.push(this.getRandomProduct(exfoliantOptions, 'Exfoliant'));
+      if (acneTreatments.length > 0) {
+        treatments.push(this.getRandomProduct(acneTreatments, 'Treatment'));
       }
     }
     
-    if (symptoms.includes('fineLines') || symptoms.includes('wrinkles')) {
-      const antiAgingOptions = productDatabase.treatments.filter(treatment => 
+    if (symptoms.includes('fineLines') || symptoms.includes('wrinkles') || symptoms.includes('crowFeet') || symptoms.includes('foreheadLines') || symptoms.includes('marionetteLines') || symptoms.includes('lipLines')) {
+      const antiAgingTreatments = productDatabase.treatments.filter(treatment => 
         treatment.priceRange === budgetRange && 
-        (treatment.category === 'Retinol' || treatment.ingredients.includes('Retinol') || treatment.ingredients.includes('Peptides'))
+        (treatment.ingredients.includes('Retinol') || treatment.ingredients.includes('Retinaldehyde') ||
+         treatment.ingredients.includes('Peptides') || treatment.ingredients.includes('Matrixyl'))
       );
-      if (antiAgingOptions.length > 0) {
-        treatments.push(this.getRandomProduct(antiAgingOptions, 'Retinol'));
+      if (antiAgingTreatments.length > 0) {
+        treatments.push(this.getRandomProduct(antiAgingTreatments, 'Treatment'));
+      }
+    }
+    
+    if (symptoms.includes('darkSpots') || symptoms.includes('hyperpigmentation') || symptoms.includes('darkCircles')) {
+      const brighteningTreatments = productDatabase.treatments.filter(treatment => 
+        treatment.priceRange === budgetRange && 
+        (treatment.ingredients.includes('Vitamin C') || treatment.ingredients.includes('Ascorbic Acid') ||
+         treatment.ingredients.includes('Kojic Acid') || treatment.ingredients.includes('Alpha Arbutin') ||
+         treatment.ingredients.includes('Niacinamide'))
+      );
+      if (brighteningTreatments.length > 0) {
+        treatments.push(this.getRandomProduct(brighteningTreatments, 'Treatment'));
+      }
+    }
+    
+    if (symptoms.includes('texture') || symptoms.includes('roughness') || symptoms.includes('enlargedPores')) {
+      const exfoliatingTreatments = productDatabase.treatments.filter(treatment => 
+        treatment.priceRange === budgetRange && 
+        (treatment.ingredients.includes('Glycolic Acid') || treatment.ingredients.includes('Lactic Acid') ||
+         treatment.ingredients.includes('AHA') || treatment.ingredients.includes('BHA') ||
+         treatment.ingredients.includes('Urea'))
+      );
+      if (exfoliatingTreatments.length > 0) {
+        treatments.push(this.getRandomProduct(exfoliatingTreatments, 'Treatment'));
+      }
+    }
+    
+    if (symptoms.includes('redness') || symptoms.includes('rosacea') || symptoms.includes('sensitivity') || symptoms.includes('burning') || symptoms.includes('stinging')) {
+      const calmingTreatments = productDatabase.treatments.filter(treatment => 
+        treatment.priceRange === budgetRange && 
+        (treatment.ingredients.includes('Centella') || treatment.ingredients.includes('Madecassoside') ||
+         treatment.ingredients.includes('Panthenol') || treatment.ingredients.includes('Aloe Vera') ||
+         treatment.ingredients.includes('Azelaic Acid'))
+      );
+      if (calmingTreatments.length > 0) {
+        treatments.push(this.getRandomProduct(calmingTreatments, 'Treatment'));
+      }
+    }
+    
+    if (symptoms.includes('eyeBags') || symptoms.includes('puffyEyes')) {
+      const eyeTreatments = productDatabase.treatments.filter(treatment => 
+        treatment.priceRange === budgetRange && 
+        (treatment.ingredients.includes('Caffeine') || treatment.ingredients.includes('Vitamin K') ||
+         treatment.name.toLowerCase().includes('eye') || treatment.name.toLowerCase().includes('depuff'))
+      );
+      if (eyeTreatments.length > 0) {
+        treatments.push(this.getRandomProduct(eyeTreatments, 'Treatment'));
       }
     }
     
