@@ -3,12 +3,12 @@ import * as Haptics from 'expo-haptics';
 import { useRouter } from 'expo-router';
 import React, { useRef, useState } from 'react';
 import {
-  Dimensions,
-  ScrollView,
-  StyleSheet,
-  Text,
-  TouchableOpacity,
-  View
+    Dimensions,
+    ScrollView,
+    StyleSheet,
+    Text,
+    TouchableOpacity,
+    View
 } from 'react-native';
 import { useOnboarding } from '../contexts/OnboardingContext';
 
@@ -106,7 +106,7 @@ export default function OnboardingScreen() {
     <View key={slide.id} style={styles.slide}>
       <View style={styles.iconContainer}>
         <View style={styles.iconBackground}>
-          <Ionicons name={slide.icon as any} size={60} color="#8B5CF6" />
+          <Ionicons name={slide.icon as any} size={60} color="#5493eb" />
         </View>
       </View>
       
@@ -261,7 +261,7 @@ export default function OnboardingScreen() {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: '#1A1A1A',
+    backgroundColor: '#ffffff',
   },
   backgroundGradient: {
     position: 'absolute',
@@ -269,7 +269,7 @@ const styles = StyleSheet.create({
     left: 0,
     right: 0,
     bottom: 0,
-    backgroundColor: '#1A1A1A',
+    backgroundColor: '#ffffff',
   },
   skipButton: {
     position: 'absolute',
@@ -280,7 +280,7 @@ const styles = StyleSheet.create({
     paddingVertical: 8,
   },
   skipText: {
-    color: '#8B5CF6',
+    color: '#5493eb',
     fontSize: 16,
     fontWeight: '600',
   },
@@ -303,29 +303,29 @@ const styles = StyleSheet.create({
     width: 120,
     height: 120,
     borderRadius: 60,
-    backgroundColor: 'rgba(139, 92, 246, 0.1)',
+    backgroundColor: 'rgba(84, 147, 235, 0.1)',
     justifyContent: 'center',
     alignItems: 'center',
     borderWidth: 2,
-    borderColor: 'rgba(139, 92, 246, 0.3)',
+    borderColor: 'rgba(84, 147, 235, 0.3)',
   },
   title: {
     fontSize: 28,
     fontWeight: 'bold',
-    color: 'white',
+    color: '#11181C',
     textAlign: 'center',
     marginBottom: 8,
   },
   subtitle: {
     fontSize: 18,
-    color: '#8B5CF6',
+    color: '#5493eb',
     textAlign: 'center',
     marginBottom: 20,
     fontWeight: '600',
   },
   description: {
     fontSize: 16,
-    color: '#A0A0A0',
+    color: '#687076',
     textAlign: 'center',
     lineHeight: 24,
   },
@@ -342,7 +342,7 @@ const styles = StyleSheet.create({
     width: 40,
     height: 40,
     borderRadius: 20,
-    backgroundColor: '#8B5CF6',
+    backgroundColor: '#5493eb',
     justifyContent: 'center',
     alignItems: 'center',
     marginRight: 16,
@@ -353,7 +353,7 @@ const styles = StyleSheet.create({
     fontWeight: 'bold',
   },
   stepText: {
-    color: 'white',
+    color: '#11181C',
     fontSize: 16,
     fontWeight: '500',
   },
@@ -367,12 +367,12 @@ const styles = StyleSheet.create({
     paddingBottom: 20,
   },
   disclaimerBox: {
-    backgroundColor: 'rgba(255, 255, 255, 0.05)',
+    backgroundColor: 'rgba(84, 147, 235, 0.05)',
     borderRadius: 12,
     padding: 20,
     marginBottom: 16,
     borderWidth: 1,
-    borderColor: 'rgba(139, 92, 246, 0.2)',
+    borderColor: 'rgba(84, 147, 235, 0.2)',
   },
   disclaimerHeader: {
     flexDirection: 'row',
@@ -380,13 +380,13 @@ const styles = StyleSheet.create({
     marginBottom: 12,
   },
   disclaimerTitle: {
-    color: 'white',
+    color: '#11181C',
     fontSize: 16,
     fontWeight: 'bold',
     marginLeft: 8,
   },
   disclaimerText: {
-    color: '#A0A0A0',
+    color: '#687076',
     fontSize: 14,
     lineHeight: 20,
   },
@@ -403,16 +403,16 @@ const styles = StyleSheet.create({
     height: 24,
     borderRadius: 6,
     borderWidth: 2,
-    borderColor: '#8B5CF6',
+    borderColor: '#5493eb',
     marginRight: 12,
     justifyContent: 'center',
     alignItems: 'center',
   },
   checkboxChecked: {
-    backgroundColor: '#8B5CF6',
+    backgroundColor: '#5493eb',
   },
   agreementText: {
-    color: 'white',
+    color: '#11181C',
     fontSize: 14,
     flex: 1,
   },
@@ -426,11 +426,11 @@ const styles = StyleSheet.create({
     width: 8,
     height: 8,
     borderRadius: 4,
-    backgroundColor: 'rgba(139, 92, 246, 0.3)',
+    backgroundColor: 'rgba(84, 147, 235, 0.3)',
     marginHorizontal: 4,
   },
   paginationDotActive: {
-    backgroundColor: '#8B5CF6',
+    backgroundColor: '#5493eb',
     width: 24,
   },
   buttonContainer: {
@@ -438,14 +438,14 @@ const styles = StyleSheet.create({
     paddingBottom: 40,
   },
   nextButton: {
-    backgroundColor: '#8B5CF6',
+    backgroundColor: '#5493eb',
     borderRadius: 12,
     paddingVertical: 16,
     paddingHorizontal: 32,
     flexDirection: 'row',
     justifyContent: 'center',
     alignItems: 'center',
-    shadowColor: '#8B5CF6',
+    shadowColor: '#5493eb',
     shadowOffset: {
       width: 0,
       height: 4,
@@ -455,7 +455,7 @@ const styles = StyleSheet.create({
     elevation: 8,
   },
   nextButtonDisabled: {
-    backgroundColor: 'rgba(139, 92, 246, 0.3)',
+    backgroundColor: 'rgba(84, 147, 235, 0.3)',
     shadowOpacity: 0.1,
   },
   nextButtonText: {

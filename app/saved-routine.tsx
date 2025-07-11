@@ -13,8 +13,8 @@ export default function SavedRoutineScreen() {
   
   const backgroundColor = useThemeColor({}, 'background');
   const textColor = useThemeColor({}, 'text');
-  const purpleColor = '#8B5CF6';
-  const cardColor = '#1A1A1A';
+  const purpleColor = '#5493eb';
+  const cardColor = '#f8f9fa';
 
   // Find the saved routine by ID
   const routineId = params.id as string;
@@ -35,27 +35,8 @@ export default function SavedRoutineScreen() {
   };
 
   // Function to get appropriate Ionicons based on product image emoji
-  const getProductIcon = (imageEmoji: string) => {
-    switch (imageEmoji) {
-      case '🧴':
-        return 'water-outline';
-      case '💧':
-        return 'water-outline';
-      case '🍊':
-        return 'nutrition-outline';
-      case '🌙':
-        return 'moon-outline';
-      case '☀️':
-        return 'sunny-outline';
-      case '🍯':
-        return 'flower-outline';
-      case '🌹':
-        return 'rose-outline';
-      case '🌟':
-        return 'star-outline';
-      default:
-        return 'flask-outline';
-    }
+  const getProductIcon = (iconName: string) => {
+    return (iconName as any) || 'flask-outline';
   };
 
   const ProductCard = ({ product }: { product: any }) => (
@@ -266,7 +247,7 @@ const styles = StyleSheet.create({
     width: 44,
     height: 44,
     borderRadius: 22,
-    backgroundColor: 'rgba(255,255,255,0.1)',
+    backgroundColor: 'rgba(84, 147, 235, 0.1)',
     justifyContent: 'center',
     alignItems: 'center',
   },
@@ -278,7 +259,7 @@ const styles = StyleSheet.create({
     width: 44,
     height: 44,
     borderRadius: 22,
-    backgroundColor: 'rgba(255,255,255,0.1)',
+    backgroundColor: 'rgba(84, 147, 235, 0.1)',
     justifyContent: 'center',
     alignItems: 'center',
   },
@@ -322,7 +303,7 @@ const styles = StyleSheet.create({
     borderRadius: 16,
     marginBottom: 30,
     borderWidth: 1,
-    borderColor: 'rgba(139, 92, 246, 0.3)',
+    borderColor: 'rgba(84, 147, 235, 0.3)',
   },
   aiInsightsHeader: {
     flexDirection: 'row',
@@ -361,7 +342,7 @@ const styles = StyleSheet.create({
     width: 28,
     height: 28,
     borderRadius: 14,
-    backgroundColor: '#8B5CF6',
+    backgroundColor: '#5493eb',
     justifyContent: 'center',
     alignItems: 'center',
     marginTop: 4,
@@ -376,7 +357,7 @@ const styles = StyleSheet.create({
     padding: 16,
     borderRadius: 12,
     borderWidth: 1,
-    borderColor: 'rgba(255,255,255,0.1)',
+    borderColor: 'rgba(84, 147, 235, 0.2)',
   },
   productHeader: {
     flexDirection: 'row',
@@ -388,7 +369,7 @@ const styles = StyleSheet.create({
     width: 60,
     height: 60,
     borderRadius: 8,
-    backgroundColor: 'rgba(139, 92, 246, 0.1)',
+    backgroundColor: 'rgba(84, 147, 235, 0.1)',
     justifyContent: 'center',
     alignItems: 'center',
   },
@@ -396,7 +377,7 @@ const styles = StyleSheet.create({
     width: 60,
     height: 60,
     borderRadius: 8,
-    backgroundColor: 'rgba(139, 92, 246, 0.2)',
+    backgroundColor: 'rgba(84, 147, 235, 0.2)',
     justifyContent: 'center',
     alignItems: 'center',
     fontSize: 24,
@@ -448,7 +429,7 @@ const styles = StyleSheet.create({
     padding: 16,
     borderRadius: 12,
     borderWidth: 1,
-    borderColor: 'rgba(255,255,255,0.1)',
+    borderColor: 'rgba(84, 147, 235, 0.2)',
   },
   tipItem: {
     flexDirection: 'row',
@@ -457,7 +438,7 @@ const styles = StyleSheet.create({
     gap: 8,
   },
   tipBullet: {
-    color: '#8B5CF6',
+    color: '#5493eb',
     fontSize: 16,
     fontWeight: 'bold',
     marginTop: 2,

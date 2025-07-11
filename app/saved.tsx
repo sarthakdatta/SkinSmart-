@@ -12,8 +12,8 @@ export default function SavedRoutinesScreen() {
   
   const backgroundColor = useThemeColor({}, 'background');
   const textColor = useThemeColor({}, 'text');
-  const purpleColor = '#8B5CF6';
-  const cardColor = '#1A1A1A';
+  const purpleColor = '#5493eb';
+  const cardColor = '#f8f9fa';
 
   const openRoutine = (routine: any) => {
     Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Light);
@@ -147,7 +147,7 @@ export default function SavedRoutinesScreen() {
               ))
             ) : (
               <View style={[styles.emptyState, { backgroundColor: cardColor }]}>
-                <Ionicons name="bookmark-outline" size={64} color="rgba(255,255,255,0.3)" />
+                <Ionicons name="bookmark-outline" size={64} color="rgba(84, 147, 235, 0.3)" />
                 <Text style={[styles.emptyStateText, { color: textColor }]}>
                   No saved routines yet
                 </Text>
@@ -191,7 +191,7 @@ const styles = StyleSheet.create({
     width: 44,
     height: 44,
     borderRadius: 22,
-    backgroundColor: 'rgba(255,255,255,0.1)',
+    backgroundColor: 'rgba(84, 147, 235, 0.1)',
     justifyContent: 'center',
     alignItems: 'center',
   },
@@ -203,7 +203,7 @@ const styles = StyleSheet.create({
     width: 44,
     height: 44,
     borderRadius: 22,
-    backgroundColor: 'rgba(255,255,255,0.1)',
+    backgroundColor: 'rgba(84, 147, 235, 0.1)',
     justifyContent: 'center',
     alignItems: 'center',
   },
@@ -214,7 +214,7 @@ const styles = StyleSheet.create({
     padding: 16,
     borderRadius: 12,
     borderWidth: 1,
-    borderColor: 'rgba(255,255,255,0.1)',
+    borderColor: 'rgba(84, 147, 235, 0.2)',
     marginBottom: 16,
   },
   routineHeader: {
@@ -266,7 +266,7 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     paddingTop: 12,
     borderTopWidth: 1,
-    borderTopColor: 'rgba(255,255,255,0.1)',
+    borderTopColor: 'rgba(84, 147, 235, 0.2)',
   },
   routineStats: {
     flexDirection: 'row',
@@ -290,7 +290,7 @@ const styles = StyleSheet.create({
     borderRadius: 12,
     alignItems: 'center',
     borderWidth: 1,
-    borderColor: 'rgba(255,255,255,0.1)',
+    borderColor: 'rgba(84, 147, 235, 0.2)',
     marginTop: 40,
   },
   emptyStateText: {

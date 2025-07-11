@@ -67,7 +67,7 @@ export default function SplashScreen({ onFinish }: SplashScreenProps) {
 
   return (
     <LinearGradient
-      colors={['#6B46C1', '#8B5CF6', '#A855F7']}
+      colors={['#5493eb', '#7ba7f0', '#a3c2f4']}
       style={styles.container}
       start={{ x: 0, y: 0 }}
       end={{ x: 1, y: 1 }}

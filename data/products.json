@@ -5,9 +5,9 @@
       "name": "CeraVe Foaming Facial Cleanser",
       "price": "$15.99",
       "description": "Gentle foaming cleanser that removes excess oil and impurities while strengthening the skin barrier with ceramides. Helps reduce oiliness and prevents breakouts without stripping sensitive skin.",
-      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "affiliateLink": "https://amzn.to/40a80U5",
       "category": "Cleanser",
-      "image": "🧴",
+      "image": "water",
       "ingredients": [
         "Ceramides",
         "Hyaluronic Acid",
@@ -22,9 +22,9 @@
       "name": "La Roche-Posay Toleriane Cleanser",
       "price": "$19.99",
       "description": "Soothing moisturizer specifically formulated for sensitive skin and rosacea. Calms redness and irritation while strengthening the skin barrier to prevent further sensitivity.",
-      "affiliateLink": "https://amazon.com/dp/B01N5IB20Q",
+      "affiliateLink": "https://amzn.to/4nH7iYD",
       "category": "Cleanser",
-      "image": "🧴",
+      "image": "water",
       "ingredients": [
         "Ceramide-3",
         "Niacinamide",
@@ -37,11 +37,11 @@
     {
       "id": "fresh_soy_cleanser",
       "name": "Fresh Soy Face Cleanser",
-      "price": "$38.00",
+      "price": "$30.00",
       "description": "Gentle gel cleanser that brightens dull skin and evens skin tone with soy proteins and cucumber. Provides antioxidant protection while maintaining skin's natural moisture balance.",
-      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "affiliateLink": "https://amzn.to/4kumtBy",
       "category": "Cleanser",
-      "image": "🧴",
+      "image": "water",
       "ingredients": [
         "Soy Proteins",
         "Cucumber Extract",
@@ -56,9 +56,9 @@
       "name": "Glossier Milky Jelly Cleanser",
       "price": "$18.00",
       "description": "Gentle cream-to-foam cleanser that removes makeup and impurities without irritating sensitive skin. Soothes redness and maintains skin's natural pH balance.",
-      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "affiliateLink": "https://amzn.to/4kBP2x4",
       "category": "Cleanser",
-      "image": "🧴",
+      "image": "water",
       "ingredients": [
         "Rosewater",
         "Glycerin",
@@ -70,12 +70,12 @@
     },
     {
       "id": "paulas_choice_earth_sourced",
-      "name": "Paula's Choice Earth Sourced Cleanser",
+      "name": "Paula's Choice CLEAR Pore Normalizing Cleanser",
       "price": "$22.00",
       "description": "Natural cleanser with antioxidants that protect against environmental damage and free radicals. Helps repair sun damage and prevents premature aging while gently cleansing.",
-      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "affiliateLink": "https://amzn.to/3GxgwGc",
       "category": "Cleanser",
-      "image": "🧴",
+      "image": "water",
       "ingredients": [
         "Aloe Vera",
         "Green Tea",
@@ -90,9 +90,8 @@
       "name": "Tatcha Pure One Step Camellia Cleansing Oil",
       "price": "$48.00",
       "description": "Gentle oil cleanser that dissolves makeup and impurities while nourishing dry skin. Helps reduce enlarged pores and improves skin texture without stripping natural oils.",
-      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
-      "category": "Cleanser",
-      "image": "🧴",
+      "affiliateLink": "https://amzn.to/4luE79O",
+      "image": "water",
       "ingredients": [
         "Camellia Oil",
         "Rice Bran Oil",
@@ -107,9 +106,9 @@
       "name": "Innisfree Green Tea Foam Cleanser",
       "price": "$12.00",
       "description": "Hydrating cream with green tea that provides antioxidant protection and brightens dull skin. Helps reduce environmental damage while improving skin texture.",
-      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "affiliateLink": "https://amzn.to/3GDD0Fl",
       "category": "Cleanser",
-      "image": "🧴",
+      "image": "water",
       "ingredients": [
         "Green Tea Extract",
         "Glycerin",
@@ -124,9 +123,9 @@
       "name": "COSRX Low pH Good Morning Gel Cleanser",
       "price": "$11.00",
       "description": "Low pH cleanser that maintains skin's natural acidity to prevent acne and breakouts. Tea tree oil helps reduce inflammation and kill acne-causing bacteria.",
-      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "affiliateLink": "https://amzn.to/40aNVwU",
       "category": "Cleanser",
-      "image": "🧴",
+      "image": "water",
       "ingredients": [
         "Tea Tree Oil",
         "BHA",
@@ -141,9 +140,9 @@
       "name": "Krave Beauty Matcha Hemp Hydrating Cleanser",
       "price": "$16.00",
       "description": "Hydrating cleanser that soothes sensitive skin and reduces redness. Hemp seed oil provides essential fatty acids to repair the skin barrier and reduce inflammation.",
-      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "affiliateLink": "https://amzn.to/46zTIQs",
       "category": "Cleanser",
-      "image": "🧴",
+      "image": "water",
       "ingredients": [
         "Matcha",
         "Hemp Seed Oil",
@@ -158,9 +157,9 @@
       "name": "Youth To The People Superfood Cleanser",
       "price": "$36.00",
       "description": "Broad-spectrum sunscreen that protects against sun damage and environmental damage. Superfood ingredients provide antioxidant protection.",
-      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "affiliateLink": "https://amzn.to/4kvY5iQ",
       "category": "Cleanser",
-      "image": "🧴",
+      "image": "water",
       "ingredients": [
         "Kale",
         "Spinach",
@@ -175,9 +174,9 @@
       "name": "Drunk Elephant Beste No. 9 Jelly Cleanser",
       "price": "$32.00",
       "description": "Gentle jelly cleanser that removes makeup and impurities without disrupting the skin barrier. Coconut oil provides hydration for dry skin while maintaining skin's natural balance.",
-      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "affiliateLink": "https://amzn.to/4ljI94p",
       "category": "Cleanser",
-      "image": "🧴",
+      "image": "water",
       "ingredients": [
         "Coconut Oil",
         "Glycerin",
@@ -192,9 +191,9 @@
       "name": "Sunday Riley Ceramic Slip Cleanser",
       "price": "$35.00",
       "description": "Gentle clay cleanser that purifies pores and reduces oiliness without over-drying. French green clay absorbs excess oil and helps prevent acne breakouts.",
-      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "affiliateLink": "https://amzn.to/4nFyyqk",
       "category": "Cleanser",
-      "image": "🧴",
+      "image": "water",
       "ingredients": [
         "French Green Clay",
         "Rice Bran Oil",
@@ -209,9 +208,9 @@
       "name": "Farmacy Green Clean Makeup Removing Cleansing Balm",
       "price": "$34.00",
       "description": "Melting cleansing balm that gently removes makeup and sunscreen while providing antioxidant protection. Green tea helps reduce inflammation and brighten skin tone.",
-      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "affiliateLink": "https://amzn.to/4eSUlXB",
       "category": "Cleanser",
-      "image": "🧴",
+      "image": "water",
       "ingredients": [
         "Green Tea",
         "Sunflower Oil",
@@ -226,9 +225,9 @@
       "name": "Banila Co Clean It Zero Cleansing Balm",
       "price": "$18.00",
       "description": "Popular Korean cleansing balm that melts away makeup and impurities. Gentle formula suitable for sensitive skin and helps prevent clogged pores and breakouts.",
-      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "affiliateLink": "https://amzn.to/44wlevy",
       "category": "Cleanser",
-      "image": "🧴",
+      "image": "water",
       "ingredients": [
         "Mineral Oil",
         "Polyethylene",
@@ -243,9 +242,9 @@
       "name": "Simple Kind To Skin Moisturizing Facial Wash",
       "price": "$8.99",
       "description": "Gentle cleanser specifically formulated for sensitive skin and eczema. Hypoallergenic formula soothes irritation and redness while maintaining skin's natural moisture.",
-      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "affiliateLink": "https://amzn.to/44KiQl7",
       "category": "Cleanser",
-      "image": "🧴",
+      "image": "water",
       "ingredients": [
         "Glycerin",
         "Panthenol",
@@ -260,9 +259,9 @@
       "name": "Aveeno Calm + Restore Nourishing Oat Cleanser",
       "price": "$11.99",
       "description": "Soothing moisturizer with oat and feverfew that calms sensitive skin and reduces redness. Oat helps repair the skin barrier and reduce itchiness.",
-      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "affiliateLink": "https://amzn.to/44V85xz",
       "category": "Cleanser",
-      "image": "🧴",
+      "image": "water",
       "ingredients": [
         "Oat",
         "Feverfew",
@@ -277,9 +276,9 @@
       "name": "Vanicream Gentle Facial Cleanser",
       "price": "$9.99",
       "description": "Hypoallergenic cleanser designed for sensitive skin and rosacea. Free from common irritants, it soothes redness and inflammation while gently cleansing.",
-      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "affiliateLink": "https://amzn.to/44BWty7",
       "category": "Cleanser",
-      "image": "🧴",
+      "image": "water",
       "ingredients": [
         "Glycerin",
         "Sodium Chloride",
@@ -294,9 +293,9 @@
       "name": "Cetaphil Gentle Skin Cleanser",
       "price": "$12.99",
       "description": "Classic gentle cleanser that maintains skin's natural pH balance. Suitable for all skin types, especially sensitive skin, and helps prevent irritation and redness.",
-      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "affiliateLink": "https://amzn.to/44qMJbe",
       "category": "Cleanser",
-      "image": "🧴",
+      "image": "water",
       "ingredients": [
         "Glycerin",
         "Cetyl Alcohol",
@@ -311,9 +310,9 @@
       "name": "Neutrogena Ultra Gentle Daily Cleanser",
       "price": "$13.99",
       "description": "Gentle daily cleanser that removes impurities without irritating sensitive skin. Dermatologist-recommended formula helps reduce redness and maintain skin's natural barrier.",
-      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "affiliateLink": "https://amzn.to/44Hg6oy",
       "category": "Cleanser",
-      "image": "🧴",
+      "image": "water",
       "ingredients": [
         "Glycerin",
         "Cocamidopropyl Betaine",
@@ -328,9 +327,9 @@
       "name": "Bioderma Sensibio H2O Micellar Water",
       "price": "$16.99",
       "description": "Soothing sunscreen that protects against sun damage while calming sensitive skin. Specifically formulated for rosacea and redness-prone skin.",
-      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "affiliateLink": "https://amzn.to/4eG7fbg",
       "category": "Cleanser",
-      "image": "🧴",
+      "image": "water",
       "ingredients": [
         "Cucumber Fruit Extract",
         "Glycerin",
@@ -347,9 +346,9 @@
       "name": "The Ordinary Niacinamide 10%",
       "price": "$12.90",
       "description": "Targets acne and breakouts by regulating sebum production and reducing inflammation. Helps minimize enlarged pores and brightens dark spots while improving overall skin texture.",
-      "affiliateLink": "https://amazon.com/dp/B06VSJ5C6F",
+      "affiliateLink": "https://amzn.to/4eJ7DpC",
       "category": "Serum",
-      "image": "💧",
+      "image": "water",
       "ingredients": [
         "Niacinamide",
         "Zinc PCA"
@@ -363,9 +362,9 @@
       "name": "Drunk Elephant C-Firma Vitamin C Serum",
       "price": "$78.00",
       "description": "Brightens dull skin and fades dark spots with 15% L-ascorbic acid. Protects against environmental damage and sun damage while improving skin texture and reducing fine lines.",
-      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "affiliateLink": "https://amzn.to/4lOgZCN",
       "category": "Serum",
-      "image": "🍊",
+      "image": "nutrition",
       "ingredients": [
         "L-Ascorbic Acid",
         "Ferulic Acid",
@@ -380,9 +379,9 @@
       "name": "The Ordinary Hyaluronic Acid 2% + B5",
       "price": "$7.80",
       "description": "Intensely hydrates dry and dehydrated skin by attracting and retaining moisture. Plumps fine lines and improves skin texture while strengthening the skin barrier.",
-      "affiliateLink": "https://amazon.com/dp/B06VSJ5C6F",
+      "affiliateLink": "https://amzn.to/4lmcwr3",
       "category": "Serum",
-      "image": "💧",
+      "image": "water",
       "ingredients": [
         "Hyaluronic Acid",
         "Vitamin B5"
@@ -396,9 +395,9 @@
       "name": "The Ordinary Alpha Arbutin 2% + HA",
       "price": "$9.00",
       "description": "Targets hyperpigmentation and dark spots by inhibiting melanin production. Brightens uneven skin tone and reduces the appearance of age spots and sun damage.",
-      "affiliateLink": "https://amazon.com/dp/B06VSJ5C6F",
+      "affiliateLink": "https://amzn.to/463iB79",
       "category": "Serum",
-      "image": "💧",
+      "image": "water",
       "ingredients": [
         "Alpha Arbutin",
         "Hyaluronic Acid"
@@ -412,9 +411,9 @@
       "name": "The Ordinary Azelaic Acid Suspension 10%",
       "price": "$10.00",
       "description": "Reduces acne breakouts and inflammation while brightening dark spots and improving skin texture. Helps with rosacea and reduces redness and uneven skin tone.",
-      "affiliateLink": "https://amazon.com/dp/B06VSJ5C6F",
+      "affiliateLink": "https://amzn.to/3UbD2r3",
       "category": "Serum",
-      "image": "💧",
+      "image": "water",
       "ingredients": [
         "Azelaic Acid",
         "Dimethicone"
@@ -428,9 +427,9 @@
       "name": "The Ordinary Buffet + Copper Peptides 1%",
       "price": "$18.80",
       "description": "Anti-aging serum that reduces fine lines and wrinkles while improving skin firmness. Copper peptides help repair damaged skin and improve overall skin texture and tone.",
-      "affiliateLink": "https://amazon.com/dp/B06VSJ5C6F",
+      "affiliateLink": "https://amzn.to/3GiAWTh",
       "category": "Serum",
-      "image": "💧",
+      "image": "water",
       "ingredients": [
         "Copper Peptides",
         "Amino Acids",
@@ -441,47 +440,13 @@
       "priceRange": "mid"
     },
     {
-      "id": "skinceuticals_ce_ferulic",
-      "name": "SkinCeuticals C E Ferulic",
-      "price": "$169.00",
-      "description": "Professional-grade vitamin C serum that brightens dull skin and fades dark spots. Protects against environmental damage and sun damage while reducing fine lines and improving skin texture.",
-      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
-      "category": "Serum",
-      "image": "🍊",
-      "ingredients": [
-        "L-Ascorbic Acid",
-        "Ferulic Acid",
-        "Vitamin E"
-      ],
-      "usage": "Apply in morning after cleansing, before sunscreen",
-      "brand": "SkinCeuticals",
-      "priceRange": "premium"
-    },
-    {
-      "id": "skinceuticals_phyto_corrective",
-      "name": "SkinCeuticals Phyto Corrective Gel",
-      "price": "$89.00",
-      "description": "Soothing serum that calms sensitive skin and reduces redness and inflammation. Helps with rosacea and post-procedure irritation while improving skin's overall appearance.",
-      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
-      "category": "Serum",
-      "image": "💧",
-      "ingredients": [
-        "Cucumber",
-        "Thyme",
-        "Olive Leaf Extract"
-      ],
-      "usage": "Apply after cleansing, before moisturizer",
-      "brand": "SkinCeuticals",
-      "priceRange": "premium"
-    },
-    {
       "id": "paulas_choice_bha",
       "name": "Paula's Choice 2% BHA Liquid Exfoliant",
       "price": "$32.00",
       "description": "Gentle exfoliating serum that unclogs pores and reduces blackheads and whiteheads. Salicylic acid penetrates deep into pores to prevent acne breakouts and improve skin texture.",
-      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "affiliateLink": "https://amzn.to/4nIn5X4",
       "category": "Serum",
-      "image": "💧",
+      "image": "water",
       "ingredients": [
         "Salicylic Acid",
         "Methylpropanediol",
@@ -496,9 +461,9 @@
       "name": "Paula's Choice 10% Niacinamide Booster",
       "price": "$44.00",
       "description": "Concentrated niacinamide serum that reduces acne breakouts and regulates oil production. Minimizes enlarged pores and brightens dark spots while improving skin texture.",
-      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "affiliateLink": "https://amzn.to/4lRcyY2",
       "category": "Serum",
-      "image": "💧",
+      "image": "water",
       "ingredients": [
         "Niacinamide",
         "Hyaluronic Acid",
@@ -513,9 +478,9 @@
       "name": "Glossier Super Bounce Hyaluronic Acid + Vitamin B5",
       "price": "$28.00",
       "description": "Hydrating serum that plumps dry and dehydrated skin with hyaluronic acid. Vitamin B5 helps repair the skin barrier and reduce fine lines while improving skin texture.",
-      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "affiliateLink": "https://amzn.to/3GFQ5hr",
       "category": "Serum",
-      "image": "💧",
+      "image": "water",
       "ingredients": [
         "Hyaluronic Acid",
         "Vitamin B5"
@@ -529,9 +494,9 @@
       "name": "Glossier Super Glow Vitamin C + Magnesium",
       "price": "$28.00",
       "description": "Brightening vitamin C serum that fades dark spots and evens skin tone. Magnesium ascorbyl phosphate is gentle on sensitive skin while providing antioxidant protection.",
-      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "affiliateLink": "https://amzn.to/4kCpVdx",
       "category": "Serum",
-      "image": "🍊",
+      "image": "nutrition",
       "ingredients": [
         "Magnesium Ascorbyl Phosphate",
         "Magnesium"
@@ -545,9 +510,9 @@
       "name": "Tatcha Violet-C Brightening Serum",
       "price": "$88.00",
       "description": "Brightening serum that fades dark spots and improves uneven skin tone with vitamin C and AHAs. Japanese beautyberry provides additional antioxidant protection against environmental damage.",
-      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "affiliateLink": "https://amzn.to/3Gtkobd",
       "category": "Serum",
-      "image": "🍊",
+      "image": "nutrition",
       "ingredients": [
         "Ascorbic Acid",
         "Alpha Hydroxy Acids",
@@ -560,11 +525,11 @@
     {
       "id": "sunday_riley_good_genes",
       "name": "Sunday Riley Good Genes All-In-One Lactic Acid Treatment",
-      "price": "$122.00",
+      "price": "$51.00",
       "description": "Exfoliating and brightening serum that improves skin texture and reduces fine lines. Lactic acid gently exfoliates while licorice brightens dark spots and evens skin tone.",
-      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "affiliateLink": "https://amzn.to/4lkCZFk",
       "category": "Serum",
-      "image": "💧",
+      "image": "water",
       "ingredients": [
         "Lactic Acid",
         "Licorice",
@@ -579,9 +544,9 @@
       "name": "Sunday Riley C.E.O. 15% Vitamin C Brightening Serum",
       "price": "$85.00",
       "description": "Brightening vitamin C serum that fades dark spots and improves uneven skin tone. THD ascorbate is stable and gentle while providing powerful antioxidant protection.",
-      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "affiliateLink": "https://amzn.to/4lnkujT",
       "category": "Serum",
-      "image": "🍊",
+      "image": "nutrition",
       "ingredients": [
         "THD Ascorbate",
         "Squalane",
@@ -596,9 +561,9 @@
       "name": "Drunk Elephant B-Hydra Intensive Hydration Serum",
       "price": "$48.00",
       "description": "Intensive hydration serum that plumps dry and dehydrated skin. Vitamin B5 and pineapple ceramide help repair the skin barrier and reduce fine lines.",
-      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "affiliateLink": "https://amzn.to/4nP6Ur9",
       "category": "Serum",
-      "image": "💧",
+      "image": "water",
       "ingredients": [
         "Vitamin B5",
         "Sodium Hyaluronate",
@@ -613,9 +578,9 @@
       "name": "Drunk Elephant T.L.C. Framboos Glycolic Night Serum",
       "price": "$90.00",
       "description": "Exfoliating night serum that improves skin texture and reduces fine lines. Glycolic acid gently exfoliates while salicylic acid unclogs pores and prevents breakouts.",
-      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "affiliateLink": "https://amzn.to/44pbJ2L",
       "category": "Serum",
-      "image": "💧",
+      "image": "water",
       "ingredients": [
         "Glycolic Acid",
         "Salicylic Acid",
@@ -630,9 +595,9 @@
       "name": "Farmacy Honeymoon Glow AHA Resurfacing Night Serum",
       "price": "$58.00",
       "description": "Exfoliating night serum that improves skin texture and reduces fine lines. AHAs and BHA work together to exfoliate and brighten while hyaluronic acid provides hydration.",
-      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "affiliateLink": "https://amzn.to/4f2d1V7",
       "category": "Serum",
-      "image": "💧",
+      "image": "water",
       "ingredients": [
         "Alpha Hydroxy Acids",
         "Beta Hydroxy Acid",
@@ -647,9 +612,9 @@
       "name": "Youth To The People Adaptogen Deep Moisture Cream",
       "price": "$48.00",
       "description": "Adaptogen-rich moisturizer that helps skin adapt to stress and environmental damage. Provides long-lasting hydration for dry skin while protecting against free radicals.",
-      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "affiliateLink": "https://amzn.to/44E9JCr",
       "category": "Serum",
-      "image": "💧",
+      "image": "water",
       "ingredients": [
         "Adaptogens",
         "Hyaluronic Acid",
@@ -664,9 +629,9 @@
       "name": "Krave Beauty Great Barrier Relief",
       "price": "$28.00",
       "description": "Barrier-repairing serum that strengthens sensitive skin and reduces redness. Tamanu oil provides anti-inflammatory benefits while niacinamide regulates oil production.",
-      "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
+      "affiliateLink": "https://amzn.to/3GJ0WXQ",
       "category": "Serum",
-      "image": "💧",
+      "image": "water",
       "ingredients": [
         "Tamanu Oil",
         "Niacinamide",
@@ -683,7 +648,7 @@
       "description": "Hydrating serum with snail mucin that repairs damaged skin and improves texture. Helps fade scars and dark spots while providing intense hydration for dry skin.",
       "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
       "category": "Serum",
-      "image": "💧",
+      "image": "water",
       "ingredients": [
         "Snail Secretion Filtrate",
         "Sodium Hyaluronate",
@@ -700,7 +665,7 @@
       "description": "Brightening serum with propolis that soothes sensitive skin and reduces inflammation. Honey extract provides antibacterial benefits while brightening dark spots.",
       "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
       "category": "Serum",
-      "image": "💧",
+      "image": "water",
       "ingredients": [
         "Propolis Extract",
         "Honey Extract",
@@ -717,7 +682,7 @@
       "description": "Hydrating serum with green tea seeds that provides antioxidant protection and brightens dull skin. Helps reduce environmental damage while improving skin texture.",
       "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
       "category": "Serum",
-      "image": "💧",
+      "image": "water",
       "ingredients": [
         "Green Tea Seed Oil",
         "Green Tea Extract",
@@ -734,7 +699,7 @@
       "description": "Night moisturizer with retinol that reduces fine lines and wrinkles while improving skin texture. Ceramides help strengthen the skin barrier and reduce irritation.",
       "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
       "category": "Serum",
-      "image": "🍊",
+      "image": "nutrition",
       "ingredients": [
         "Vitamin C",
         "Ceramides",
@@ -751,7 +716,7 @@
       "description": "Hydrating serum that plumps dry and dehydrated skin with hyaluronic acid. Vitamin B5 and madecassoside help repair damaged skin and reduce fine lines.",
       "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
       "category": "Serum",
-      "image": "💧",
+      "image": "water",
       "ingredients": [
         "Hyaluronic Acid",
         "Vitamin B5",
@@ -768,7 +733,7 @@
       "description": "Retinol serum that reduces fine lines and wrinkles while improving skin texture. Hyaluronic acid helps minimize irritation while providing anti-aging benefits.",
       "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
       "category": "Serum",
-      "image": "💧",
+      "image": "water",
       "ingredients": [
         "Retinol",
         "Hyaluronic Acid",
@@ -787,7 +752,7 @@
       "description": "Lightweight night moisturizer that strengthens the skin barrier with ceramides. Niacinamide helps reduce redness and regulate oil production while hyaluronic acid provides hydration for dry skin.",
       "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
       "category": "Moisturizer",
-      "image": "🌙",
+      "image": "moon",
       "ingredients": [
         "Ceramides",
         "Niacinamide",
@@ -804,7 +769,7 @@
       "description": "Rich cream that deeply hydrates dry and dehydrated skin with Japanese purple rice. Provides long-lasting moisture and plumps fine lines while improving skin texture and tone.",
       "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
       "category": "Moisturizer",
-      "image": "💧",
+      "image": "water",
       "ingredients": [
         "Purple Rice",
         "Hyaluronic Acid",
@@ -821,7 +786,7 @@
       "description": "Morning moisturizer with SPF 30 that protects against sun damage and environmental damage. Ceramides strengthen the skin barrier while niacinamide helps reduce redness and regulate oil production.",
       "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
       "category": "Moisturizer",
-      "image": "☀️",
+      "image": "sunny",
       "ingredients": [
         "Ceramides",
         "Niacinamide",
@@ -838,7 +803,7 @@
       "description": "Lightweight daily moisturizer that hydrates dry skin and strengthens the skin barrier with ceramides. Hyaluronic acid provides intense hydration while glycerin helps maintain moisture balance.",
       "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
       "category": "Moisturizer",
-      "image": "💧",
+      "image": "water",
       "ingredients": [
         "Ceramides",
         "Hyaluronic Acid",
@@ -855,7 +820,7 @@
       "description": "Barrier-repairing moisturizer that strengthens sensitive skin and reduces redness. Ceramides and niacinamide work together to repair damage and regulate oil production.",
       "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
       "category": "Moisturizer",
-      "image": "💧",
+      "image": "water",
       "ingredients": [
         "Ceramide-3",
         "Niacinamide",
@@ -872,7 +837,7 @@
       "description": "Soothing moisturizer specifically formulated for sensitive skin and rosacea. Calms redness and irritation while strengthening the skin barrier to prevent further sensitivity.",
       "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
       "category": "Moisturizer",
-      "image": "💧",
+      "image": "water",
       "ingredients": [
         "Ceramide-3",
         "Niacinamide",
@@ -889,7 +854,7 @@
       "description": "Lightweight priming moisturizer that hydrates dry skin without feeling heavy. Squalane provides long-lasting moisture while allantoin soothes sensitive skin.",
       "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
       "category": "Moisturizer",
-      "image": "💧",
+      "image": "water",
       "ingredients": [
         "Glycerin",
         "Squalane",
@@ -906,7 +871,7 @@
       "description": "Rich moisturizer that deeply hydrates dry and dehydrated skin. Shea butter provides intense moisture while squalane helps repair the skin barrier and reduce fine lines.",
       "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
       "category": "Moisturizer",
-      "image": "💧",
+      "image": "water",
       "ingredients": [
         "Squalane",
         "Shea Butter",
@@ -923,7 +888,7 @@
       "description": "Barrier-repairing moisturizer with omega fatty acids that strengthen sensitive skin and reduce redness. Helps repair damage from environmental stressors and improves skin texture.",
       "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
       "category": "Moisturizer",
-      "image": "💧",
+      "image": "water",
       "ingredients": [
         "Omega Fatty Acids",
         "Ceramides",
@@ -940,7 +905,7 @@
       "description": "Lightweight gel cream that hydrates oily and combination skin without feeling heavy. Japanese wild rose helps control oil production while providing antioxidant protection.",
       "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
       "category": "Moisturizer",
-      "image": "💧",
+      "image": "water",
       "ingredients": [
         "Japanese Wild Rose",
         "Leopard Lily",
@@ -957,7 +922,7 @@
       "description": "Barrier-repairing cream that strengthens sensitive skin and reduces redness. Ceramides help repair damage while squalane provides long-lasting hydration for dry skin.",
       "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
       "category": "Moisturizer",
-      "image": "💧",
+      "image": "water",
       "ingredients": [
         "Ceramides",
         "Hyaluronic Acid",
@@ -974,7 +939,7 @@
       "description": "Peptide-rich moisturizer that reduces fine lines and wrinkles while improving skin firmness. Signal peptides help repair damaged skin and improve overall texture.",
       "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
       "category": "Moisturizer",
-      "image": "💧",
+      "image": "water",
       "ingredients": [
         "Signal Peptides",
         "Growth Factors",
@@ -991,7 +956,7 @@
       "description": "Rich whipped cream that deeply hydrates dry and dehydrated skin with six African oils. Provides intense moisture and helps repair the skin barrier while reducing fine lines.",
       "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
       "category": "Moisturizer",
-      "image": "💧",
+      "image": "water",
       "ingredients": [
         "Six African Oils",
         "Ceramides",
@@ -1008,7 +973,7 @@
       "description": "Ultra-hydrating cream that deeply moisturizes dry skin with honey and ceramides. Honey provides antibacterial benefits while ceramides strengthen the skin barrier.",
       "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
       "category": "Moisturizer",
-      "image": "🍯",
+      "image": "flower",
       "ingredients": [
         "Honey",
         "Ceramides",
@@ -1025,7 +990,7 @@
       "description": "Adaptogen-rich moisturizer that helps skin adapt to stress and environmental damage. Provides long-lasting hydration for dry skin while protecting against free radicals.",
       "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
       "category": "Moisturizer",
-      "image": "💧",
+      "image": "water",
       "ingredients": [
         "Adaptogens",
         "Hyaluronic Acid",
@@ -1042,7 +1007,7 @@
       "description": "Simple moisturizer with oat extract",
       "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
       "category": "Moisturizer",
-      "image": "💧",
+      "image": "water",
       "ingredients": [
         "Oat Extract",
         "Glycerin",
@@ -1059,7 +1024,7 @@
       "description": "Hydrating cream with snail mucin that repairs damaged skin and improves texture. Helps fade scars and dark spots while providing intense hydration for dry skin.",
       "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
       "category": "Moisturizer",
-      "image": "💧",
+      "image": "water",
       "ingredients": [
         "Snail Secretion Filtrate",
         "Sodium Hyaluronate",
@@ -1076,7 +1041,7 @@
       "description": "Hydrating cream with green tea that provides antioxidant protection and brightens dull skin. Helps reduce environmental damage while improving skin texture.",
       "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
       "category": "Moisturizer",
-      "image": "💧",
+      "image": "water",
       "ingredients": [
         "Green Tea Seed Oil",
         "Green Tea Extract",
@@ -1093,7 +1058,7 @@
       "description": "Hydrating gel cream that plumps dry and dehydrated skin with hyaluronic acid. Provides intense hydration and helps reduce fine lines while improving texture.",
       "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
       "category": "Moisturizer",
-      "image": "💧",
+      "image": "water",
       "ingredients": [
         "Hyaluronic Acid",
         "Glycerin",
@@ -1110,7 +1075,7 @@
       "description": "Anti-aging moisturizer with peptides",
       "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
       "category": "Moisturizer",
-      "image": "💧",
+      "image": "water",
       "ingredients": [
         "Peptides",
         "Niacinamide",
@@ -1127,7 +1092,7 @@
       "description": "Soothing moisturizer with oat and feverfew that calms sensitive skin and reduces redness. Oat helps repair the skin barrier and reduce itchiness.",
       "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
       "category": "Moisturizer",
-      "image": "💧",
+      "image": "water",
       "ingredients": [
         "Oat",
         "Feverfew",
@@ -1144,7 +1109,7 @@
       "description": "Gentle daily moisturizer for sensitive skin",
       "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
       "category": "Moisturizer",
-      "image": "💧",
+      "image": "water",
       "ingredients": [
         "Glycerin",
         "Squalane",
@@ -1161,7 +1126,7 @@
       "description": "Gentle daily moisturizer that maintains skin's natural moisture balance. Suitable for all skin types, especially sensitive skin, and helps prevent dryness.",
       "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
       "category": "Moisturizer",
-      "image": "💧",
+      "image": "water",
       "ingredients": [
         "Hyaluronic Acid",
         "Glycerin",
@@ -1178,7 +1143,7 @@
       "description": "Gentle moisturizer for sensitive skin",
       "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
       "category": "Moisturizer",
-      "image": "💧",
+      "image": "water",
       "ingredients": [
         "Glycerin",
         "Panthenol",
@@ -1195,7 +1160,7 @@
       "description": "Hydrating cream with rosewater",
       "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
       "category": "Moisturizer",
-      "image": "🌹",
+      "image": "rose",
       "ingredients": [
         "Rosewater",
         "Hyaluronic Acid",
@@ -1212,7 +1177,7 @@
       "description": "Classic moisturizer with squalane",
       "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
       "category": "Moisturizer",
-      "image": "💧",
+      "image": "water",
       "ingredients": [
         "Squalane",
         "Glycerin",
@@ -1229,7 +1194,7 @@
       "description": "Classic lightweight moisturizer",
       "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
       "category": "Moisturizer",
-      "image": "💧",
+      "image": "water",
       "ingredients": [
         "Glycerin",
         "Squalane",
@@ -1248,7 +1213,7 @@
       "description": "Ultra-sheer sunscreen that protects against sun damage without feeling heavy. Provides broad-spectrum protection while being suitable for oily skin.",
       "affiliateLink": "https://amazon.com/dp/B001E96KVE",
       "category": "Sunscreen",
-      "image": "☀️",
+      "image": "sunny",
       "ingredients": [
         "Avobenzone",
         "Octisalate",
@@ -1265,7 +1230,7 @@
       "description": "Lightweight, non-greasy sunscreen",
       "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
       "category": "Sunscreen",
-      "image": "☀️",
+      "image": "sunny",
       "ingredients": [
         "Avobenzone",
         "Octisalate",
@@ -1282,7 +1247,7 @@
       "description": "Invisible, weightless sunscreen",
       "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
       "category": "Sunscreen",
-      "image": "☀️",
+      "image": "sunny",
       "ingredients": [
         "Avobenzone",
         "Octisalate",
@@ -1299,7 +1264,7 @@
       "description": "Illuminating sunscreen with vitamin B5",
       "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
       "category": "Sunscreen",
-      "image": "☀️",
+      "image": "sunny",
       "ingredients": [
         "Avobenzone",
         "Octisalate",
@@ -1317,7 +1282,7 @@
       "description": "Broad-spectrum sunscreen that protects against sun damage and environmental damage. Lightweight formula suitable for sensitive skin and helps prevent age spots.",
       "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
       "category": "Sunscreen",
-      "image": "☀️",
+      "image": "sunny",
       "ingredients": [
         "Avobenzone",
         "Octisalate",
@@ -1335,7 +1300,7 @@
       "description": "Barrier-repairing moisturizer that strengthens sensitive skin and reduces redness. Ceramides and niacinamide work together to repair damage and regulate oil production.",
       "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
       "category": "Sunscreen",
-      "image": "☀️",
+      "image": "sunny",
       "ingredients": [
         "Avobenzone",
         "Octisalate",
@@ -1353,7 +1318,7 @@
       "description": "Moisturizer with sunscreen",
       "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
       "category": "Sunscreen",
-      "image": "☀️",
+      "image": "sunny",
       "ingredients": [
         "Zinc Oxide",
         "Titanium Dioxide",
@@ -1370,7 +1335,7 @@
       "description": "Lightweight sunscreen that protects against sun damage and environmental damage. Niacinamide helps reduce redness while providing broad-spectrum protection.",
       "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
       "category": "Sunscreen",
-      "image": "☀️",
+      "image": "sunny",
       "ingredients": [
         "Zinc Oxide",
         "Titanium Dioxide",
@@ -1387,7 +1352,7 @@
       "description": "Broad-spectrum sunscreen that protects against sun damage and environmental damage. Antioxidants help prevent premature aging while providing protection.",
       "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
       "category": "Sunscreen",
-      "image": "☀️",
+      "image": "sunny",
       "ingredients": [
         "Zinc Oxide",
         "Titanium Dioxide",
@@ -1404,7 +1369,7 @@
       "description": "Silky sunscreen that protects against sun damage while providing a smooth base for makeup. Helps prevent age spots and environmental damage.",
       "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
       "category": "Sunscreen",
-      "image": "☀️",
+      "image": "sunny",
       "ingredients": [
         "Zinc Oxide",
         "Titanium Dioxide",
@@ -1421,7 +1386,7 @@
       "description": "Mineral sunscreen that protects against sun damage and environmental damage. Zinc oxide provides broad-spectrum protection while being gentle on sensitive skin.",
       "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
       "category": "Sunscreen",
-      "image": "☀️",
+      "image": "sunny",
       "ingredients": [
         "Zinc Oxide",
         "Titanium Dioxide",
@@ -1438,7 +1403,7 @@
       "description": "Broad-spectrum sunscreen that protects against sun damage and environmental damage. Green tea provides antioxidant protection while preventing age spots.",
       "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
       "category": "Sunscreen",
-      "image": "☀️",
+      "image": "sunny",
       "ingredients": [
         "Zinc Oxide",
         "Titanium Dioxide",
@@ -1455,7 +1420,7 @@
       "description": "Broad-spectrum sunscreen that protects against sun damage and environmental damage. Superfood ingredients provide antioxidant protection.",
       "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
       "category": "Sunscreen",
-      "image": "☀️",
+      "image": "sunny",
       "ingredients": [
         "Zinc Oxide",
         "Titanium Dioxide",
@@ -1472,7 +1437,7 @@
       "description": "Korean sunscreen with beet extract",
       "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
       "category": "Sunscreen",
-      "image": "☀️",
+      "image": "sunny",
       "ingredients": [
         "Beet Extract",
         "Hyaluronic Acid",
@@ -1489,7 +1454,7 @@
       "description": "Soothing sunscreen that protects against sun damage while calming sensitive skin. Aloe vera helps reduce redness and irritation while providing protection.",
       "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
       "category": "Sunscreen",
-      "image": "☀️",
+      "image": "sunny",
       "ingredients": [
         "Aloe Vera",
         "Chemical Filters",
@@ -1506,7 +1471,7 @@
       "description": "Daily sunscreen that protects against sun damage and environmental damage. Green tea provides antioxidant protection while preventing age spots.",
       "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
       "category": "Sunscreen",
-      "image": "☀️",
+      "image": "sunny",
       "ingredients": [
         "Green Tea Extract",
         "Chemical Filters",
@@ -1523,7 +1488,7 @@
       "description": "Hydrating gel cream that plumps dry and dehydrated skin with hyaluronic acid. Provides intense hydration and helps reduce fine lines while improving texture.",
       "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
       "category": "Sunscreen",
-      "image": "☀️",
+      "image": "sunny",
       "ingredients": [
         "Hyaluronic Acid",
         "Chemical Filters",
@@ -1540,7 +1505,7 @@
       "description": "Brightening moisturizer with sunscreen",
       "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
       "category": "Sunscreen",
-      "image": "☀️",
+      "image": "sunny",
       "ingredients": [
         "Soy Complex",
         "Chemical Filters",
@@ -1557,7 +1522,7 @@
       "description": "Complete moisturizer with sunscreen",
       "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
       "category": "Sunscreen",
-      "image": "☀️",
+      "image": "sunny",
       "ingredients": [
         "Vitamin E",
         "Chemical Filters",
@@ -1574,7 +1539,7 @@
       "description": "Gentle daily moisturizer that maintains skin's natural moisture balance. Suitable for all skin types, especially sensitive skin, and helps prevent dryness.",
       "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
       "category": "Sunscreen",
-      "image": "☀️",
+      "image": "sunny",
       "ingredients": [
         "Hyaluronic Acid",
         "Chemical Filters",
@@ -1591,7 +1556,7 @@
       "description": "Oil-free sunscreen for city life",
       "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
       "category": "Sunscreen",
-      "image": "☀️",
+      "image": "sunny",
       "ingredients": [
         "Chemical Filters",
         "Antioxidants",
@@ -1608,7 +1573,7 @@
       "description": "Moisturizer with sunscreen",
       "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
       "category": "Sunscreen",
-      "image": "☀️",
+      "image": "sunny",
       "ingredients": [
         "Squalane",
         "Chemical Filters",
@@ -1625,7 +1590,7 @@
       "description": "Rose-infused sunscreen",
       "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
       "category": "Sunscreen",
-      "image": "☀️",
+      "image": "sunny",
       "ingredients": [
         "Rosewater",
         "Chemical Filters",
@@ -1642,7 +1607,7 @@
       "description": "Invisible daily sunscreen",
       "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
       "category": "Sunscreen",
-      "image": "☀️",
+      "image": "sunny",
       "ingredients": [
         "Chemical Filters",
         "Antioxidants",
@@ -1661,7 +1626,7 @@
       "description": "Gentle retinol serum that reduces fine lines and wrinkles while improving skin texture. Helps fade dark spots and improve uneven skin tone with minimal irritation.",
       "affiliateLink": "https://amazon.com/dp/B06VSJ5C6F",
       "category": "Retinol",
-      "image": "🌟",
+      "image": "star",
       "ingredients": [
         "Retinol",
         "Squalane"
@@ -1677,7 +1642,7 @@
       "description": "Night retinol oil that reduces fine lines and wrinkles while improving skin texture. Blue tansy helps soothe irritation while providing anti-aging benefits.",
       "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
       "category": "Retinol",
-      "image": "🌟",
+      "image": "star",
       "ingredients": [
         "Retinol",
         "Blue Tansy",
@@ -1694,7 +1659,7 @@
       "description": "Higher strength retinol for experienced users",
       "affiliateLink": "https://amazon.com/dp/B06VSJ5C6F",
       "category": "Retinol",
-      "image": "🌟",
+      "image": "star",
       "ingredients": [
         "Retinol",
         "Squalane"
@@ -1710,7 +1675,7 @@
       "description": "Gentle retinoid alternative",
       "affiliateLink": "https://amazon.com/dp/B06VSJ5C6F",
       "category": "Retinol",
-      "image": "🌟",
+      "image": "star",
       "ingredients": [
         "Granactive Retinoid",
         "Squalane"
@@ -1726,7 +1691,7 @@
       "description": "Clinical strength retinol with antioxidants",
       "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
       "category": "Retinol",
-      "image": "🌟",
+      "image": "star",
       "ingredients": [
         "Retinol",
         "Antioxidants",
@@ -1743,7 +1708,7 @@
       "description": "Concentrated retinol serum that reduces fine lines and wrinkles while improving skin texture. Helps fade dark spots and improve overall skin tone.",
       "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
       "category": "Retinol",
-      "image": "🌟",
+      "image": "star",
       "ingredients": [
         "Retinol",
         "Vitamin F",
@@ -1760,7 +1725,7 @@
       "description": "Gentle exfoliating cleanser with AHAs",
       "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
       "category": "Exfoliant",
-      "image": "🌟",
+      "image": "star",
       "ingredients": [
         "Alpha Hydroxy Acids",
         "Japanese Wild Rose",
@@ -1777,7 +1742,7 @@
       "description": "Weekly exfoliating treatment",
       "affiliateLink": "https://amazon.com/dp/B06VSJ5C6F",
       "category": "Exfoliant",
-      "image": "🌟",
+      "image": "star",
       "ingredients": [
         "Alpha Hydroxy Acids",
         "Beta Hydroxy Acid",
@@ -1794,7 +1759,7 @@
       "description": "Gentle exfoliating serum",
       "affiliateLink": "https://amazon.com/dp/B06VSJ5C6F",
       "category": "Exfoliant",
-      "image": "🌟",
+      "image": "star",
       "ingredients": [
         "Lactic Acid",
         "Hyaluronic Acid",
@@ -1811,7 +1776,7 @@
       "description": "Gentle exfoliating toner",
       "affiliateLink": "https://amazon.com/dp/B06VSJ5C6F",
       "category": "Exfoliant",
-      "image": "🌟",
+      "image": "star",
       "ingredients": [
         "Glycolic Acid",
         "Amino Acids",
@@ -1828,7 +1793,7 @@
       "description": "Gentle daily exfoliant",
       "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
       "category": "Exfoliant",
-      "image": "🌟",
+      "image": "star",
       "ingredients": [
         "Glycolic Acid",
         "Lactic Acid",
@@ -1845,7 +1810,7 @@
       "description": "Gentle exfoliating toner",
       "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
       "category": "Exfoliant",
-      "image": "🌟",
+      "image": "star",
       "ingredients": [
         "Alpha Hydroxy Acids",
         "Beta Hydroxy Acid",
@@ -1862,7 +1827,7 @@
       "description": "Exfoliating night serum that improves skin texture and reduces fine lines. AHAs and BHA work together to exfoliate and brighten while hyaluronic acid provides hydration.",
       "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
       "category": "Exfoliant",
-      "image": "🌟",
+      "image": "star",
       "ingredients": [
         "Alpha Hydroxy Acids",
         "Beta Hydroxy Acid",
@@ -1879,7 +1844,7 @@
       "description": "Gentle exfoliant with mandelic acid",
       "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
       "category": "Exfoliant",
-      "image": "🌟",
+      "image": "star",
       "ingredients": [
         "Mandelic Acid",
         "Superfoods",
@@ -1896,7 +1861,7 @@
       "description": "Gentle exfoliating toner with kale",
       "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
       "category": "Exfoliant",
-      "image": "🌟",
+      "image": "star",
       "ingredients": [
         "Glycolic Acid",
         "Kale Extract",
@@ -1913,7 +1878,7 @@
       "description": "Gentle BHA exfoliant for blackheads",
       "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
       "category": "Exfoliant",
-      "image": "🌟",
+      "image": "star",
       "ingredients": [
         "Betaine Salicylate",
         "Willow Bark Water",
@@ -1930,7 +1895,7 @@
       "description": "Gentle AHA exfoliant for whiteheads",
       "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
       "category": "Exfoliant",
-      "image": "🌟",
+      "image": "star",
       "ingredients": [
         "Glycolic Acid",
         "Apple Water",
@@ -1947,7 +1912,7 @@
       "description": "Deep cleansing clay mask",
       "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
       "category": "Mask",
-      "image": "🌟",
+      "image": "star",
       "ingredients": [
         "Volcanic Clusters",
         "Willow Bark",
@@ -1964,7 +1929,7 @@
       "description": "Detoxifying clay mask",
       "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
       "category": "Mask",
-      "image": "🌟",
+      "image": "star",
       "ingredients": [
         "Kaolin Clay",
         "Super Greens",
@@ -1981,7 +1946,7 @@
       "description": "Hydrating rose mask",
       "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
       "category": "Mask",
-      "image": "🌟",
+      "image": "star",
       "ingredients": [
         "Rose Petals",
         "Rosewater",
@@ -1998,7 +1963,7 @@
       "description": "Brightening vitamin C mask",
       "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
       "category": "Mask",
-      "image": "🌟",
+      "image": "star",
       "ingredients": [
         "Ascorbic Acid",
         "Alpha Hydroxy Acids",
@@ -2015,7 +1980,7 @@
       "description": "Acne-fighting sulfur mask",
       "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
       "category": "Mask",
-      "image": "🌟",
+      "image": "star",
       "ingredients": [
         "Sulfur",
         "Niacinamide",
@@ -2032,7 +1997,7 @@
       "description": "Professional-grade exfoliating mask",
       "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
       "category": "Mask",
-      "image": "🌟",
+      "image": "star",
       "ingredients": [
         "Alpha Hydroxy Acids",
         "Beta Hydroxy Acid",
@@ -2049,7 +2014,7 @@
       "description": "Hydrating honey mask",
       "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
       "category": "Mask",
-      "image": "🌟",
+      "image": "star",
       "ingredients": [
         "Honey",
         "Propolis",
@@ -2066,7 +2031,7 @@
       "description": "Hydrating overnight mask",
       "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
       "category": "Mask",
-      "image": "🌟",
+      "image": "star",
       "ingredients": [
         "Superberries",
         "Hyaluronic Acid",
@@ -2083,7 +2048,7 @@
       "description": "Exfoliating clay mask",
       "affiliateLink": "https://amazon.com/dp/B06VSJ5C6F",
       "category": "Mask",
-      "image": "🌟",
+      "image": "star",
       "ingredients": [
         "Salicylic Acid",
         "Kaolin",
@@ -2100,7 +2065,7 @@
       "description": "Oil-absorbing clay mask",
       "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
       "category": "Mask",
-      "image": "🌟",
+      "image": "star",
       "ingredients": [
         "Kaolin",
         "Bentonite",
@@ -2117,7 +2082,7 @@
       "description": "Retinol night moisturizer",
       "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
       "category": "Retinol",
-      "image": "🌟",
+      "image": "star",
       "ingredients": [
         "Retinol",
         "Hyaluronic Acid",
@@ -2134,7 +2099,7 @@
       "description": "Retinol night moisturizer",
       "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
       "category": "Retinol",
-      "image": "🌟",
+      "image": "star",
       "ingredients": [
         "Retinol",
         "Niacinamide",
@@ -2151,7 +2116,7 @@
       "description": "Gentle retinol serum with ceramides",
       "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
       "category": "Retinol",
-      "image": "🌟",
+      "image": "star",
       "ingredients": [
         "Retinol",
         "Ceramides",
@@ -2168,7 +2133,7 @@
       "description": "Gentle retinol serum that reduces fine lines and wrinkles while improving skin texture. Niacinamide helps minimize irritation while providing anti-aging benefits.",
       "affiliateLink": "https://amazon.com/dp/B00TTD9BRC",
       "category": "Retinol",
-      "image": "🌟",
+      "image": "star",
       "ingredients": [
         "Retinol",
         "Niacinamide",

@@ -30,8 +30,8 @@ export default function ResultsScreen() {
   
   const backgroundColor = useThemeColor({}, 'background');
   const textColor = useThemeColor({}, 'text');
-  const purpleColor = '#8B5CF6';
-  const cardColor = '#1A1A1A';
+  const purpleColor = '#5493eb';
+  const cardColor = '#f8f9fa';
 
   // Loading steps with descriptions
   const loadingSteps = [
@@ -177,27 +177,8 @@ export default function ResultsScreen() {
   };
 
   // Function to get appropriate Ionicons based on product image emoji
-  const getProductIcon = (imageEmoji: string) => {
-    switch (imageEmoji) {
-      case '🧴':
-        return 'water-outline';
-      case '💧':
-        return 'water-outline';
-      case '🍊':
-        return 'nutrition-outline';
-      case '🌙':
-        return 'moon-outline';
-      case '☀️':
-        return 'sunny-outline';
-      case '🍯':
-        return 'flower-outline';
-      case '🌹':
-        return 'rose-outline';
-      case '🌟':
-        return 'star-outline';
-      default:
-        return 'flask-outline';
-    }
+  const getProductIcon = (iconName: string) => {
+    return (iconName as any) || 'flask-outline';
   };
 
   const ProductCard = ({ product }: { product: any }) => (
@@ -242,7 +223,7 @@ export default function ResultsScreen() {
           </Text>
           <View style={styles.ingredientsList}>
             {product.ingredients.slice(0, 3).map((ingredient: string, index: number) => (
-              <View key={index} style={[styles.ingredientTag, { backgroundColor: 'rgba(139, 92, 246, 0.1)' }]}>
+              <View key={index} style={[styles.ingredientTag, { backgroundColor: 'rgba(84, 147, 235, 0.1)' }]}>
                 <Text style={[styles.ingredientText, { color: purpleColor }]}>
                   {ingredient}
                 </Text>
@@ -407,7 +388,7 @@ export default function ResultsScreen() {
             </View>
             <View style={styles.symptomsList}>
               {params.symptoms && (params.symptoms as string).split(',').map((symptom: string, index: number) => (
-                <View key={index} style={[styles.symptomTag, { backgroundColor: 'rgba(139, 92, 246, 0.1)' }]}>
+                <View key={index} style={[styles.symptomTag, { backgroundColor: 'rgba(84, 147, 235, 0.1)' }]}>
                   <Text style={[styles.symptomText, { color: purpleColor }]}>
                     {symptom.charAt(0).toUpperCase() + symptom.slice(1).replace(/([A-Z])/g, ' $1')}
                   </Text>
@@ -549,7 +530,7 @@ const styles = StyleSheet.create({
     width: 44,
     height: 44,
     borderRadius: 22,
-    backgroundColor: 'rgba(255,255,255,0.1)',
+    backgroundColor: 'rgba(84, 147, 235, 0.1)',
     justifyContent: 'center',
     alignItems: 'center',
   },
@@ -561,7 +542,7 @@ const styles = StyleSheet.create({
     width: 44,
     height: 44,
     borderRadius: 22,
-    backgroundColor: 'rgba(255,255,255,0.1)',
+    backgroundColor: 'rgba(84, 147, 235, 0.1)',
     justifyContent: 'center',
     alignItems: 'center',
   },
@@ -585,14 +566,14 @@ const styles = StyleSheet.create({
   progressBar: {
     width: '100%',
     height: 6,
-    backgroundColor: 'rgba(255,255,255,0.1)',
+    backgroundColor: 'rgba(84, 147, 235, 0.2)',
     borderRadius: 3,
     overflow: 'hidden',
     marginBottom: 12,
   },
   progressFill: {
     height: '100%',
-    backgroundColor: '#8B5CF6',
+    backgroundColor: '#5493eb',
     borderRadius: 3,
   },
   progressText: {
@@ -644,7 +625,7 @@ const styles = StyleSheet.create({
     borderRadius: 16,
     marginBottom: 30,
     borderWidth: 1,
-    borderColor: 'rgba(139, 92, 246, 0.3)',
+    borderColor: 'rgba(84, 147, 235, 0.3)',
   },
   aiInsightsHeader: {
     flexDirection: 'row',
@@ -683,7 +664,7 @@ const styles = StyleSheet.create({
     width: 32,
     height: 32,
     borderRadius: 16,
-    backgroundColor: '#8B5CF6',
+    backgroundColor: '#5493eb',
     justifyContent: 'center',
     alignItems: 'center',
     marginTop: 8,
@@ -698,7 +679,7 @@ const styles = StyleSheet.create({
     padding: 16,
     borderRadius: 12,
     borderWidth: 1,
-    borderColor: 'rgba(255,255,255,0.1)',
+    borderColor: 'rgba(84, 147, 235, 0.2)',
   },
   productHeader: {
     flexDirection: 'row',
@@ -709,7 +690,7 @@ const styles = StyleSheet.create({
     width: 60,
     height: 60,
     borderRadius: 8,
-    backgroundColor: 'rgba(139, 92, 246, 0.1)',
+    backgroundColor: 'rgba(84, 147, 235, 0.1)',
     justifyContent: 'center',
     alignItems: 'center',
     marginRight: 12,
@@ -797,7 +778,7 @@ const styles = StyleSheet.create({
     padding: 16,
     borderRadius: 12,
     borderWidth: 1,
-    borderColor: 'rgba(255,255,255,0.1)',
+    borderColor: 'rgba(84, 147, 235, 0.2)',
   },
   tipItem: {
     flexDirection: 'row',
@@ -806,7 +787,7 @@ const styles = StyleSheet.create({
   },
   tipBullet: {
     fontSize: 18,
-    color: '#8B5CF6',
+    color: '#5493eb',
     marginRight: 8,
   },
   tipText: {

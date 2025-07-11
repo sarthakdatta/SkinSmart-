@@ -37,7 +37,7 @@ export default function CameraScreen() {
 
   const backgroundColor = useThemeColor({}, 'background');
   const textColor = useThemeColor({}, 'text');
-  const purpleColor = '#8B5CF6';
+  const purpleColor = '#5493eb';
 
   // Animate progress dots when photos are taken
   useEffect(() => {
@@ -133,7 +133,7 @@ export default function CameraScreen() {
         <StatusBar barStyle="light-content" backgroundColor="#000" />
         <View style={styles.loadingContent}>
           <View style={styles.loadingSpinner}>
-            <Ionicons name="camera" size={32} color="#8B5CF6" />
+            <Ionicons name="camera" size={32} color="#5493eb" />
           </View>
           <Text style={styles.loadingText}>Initializing camera...</Text>
         </View>
@@ -316,7 +316,7 @@ const styles = StyleSheet.create({
     width: 80,
     height: 80,
     borderRadius: 40,
-    backgroundColor: 'rgba(139, 92, 246, 0.1)',
+    backgroundColor: 'rgba(84, 147, 235, 0.1)',
     justifyContent: 'center',
     alignItems: 'center',
     marginBottom: 20,
@@ -355,7 +355,7 @@ const styles = StyleSheet.create({
     marginBottom: 30,
   },
   permissionButton: {
-    backgroundColor: '#8B5CF6',
+    backgroundColor: '#5493eb',
     paddingHorizontal: 24,
     paddingVertical: 12,
     borderRadius: 25,
@@ -391,7 +391,7 @@ const styles = StyleSheet.create({
     letterSpacing: 1,
   },
   logoBadge: {
-    backgroundColor: '#8B5CF6',
+    backgroundColor: '#5493eb',
     paddingHorizontal: 8,
     paddingVertical: 2,
     borderRadius: 10,
@@ -473,7 +473,7 @@ const styles = StyleSheet.create({
     width: 48,
     height: 48,
     borderRadius: 24,
-    backgroundColor: 'rgba(139, 92, 246, 0.2)',
+    backgroundColor: 'rgba(84, 147, 235, 0.2)',
     justifyContent: 'center',
     alignItems: 'center',
   },
@@ -526,7 +526,7 @@ const styles = StyleSheet.create({
     height: 56,
   },
   continueButtonContainer: {
-    shadowColor: '#8B5CF6',
+    shadowColor: '#5493eb',
     shadowOffset: { width: 0, height: 0 },
     shadowOpacity: 0.5,
     shadowRadius: 12,
@@ -536,10 +536,10 @@ const styles = StyleSheet.create({
     width: 56,
     height: 56,
     borderRadius: 28,
-    backgroundColor: '#8B5CF6',
+    backgroundColor: '#5493eb',
     justifyContent: 'center',
     alignItems: 'center',
-    shadowColor: '#8B5CF6',
+    shadowColor: '#5493eb',
     shadowOffset: { width: 0, height: 0 },
     shadowOpacity: 0.5,
     shadowRadius: 12,
@@ -576,7 +576,7 @@ const styles = StyleSheet.create({
     transform: [{ translateY: -28 }], // half of button height
     zIndex: 10,
     marginLeft: 32,
-    shadowColor: '#8B5CF6',
+    shadowColor: '#5493eb',
     shadowOffset: { width: 0, height: 0 },
     shadowOpacity: 0.5,
     shadowRadius: 12,

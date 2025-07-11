@@ -35,7 +35,7 @@ function AppContent() {
   // Wait for onboarding status to be loaded
   if (hasCompletedOnboarding === null) {
     return (
-      <View style={{ flex: 1, backgroundColor: '#1A1A1A', justifyContent: 'center', alignItems: 'center' }}>
+      <View style={{ flex: 1, backgroundColor: '#ffffff', justifyContent: 'center', alignItems: 'center' }}>
         {/* Loading state while checking onboarding status */}
       </View>
     );
