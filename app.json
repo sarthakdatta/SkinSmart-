@@ -4,12 +4,21 @@
     "slug": "SkinSmart",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/images/icon.png",
+    "icon": "./assets/images/logo.png",
     "scheme": "skinsmart",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.skinsmart.app",
+      "buildNumber": "1",
+      "infoPlist": {
+        "NSCameraUsageDescription": "SkinSmart needs camera access to analyze your skin and provide personalized recommendations.",
+        "NSPhotoLibraryUsageDescription": "SkinSmart needs photo library access to save your skincare routines and analyze existing photos.",
+        "NSPhotoLibraryAddUsageDescription": "SkinSmart needs permission to save your skincare routine results to your photo library.",
+        "CFBundleDisplayName": "SkinSmart",
+        "CFBundleName": "SkinSmart"
+      }
     },
     "android": {
       "adaptiveIcon": {

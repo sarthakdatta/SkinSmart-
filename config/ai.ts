@@ -12,7 +12,7 @@ export const AI_CONFIG = {
   
   // Enable/disable real AI (set to false to use mock data)
   // Set to false to avoid rate limiting issues
-  USE_REAL_AI: false, // Temporarily disabled due to rate limiting
+  USE_REAL_AI: true, // Enable real AI with OpenRouter
   
   // Rate limiting settings
   RATE_LIMIT_WINDOW: 60000, // 1 minute in milliseconds

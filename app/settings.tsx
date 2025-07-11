@@ -312,7 +312,38 @@ export default function SettingsScreen() {
               </Text>
             </View>
             
-            <View style={[styles.legalCard, { backgroundColor: cardColor }]}>
+            <View style={[styles.settingsCard, { backgroundColor: cardColor }]}>
+              <TouchableOpacity style={styles.settingItem}>
+                <View style={styles.settingInfo}>
+                  <Ionicons name="shield-outline" size={20} color={textColor} />
+                  <Text style={[styles.settingLabel, { color: textColor }]}>
+                    Privacy Policy
+                  </Text>
+                </View>
+                <Ionicons name="chevron-forward" size={20} color={textColor} />
+              </TouchableOpacity>
+              
+              <TouchableOpacity style={styles.settingItem}>
+                <View style={styles.settingInfo}>
+                  <Ionicons name="document-text-outline" size={20} color={textColor} />
+                  <Text style={[styles.settingLabel, { color: textColor }]}>
+                    Terms of Service
+                  </Text>
+                </View>
+                <Ionicons name="chevron-forward" size={20} color={textColor} />
+              </TouchableOpacity>
+              
+              <View style={styles.settingItem}>
+                <View style={styles.settingInfo}>
+                  <Ionicons name="medical-outline" size={20} color={textColor} />
+                  <Text style={[styles.settingLabel, { color: textColor }]}>
+                    Medical Disclaimer
+                  </Text>
+                </View>
+              </View>
+            </View>
+            
+            <View style={[styles.legalCard, { backgroundColor: cardColor, marginTop: 12 }]}>
               <Text style={[styles.disclaimerText, { color: textColor, opacity: 0.8 }]}>
                 This app provides skincare recommendations for informational purposes only. 
                 It is not a substitute for professional medical advice. For serious skin 

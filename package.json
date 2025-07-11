@@ -8,7 +8,10 @@
     "android": "expo start --android",
     "ios": "expo start --ios",
     "web": "expo start --web",
-    "lint": "expo lint"
+    "lint": "expo lint",
+    "build:production": "node ./scripts/build-production.js",
+    "build:ios": "npx expo run:ios --configuration Release",
+    "build:android": "npx expo run:android --variant release"
   },
   "dependencies": {
     "@expo/vector-icons": "^14.1.0",
