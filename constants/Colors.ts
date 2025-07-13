@@ -1,29 +1,89 @@
 /**
- * Below are the colors that are used in the app. The colors are defined in the light and dark mode.
- * There are many other ways to style your app. For example, [Nativewind](https://www.nativewind.dev/), [Tamagui](https://tamagui.dev/), [unistyles](https://reactnativeunistyles.vercel.app), etc.
+ * Modern color palette for SkinSmart - Dark Mode Only
+ * Deep ocean blue, soft lavender, and coral pink accents for a premium feel
  */
 
-const tintColorLight = '#5493eb'; // Pastel blue for light mode
-const tintColorDark = '#5493eb'; // Pastel blue for dark mode
+// Primary Colors
+const primaryBlue = '#2563EB'; // Vibrant blue (more saturated)
+const secondaryLavender = '#7C3AED'; // Rich purple
+const accentCoral = '#F97316'; // Coral pink for CTAs
+
+// Gradient Colors
+const gradientStart = '#2563EB'; // Vibrant blue
+const gradientMiddle = '#3B82F6'; // Medium blue
+const gradientEnd = '#7C3AED'; // Rich purple
+
+// Neutral Colors
+const neutral900 = '#111827'; // Almost black
+const neutral800 = '#1F2937'; // Dark gray
+const neutral700 = '#374151'; // Medium dark gray
+const neutral600 = '#4B5563'; // Medium gray
+const neutral500 = '#6B7280'; // Light gray
+const neutral400 = '#9CA3AF'; // Lighter gray
+const neutral300 = '#D1D5DB'; // Very light gray
+const neutral200 = '#E5E7EB'; // Almost white gray
+const neutral100 = '#F3F4F6'; // Off white
+const neutral50 = '#F9FAFB'; // Pure white
+
+// Status Colors
+const successGreen = '#10B981'; // Success green
+const warningYellow = '#F59E0B'; // Warning yellow
+const errorRed = '#EF4444'; // Error red
+const infoBlue = '#3B82F6'; // Info blue
 
 export const Colors = {
-  light: {
-    text: '#11181C',
-    background: '#fff',
-    tint: tintColorLight,
-    icon: '#687076',
-    tabIconDefault: '#687076',
-    tabIconSelected: tintColorLight,
+  // Primary Brand Colors
+  primary: primaryBlue,
+  secondary: secondaryLavender,
+  accent: accentCoral,
+  
+  // Gradients
+  gradient: {
+    primary: ['#2563EB', '#3B82F6', '#7C3AED'] as const,
+    blue: ['#2563EB', '#3B82F6', '#60A5FA'] as const,
+    lavender: ['#7C3AED', '#A78BFA', '#C4B5FD'] as const,
+    coral: ['#F97316', '#FB923C', '#FDBA74'] as const,
   },
+  
+  // Neutral Scale
+  neutral: {
+    50: neutral50,
+    100: neutral100,
+    200: neutral200,
+    300: neutral300,
+    400: neutral400,
+    500: neutral500,
+    600: neutral600,
+    700: neutral700,
+    800: neutral800,
+    900: neutral900,
+  },
+  
+  // Status Colors
+  status: {
+    success: successGreen,
+    warning: warningYellow,
+    error: errorRed,
+    info: infoBlue,
+  },
+  
+  // Dark Mode Only
   dark: {
-    text: '#11181C',
-    background: '#ffffff', // White background
-    tint: tintColorDark,
-    icon: '#687076',
-    tabIconDefault: '#687076',
-    tabIconSelected: tintColorDark,
-    purple: '#5493eb', // Pastel blue
-    purpleLight: '#7ba7f0', // Lighter pastel blue
-    card: '#f8f9fa', // Light gray card background
+    text: neutral50,
+    textSecondary: neutral300,
+    background: neutral900,
+    surface: neutral800,
+    card: neutral800,
+    tint: secondaryLavender,
+    icon: neutral300,
+    tabIconDefault: neutral500,
+    tabIconSelected: secondaryLavender,
+    border: neutral700,
+    shadow: 'rgba(0, 0, 0, 0.3)',
   },
+  
+  // Legacy support (keeping for existing components)
+  purple: secondaryLavender,
+  purpleLight: '#A78BFA',
+  card: neutral800,
 };

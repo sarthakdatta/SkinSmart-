@@ -4,16 +4,12 @@ import { Stack, useRouter } from 'expo-router';
 import React from 'react';
 import { Alert, ScrollView, StyleSheet, Text, TouchableOpacity, View } from 'react-native';
 import { useSavedRoutines } from '../contexts/SavedRoutinesContext';
-import { useThemeColor } from '../hooks/useThemeColor';
+import { useTheme } from '../hooks/useTheme';
 
 export default function SavedRoutinesScreen() {
   const { savedRoutines, loading, deleteRoutine } = useSavedRoutines();
   const router = useRouter();
-  
-  const backgroundColor = useThemeColor({}, 'background');
-  const textColor = useThemeColor({}, 'text');
-  const purpleColor = '#5493eb';
-  const cardColor = '#f8f9fa';
+  const { colors } = useTheme();
 
   const openRoutine = (routine: any) => {
     Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Light);
@@ -50,30 +46,30 @@ export default function SavedRoutinesScreen() {
 
   const RoutineCard = ({ routine }: { routine: any }) => (
     <TouchableOpacity
-      style={[styles.routineCard, { backgroundColor: cardColor }]}
+      style={[styles.routineCard, { backgroundColor: colors.card, borderColor: colors.border }]}
       onPress={() => openRoutine(routine)}
     >
       <View style={styles.routineHeader}>
         <View style={styles.routineInfo}>
-          <Text style={[styles.routineName, { color: textColor }]}>
+          <Text style={[styles.routineName, { color: colors.text }]}>
             {routine.name}
           </Text>
-          <Text style={[styles.routineDate, { color: textColor, opacity: 0.7 }]}>
+          <Text style={[styles.routineDate, { color: colors.textSecondary }]}>
             {routine.date}
           </Text>
         </View>
         <TouchableOpacity
-          style={styles.deleteButton}
+          style={[styles.deleteButton, { backgroundColor: colors.error + '15' }]}
           onPress={() => handleDeleteRoutine(routine.id)}
         >
-          <Ionicons name="trash-outline" size={20} color="#FF6B6B" />
+          <Ionicons name="trash-outline" size={20} color={colors.error} />
         </TouchableOpacity>
       </View>
       
       <View style={styles.routineDetails}>
         <View style={styles.symptomsContainer}>
           {routine.symptoms.map((symptom: string, index: number) => (
-            <View key={index} style={[styles.symptomTag, { backgroundColor: purpleColor }]}>
+            <View key={index} style={[styles.symptomTag, { backgroundColor: colors.primary }]}>
               <Text style={styles.symptomTagText}>{symptom}</Text>
             </View>
           ))}
@@ -83,19 +79,19 @@ export default function SavedRoutinesScreen() {
       <View style={styles.routineFooter}>
         <View style={styles.routineStats}>
           <View style={styles.statItem}>
-            <Ionicons name="sunny" size={16} color={purpleColor} />
-            <Text style={[styles.statText, { color: textColor }]}>
+            <Ionicons name="sunny" size={16} color={colors.primary} />
+            <Text style={[styles.statText, { color: colors.text }]}>
               {routine.morning?.length || 0} morning
             </Text>
           </View>
           <View style={styles.statItem}>
-            <Ionicons name="moon" size={16} color={purpleColor} />
-            <Text style={[styles.statText, { color: textColor }]}>
+            <Ionicons name="moon" size={16} color={colors.primary} />
+            <Text style={[styles.statText, { color: colors.text }]}>
               {routine.evening?.length || 0} evening
             </Text>
           </View>
         </View>
-        <Text style={[styles.routineCost, { color: purpleColor }]}>
+        <Text style={[styles.routineCost, { color: colors.accent }]}>
           {routine.totalCost}
         </Text>
       </View>
@@ -106,9 +102,9 @@ export default function SavedRoutinesScreen() {
     return (
       <>
         <Stack.Screen options={{ headerShown: false }} />
-        <View style={[styles.container, { backgroundColor }]}>
+        <View style={[styles.container, { backgroundColor: colors.background }]}>
           <View style={styles.loadingContainer}>
-            <Text style={[styles.loadingText, { color: textColor }]}>
+            <Text style={[styles.loadingText, { color: colors.text }]}>
               Loading saved routines...
             </Text>
           </View>
@@ -120,22 +116,22 @@ export default function SavedRoutinesScreen() {
   return (
     <>
       <Stack.Screen options={{ headerShown: false }} />
-      <View style={[styles.container, { backgroundColor }]}>
+      <View style={[styles.container, { backgroundColor: colors.background }]}>
         <ScrollView style={styles.scrollView} showsVerticalScrollIndicator={false}>
           {/* Header */}
           <View style={styles.header}>
             <TouchableOpacity 
-              style={styles.backButton} 
+              style={[styles.backButton, { backgroundColor: colors.primary + '15' }]} 
               onPress={() => router.back()}
             >
-              <Ionicons name="arrow-back" size={24} color={textColor} />
+              <Ionicons name="arrow-back" size={24} color={colors.text} />
             </TouchableOpacity>
-            <Text style={[styles.title, { color: textColor }]}>Saved Routines</Text>
+            <Text style={[styles.title, { color: colors.text }]}>Saved Routines</Text>
             <TouchableOpacity 
-              style={styles.settingsButton}
+              style={[styles.settingsButton, { backgroundColor: colors.primary + '15' }]}
               onPress={() => router.push('/settings')}
             >
-              <Ionicons name="settings-outline" size={24} color={textColor} />
+              <Ionicons name="settings-outline" size={24} color={colors.text} />
             </TouchableOpacity>
           </View>
 
@@ -146,16 +142,16 @@ export default function SavedRoutinesScreen() {
                 <RoutineCard key={routine.id} routine={routine} />
               ))
             ) : (
-              <View style={[styles.emptyState, { backgroundColor: cardColor }]}>
-                <Ionicons name="bookmark-outline" size={64} color="rgba(84, 147, 235, 0.3)" />
-                <Text style={[styles.emptyStateText, { color: textColor }]}>
+              <View style={[styles.emptyState, { backgroundColor: colors.card, borderColor: colors.border }]}>
+                <Ionicons name="bookmark-outline" size={64} color={colors.textSecondary} />
+                <Text style={[styles.emptyStateText, { color: colors.text }]}>
                   No saved routines yet
                 </Text>
-                <Text style={[styles.emptyStateSubtext, { color: textColor, opacity: 0.7 }]}>
+                <Text style={[styles.emptyStateSubtext, { color: colors.textSecondary }]}>
                   Your saved routines will appear here
                 </Text>
                 <TouchableOpacity
-                  style={[styles.newScanButton, { backgroundColor: purpleColor }]}
+                  style={[styles.newScanButton, { backgroundColor: colors.accent }]}
                   onPress={() => router.push('/')}
                 >
                   <Ionicons name="camera" size={20} color="white" />
@@ -191,7 +187,6 @@ const styles = StyleSheet.create({
     width: 44,
     height: 44,
     borderRadius: 22,
-    backgroundColor: 'rgba(84, 147, 235, 0.1)',
     justifyContent: 'center',
     alignItems: 'center',
   },
@@ -203,7 +198,6 @@ const styles = StyleSheet.create({
     width: 44,
     height: 44,
     borderRadius: 22,
-    backgroundColor: 'rgba(84, 147, 235, 0.1)',
     justifyContent: 'center',
     alignItems: 'center',
   },
@@ -214,7 +208,6 @@ const styles = StyleSheet.create({
     padding: 16,
     borderRadius: 12,
     borderWidth: 1,
-    borderColor: 'rgba(84, 147, 235, 0.2)',
     marginBottom: 16,
   },
   routineHeader: {
@@ -238,7 +231,6 @@ const styles = StyleSheet.create({
     width: 32,
     height: 32,
     borderRadius: 16,
-    backgroundColor: 'rgba(255,107,107,0.1)',
     justifyContent: 'center',
     alignItems: 'center',
   },
@@ -290,7 +282,6 @@ const styles = StyleSheet.create({
     borderRadius: 12,
     alignItems: 'center',
     borderWidth: 1,
-    borderColor: 'rgba(84, 147, 235, 0.2)',
     marginTop: 40,
   },
   emptyStateText: {

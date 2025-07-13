@@ -67,7 +67,7 @@ export default function SplashScreen({ onFinish }: SplashScreenProps) {
 
   return (
     <LinearGradient
-      colors={['#5493eb', '#7ba7f0', '#a3c2f4']}
+      colors={['#1E3A8A', '#3B82F6', '#8B5CF6']}
       style={styles.container}
       start={{ x: 0, y: 0 }}
       end={{ x: 1, y: 1 }}
@@ -75,7 +75,6 @@ export default function SplashScreen({ onFinish }: SplashScreenProps) {
       {/* Main icon circle */}
       <Animated.View
         style={[
-          styles.iconContainer,
           {
             opacity: opacityAnim,
             transform: [{ scale: scaleAnim }],
@@ -110,25 +109,10 @@ const styles = StyleSheet.create({
     justifyContent: 'center',
     alignItems: 'center',
   },
-  iconContainer: {
-    width: 100,
-    height: 100,
-    borderRadius: 50,
-    backgroundColor: '#FFFFFF',
-    justifyContent: 'center',
-    alignItems: 'center',
-    shadowColor: '#000',
-    shadowOffset: {
-      width: 0,
-      height: 2,
-    },
-    shadowOpacity: 0.1,
-    shadowRadius: 4,
-    elevation: 3,
-  },
+
   icon: {
-    width: 80,
-    height: 80,
+    width: 200,
+    height: 200,
   },
   appName: {
     fontSize: 50,

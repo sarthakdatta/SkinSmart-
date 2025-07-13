@@ -11,6 +11,7 @@ import {
     View
 } from 'react-native';
 import { useOnboarding } from '../contexts/OnboardingContext';
+import { useTheme } from '../hooks/useTheme';
 
 const { width, height } = Dimensions.get('window');
 
@@ -60,6 +61,7 @@ export default function OnboardingScreen() {
   const scrollViewRef = useRef<ScrollView>(null);
   const router = useRouter();
   const { completeOnboarding } = useOnboarding();
+  const { colors } = useTheme();
 
   // Add debugging
   console.log('🎯 OnboardingScreen rendered!');
@@ -105,34 +107,34 @@ export default function OnboardingScreen() {
   const renderSlide = (slide: OnboardingSlide) => (
     <View key={slide.id} style={styles.slide}>
       <View style={styles.iconContainer}>
-        <View style={styles.iconBackground}>
-          <Ionicons name={slide.icon as any} size={60} color="#5493eb" />
+        <View style={[styles.iconBackground, { backgroundColor: colors.primary + '15', borderColor: colors.primary + '30' }]}>
+          <Ionicons name={slide.icon as any} size={60} color={colors.primary} />
         </View>
       </View>
       
-      <Text style={styles.title}>{slide.title}</Text>
-      <Text style={styles.subtitle}>{slide.subtitle}</Text>
-      <Text style={styles.description}>{slide.description}</Text>
+      <Text style={[styles.title, { color: colors.text }]}>{slide.title}</Text>
+      <Text style={[styles.subtitle, { color: colors.primary }]}>{slide.subtitle}</Text>
+      <Text style={[styles.description, { color: colors.textSecondary }]}>{slide.description}</Text>
       
       {slide.id === 2 && (
         <View style={styles.stepsContainer}>
           <View style={styles.stepItem}>
-            <View style={styles.stepNumber}>
+            <View style={[styles.stepNumber, { backgroundColor: colors.primary }]}>
               <Text style={styles.stepNumberText}>1</Text>
             </View>
-            <Text style={styles.stepText}>Take photos</Text>
+            <Text style={[styles.stepText, { color: colors.text }]}>Take photos</Text>
           </View>
           <View style={styles.stepItem}>
-            <View style={styles.stepNumber}>
+            <View style={[styles.stepNumber, { backgroundColor: colors.primary }]}>
               <Text style={styles.stepNumberText}>2</Text>
             </View>
-            <Text style={styles.stepText}>Select symptoms</Text>
+            <Text style={[styles.stepText, { color: colors.text }]}>Select symptoms</Text>
           </View>
           <View style={styles.stepItem}>
-            <View style={styles.stepNumber}>
+            <View style={[styles.stepNumber, { backgroundColor: colors.primary }]}>
               <Text style={styles.stepNumberText}>3</Text>
             </View>
-            <Text style={styles.stepText}>Get recommendations</Text>
+            <Text style={[styles.stepText, { color: colors.text }]}>Get recommendations</Text>
           </View>
         </View>
       )}
@@ -140,12 +142,12 @@ export default function OnboardingScreen() {
       {slide.id === 4 && (
         <ScrollView style={styles.disclaimerScrollView} showsVerticalScrollIndicator={false}>
           <View style={styles.disclaimerContainer}>
-            <View style={styles.disclaimerBox}>
+            <View style={[styles.disclaimerBox, { backgroundColor: colors.card, borderColor: colors.border }]}>
               <View style={styles.disclaimerHeader}>
-                <Ionicons name="medical" size={24} color="#EF4444" />
-                <Text style={styles.disclaimerTitle}>Medical Disclaimer</Text>
+                <Ionicons name="medical" size={24} color={colors.error} />
+                <Text style={[styles.disclaimerTitle, { color: colors.text }]}>Medical Disclaimer</Text>
               </View>
-              <Text style={styles.disclaimerText}>
+              <Text style={[styles.disclaimerText, { color: colors.textSecondary }]}>
                 This app provides general skincare recommendations for informational purposes only. 
                 It is not a substitute for professional medical advice, diagnosis, or treatment. 
                 Always consult with a qualified dermatologist or healthcare provider for serious 
@@ -153,24 +155,24 @@ export default function OnboardingScreen() {
               </Text>
             </View>
             
-            <View style={styles.disclaimerBox}>
+            <View style={[styles.disclaimerBox, { backgroundColor: colors.card, borderColor: colors.border }]}>
               <View style={styles.disclaimerHeader}>
-                <Ionicons name="card" size={24} color="#F59E0B" />
-                <Text style={styles.disclaimerTitle}>Affiliate Disclosure</Text>
+                <Ionicons name="card" size={24} color={colors.warning} />
+                <Text style={[styles.disclaimerTitle, { color: colors.text }]}>Affiliate Disclosure</Text>
               </View>
-              <Text style={styles.disclaimerText}>
+              <Text style={[styles.disclaimerText, { color: colors.textSecondary }]}>
                 We are Amazon affiliates and may earn commission from purchases made through our app. 
                 This helps us keep the app free and maintain our product database. Product recommendations 
                 are based on our analysis and user reviews, not commission rates.
               </Text>
             </View>
             
-            <View style={styles.disclaimerBox}>
+            <View style={[styles.disclaimerBox, { backgroundColor: colors.card, borderColor: colors.border }]}>
               <View style={styles.disclaimerHeader}>
-                <Ionicons name="shield-checkmark" size={24} color="#10B981" />
-                <Text style={styles.disclaimerTitle}>Privacy & Data</Text>
+                <Ionicons name="shield-checkmark" size={24} color={colors.success} />
+                <Text style={[styles.disclaimerTitle, { color: colors.text }]}>Privacy & Data</Text>
               </View>
-              <Text style={styles.disclaimerText}>
+              <Text style={[styles.disclaimerText, { color: colors.textSecondary }]}>
                 Your photos and data are processed securely and are not stored permanently. 
                 We use your information only to provide personalized recommendations and 
                 improve our service. Your privacy is important to us.
@@ -183,13 +185,13 @@ export default function OnboardingScreen() {
   );
 
   return (
-    <View style={styles.container}>
+    <View style={[styles.container, { backgroundColor: colors.background }]}>
       {/* Background Gradient */}
-      <View style={styles.backgroundGradient} />
+      <View style={[styles.backgroundGradient, { backgroundColor: colors.background }]} />
       
       {/* Skip Button */}
       <TouchableOpacity style={styles.skipButton} onPress={handleSkip}>
-        <Text style={styles.skipText}>Skip</Text>
+        <Text style={[styles.skipText, { color: colors.primary }]}>Skip</Text>
       </TouchableOpacity>
 
       {/* Slides */}
@@ -212,7 +214,8 @@ export default function OnboardingScreen() {
             key={index}
             style={[
               styles.paginationDot,
-              index === currentSlide && styles.paginationDotActive,
+              { backgroundColor: colors.primary + '30' },
+              index === currentSlide && [styles.paginationDotActive, { backgroundColor: colors.primary }],
             ]}
           />
         ))}
@@ -222,10 +225,10 @@ export default function OnboardingScreen() {
       {currentSlide === onboardingSlides.length - 1 && (
         <View style={styles.agreementContainer}>
           <TouchableOpacity style={styles.agreementCheckbox} onPress={toggleAgreement}>
-            <View style={[styles.checkbox, agreedToTerms && styles.checkboxChecked]}>
+            <View style={[styles.checkbox, { borderColor: colors.primary }, agreedToTerms && { backgroundColor: colors.primary }]}>
               {agreedToTerms && <Ionicons name="checkmark" size={16} color="white" />}
             </View>
-            <Text style={styles.agreementText}>
+            <Text style={[styles.agreementText, { color: colors.text }]}>
               I have read and agree to the terms and conditions
             </Text>
           </TouchableOpacity>
@@ -237,7 +240,8 @@ export default function OnboardingScreen() {
         <TouchableOpacity 
           style={[
             styles.nextButton, 
-            currentSlide === onboardingSlides.length - 1 && !agreedToTerms && styles.nextButtonDisabled
+            { backgroundColor: colors.primary, shadowColor: colors.primary },
+            currentSlide === onboardingSlides.length - 1 && !agreedToTerms && { backgroundColor: colors.primary + '30', shadowOpacity: 0.1 }
           ]} 
           onPress={handleNext}
         >
@@ -261,7 +265,6 @@ export default function OnboardingScreen() {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: '#ffffff',
   },
   backgroundGradient: {
     position: 'absolute',
@@ -269,7 +272,6 @@ const styles = StyleSheet.create({
     left: 0,
     right: 0,
     bottom: 0,
-    backgroundColor: '#ffffff',
   },
   skipButton: {
     position: 'absolute',
@@ -280,7 +282,6 @@ const styles = StyleSheet.create({
     paddingVertical: 8,
   },
   skipText: {
-    color: '#5493eb',
     fontSize: 16,
     fontWeight: '600',
   },
@@ -303,29 +304,24 @@ const styles = StyleSheet.create({
     width: 120,
     height: 120,
     borderRadius: 60,
-    backgroundColor: 'rgba(84, 147, 235, 0.1)',
     justifyContent: 'center',
     alignItems: 'center',
     borderWidth: 2,
-    borderColor: 'rgba(84, 147, 235, 0.3)',
   },
   title: {
     fontSize: 28,
     fontWeight: 'bold',
-    color: '#11181C',
     textAlign: 'center',
     marginBottom: 8,
   },
   subtitle: {
     fontSize: 18,
-    color: '#5493eb',
     textAlign: 'center',
     marginBottom: 20,
     fontWeight: '600',
   },
   description: {
     fontSize: 16,
-    color: '#687076',
     textAlign: 'center',
     lineHeight: 24,
   },
@@ -342,7 +338,6 @@ const styles = StyleSheet.create({
     width: 40,
     height: 40,
     borderRadius: 20,
-    backgroundColor: '#5493eb',
     justifyContent: 'center',
     alignItems: 'center',
     marginRight: 16,
@@ -353,7 +348,6 @@ const styles = StyleSheet.create({
     fontWeight: 'bold',
   },
   stepText: {
-    color: '#11181C',
     fontSize: 16,
     fontWeight: '500',
   },
@@ -367,12 +361,10 @@ const styles = StyleSheet.create({
     paddingBottom: 20,
   },
   disclaimerBox: {
-    backgroundColor: 'rgba(84, 147, 235, 0.05)',
     borderRadius: 12,
     padding: 20,
     marginBottom: 16,
     borderWidth: 1,
-    borderColor: 'rgba(84, 147, 235, 0.2)',
   },
   disclaimerHeader: {
     flexDirection: 'row',
@@ -380,13 +372,11 @@ const styles = StyleSheet.create({
     marginBottom: 12,
   },
   disclaimerTitle: {
-    color: '#11181C',
     fontSize: 16,
     fontWeight: 'bold',
     marginLeft: 8,
   },
   disclaimerText: {
-    color: '#687076',
     fontSize: 14,
     lineHeight: 20,
   },
@@ -403,16 +393,11 @@ const styles = StyleSheet.create({
     height: 24,
     borderRadius: 6,
     borderWidth: 2,
-    borderColor: '#5493eb',
     marginRight: 12,
     justifyContent: 'center',
     alignItems: 'center',
   },
-  checkboxChecked: {
-    backgroundColor: '#5493eb',
-  },
   agreementText: {
-    color: '#11181C',
     fontSize: 14,
     flex: 1,
   },
@@ -426,11 +411,9 @@ const styles = StyleSheet.create({
     width: 8,
     height: 8,
     borderRadius: 4,
-    backgroundColor: 'rgba(84, 147, 235, 0.3)',
     marginHorizontal: 4,
   },
   paginationDotActive: {
-    backgroundColor: '#5493eb',
     width: 24,
   },
   buttonContainer: {
@@ -438,14 +421,12 @@ const styles = StyleSheet.create({
     paddingBottom: 40,
   },
   nextButton: {
-    backgroundColor: '#5493eb',
     borderRadius: 12,
     paddingVertical: 16,
     paddingHorizontal: 32,
     flexDirection: 'row',
     justifyContent: 'center',
     alignItems: 'center',
-    shadowColor: '#5493eb',
     shadowOffset: {
       width: 0,
       height: 4,
@@ -453,10 +434,6 @@ const styles = StyleSheet.create({
     shadowOpacity: 0.3,
     shadowRadius: 8,
     elevation: 8,
-  },
-  nextButtonDisabled: {
-    backgroundColor: 'rgba(84, 147, 235, 0.3)',
-    shadowOpacity: 0.1,
   },
   nextButtonText: {
     color: 'white',

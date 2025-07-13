@@ -1,4 +1,4 @@
-import { DarkTheme, DefaultTheme, ThemeProvider } from '@react-navigation/native';
+import { DarkTheme, ThemeProvider } from '@react-navigation/native';
 import { useFonts } from 'expo-font';
 import { Redirect, Stack } from 'expo-router';
 import { StatusBar } from 'expo-status-bar';
@@ -7,12 +7,12 @@ import { View } from 'react-native';
 import 'react-native-reanimated';
 
 import SplashScreen from '@/components/SplashScreen';
-import { useColorScheme } from '@/hooks/useColorScheme';
+import { useTheme } from '@/hooks/useTheme';
 import { OnboardingProvider, useOnboarding } from '../contexts/OnboardingContext';
 import { SavedRoutinesProvider } from '../contexts/SavedRoutinesContext';
 
 function AppContent() {
-  const colorScheme = useColorScheme();
+  const { theme, colors } = useTheme();
   const [showSplash, setShowSplash] = useState(true);
   const { hasCompletedOnboarding } = useOnboarding();
   const [loaded] = useFonts({
@@ -35,14 +35,19 @@ function AppContent() {
   // Wait for onboarding status to be loaded
   if (hasCompletedOnboarding === null) {
     return (
-      <View style={{ flex: 1, backgroundColor: '#ffffff', justifyContent: 'center', alignItems: 'center' }}>
+      <View style={{ 
+        flex: 1, 
+        backgroundColor: colors.background, 
+        justifyContent: 'center', 
+        alignItems: 'center' 
+      }}>
         {/* Loading state while checking onboarding status */}
       </View>
     );
   }
 
   return (
-    <ThemeProvider value={colorScheme === 'dark' ? DarkTheme : DefaultTheme}>
+    <ThemeProvider value={DarkTheme}>
       <Stack>
         <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
         <Stack.Screen name="results" options={{ headerShown: false }} />
@@ -53,7 +58,7 @@ function AppContent() {
         <Stack.Screen name="onboarding" options={{ headerShown: false }} />
         <Stack.Screen name="+not-found" options={{ headerShown: false }} />
       </Stack>
-      <StatusBar style="auto" />
+      <StatusBar style="light" />
       
       {/* Redirect to onboarding if not completed */}
       {hasCompletedOnboarding === false && <Redirect href="/onboarding" />}

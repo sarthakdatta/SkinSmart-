@@ -6,18 +6,14 @@ import { Alert, ScrollView, StyleSheet, Switch, Text, TouchableOpacity, View } f
 import { AI_CONFIG } from '../config/ai';
 import { useOnboarding } from '../contexts/OnboardingContext';
 import { useSavedRoutines } from '../contexts/SavedRoutinesContext';
-import { useThemeColor } from '../hooks/useThemeColor';
+import { useTheme } from '../hooks/useTheme';
 
 export default function SettingsScreen() {
   const { savedRoutines, deleteRoutine } = useSavedRoutines();
   const [useRealAI, setUseRealAI] = useState(AI_CONFIG.USE_REAL_AI);
   const router = useRouter();
   const { resetOnboarding, hasCompletedOnboarding, checkOnboardingStatus } = useOnboarding();
-  
-  const backgroundColor = useThemeColor({}, 'background');
-  const textColor = useThemeColor({}, 'text');
-  const purpleColor = '#8B5CF6';
-  const cardColor = '#1A1A1A';
+  const { colors } = useTheme();
 
   const openRoutine = (routine: any) => {
     Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Light);
@@ -105,30 +101,30 @@ export default function SettingsScreen() {
 
   const RoutineCard = ({ routine }: { routine: any }) => (
     <TouchableOpacity
-      style={[styles.routineCard, { backgroundColor: cardColor }]}
+      style={[styles.routineCard, { backgroundColor: colors.card, borderColor: colors.border }]}
       onPress={() => openRoutine(routine)}
     >
       <View style={styles.routineHeader}>
         <View style={styles.routineInfo}>
-          <Text style={[styles.routineName, { color: textColor }]}>
+          <Text style={[styles.routineName, { color: colors.text }]}>
             {routine.name}
           </Text>
-          <Text style={[styles.routineDate, { color: textColor, opacity: 0.7 }]}>
+          <Text style={[styles.routineDate, { color: colors.textSecondary }]}>
             {routine.date}
           </Text>
         </View>
         <TouchableOpacity
-          style={styles.deleteButton}
+          style={[styles.deleteButton, { backgroundColor: colors.error + '15' }]}
           onPress={() => handleDeleteRoutine(routine.id)}
         >
-          <Ionicons name="trash-outline" size={20} color="#FF6B6B" />
+          <Ionicons name="trash-outline" size={20} color={colors.error} />
         </TouchableOpacity>
       </View>
       
       <View style={styles.routineDetails}>
         <View style={styles.symptomsContainer}>
           {routine.symptoms.map((symptom: string, index: number) => (
-            <View key={index} style={[styles.symptomTag, { backgroundColor: purpleColor }]}>
+            <View key={index} style={[styles.symptomTag, { backgroundColor: colors.primary }]}>
               <Text style={styles.symptomTagText}>{symptom}</Text>
             </View>
           ))}
@@ -138,19 +134,19 @@ export default function SettingsScreen() {
       <View style={styles.routineFooter}>
         <View style={styles.routineStats}>
           <View style={styles.statItem}>
-            <Ionicons name="sunny" size={16} color={purpleColor} />
-            <Text style={[styles.statText, { color: textColor }]}>
+            <Ionicons name="sunny" size={16} color={colors.primary} />
+            <Text style={[styles.statText, { color: colors.text }]}>
               {routine.morning?.length || 0} morning
             </Text>
           </View>
           <View style={styles.statItem}>
-            <Ionicons name="moon" size={16} color={purpleColor} />
-            <Text style={[styles.statText, { color: textColor }]}>
+            <Ionicons name="moon" size={16} color={colors.primary} />
+            <Text style={[styles.statText, { color: colors.text }]}>
               {routine.evening?.length || 0} evening
             </Text>
           </View>
         </View>
-        <Text style={[styles.routineCost, { color: purpleColor }]}>
+        <Text style={[styles.routineCost, { color: colors.accent }]}>
           {routine.totalCost}
         </Text>
       </View>
@@ -160,33 +156,33 @@ export default function SettingsScreen() {
   return (
     <>
       <Stack.Screen options={{ headerShown: false }} />
-      <View style={[styles.container, { backgroundColor }]}>
+      <View style={[styles.container, { backgroundColor: colors.background }]}>
         <ScrollView style={styles.scrollView} showsVerticalScrollIndicator={false}>
           {/* Header */}
           <View style={styles.header}>
             <TouchableOpacity 
-              style={styles.backButton} 
+              style={[styles.backButton, { backgroundColor: colors.primary + '15' }]} 
               onPress={() => router.back()}
             >
-              <Ionicons name="arrow-back" size={24} color={textColor} />
+              <Ionicons name="arrow-back" size={24} color={colors.text} />
             </TouchableOpacity>
-            <Text style={[styles.title, { color: textColor }]}>Settings</Text>
+            <Text style={[styles.title, { color: colors.text }]}>Settings</Text>
             <View style={styles.placeholder} />
           </View>
 
           {/* Saved Routines Section */}
           <View style={styles.section}>
             <View style={styles.sectionHeader}>
-              <Ionicons name="bookmark" size={24} color={purpleColor} />
-              <Text style={[styles.sectionTitle, { color: textColor }]}>
+              <Ionicons name="bookmark" size={24} color={colors.primary} />
+              <Text style={[styles.sectionTitle, { color: colors.text }]}>
                 Saved Routines
               </Text>
               <TouchableOpacity 
                 style={styles.viewAllButton}
                 onPress={() => router.push('/saved')}
               >
-                <Text style={[styles.viewAllText, { color: purpleColor }]}>View All</Text>
-                <Ionicons name="chevron-forward" size={16} color={purpleColor} />
+                <Text style={[styles.viewAllText, { color: colors.primary }]}>View All</Text>
+                <Ionicons name="chevron-forward" size={16} color={colors.primary} />
               </TouchableOpacity>
             </View>
             
@@ -195,12 +191,12 @@ export default function SettingsScreen() {
                 <RoutineCard key={routine.id} routine={routine} />
               ))
             ) : (
-              <View style={[styles.emptyState, { backgroundColor: cardColor }]}>
-                <Ionicons name="bookmark-outline" size={48} color="rgba(255,255,255,0.3)" />
-                <Text style={[styles.emptyStateText, { color: textColor }]}>
+              <View style={[styles.emptyState, { backgroundColor: colors.card, borderColor: colors.border }]}>
+                <Ionicons name="bookmark-outline" size={48} color={colors.textSecondary} />
+                <Text style={[styles.emptyStateText, { color: colors.text }]}>
                   No saved routines yet
                 </Text>
-                <Text style={[styles.emptyStateSubtext, { color: textColor, opacity: 0.7 }]}>
+                <Text style={[styles.emptyStateSubtext, { color: colors.textSecondary }]}>
                   Your saved routines will appear here
                 </Text>
               </View>
@@ -210,95 +206,95 @@ export default function SettingsScreen() {
           {/* App Settings Section */}
           <View style={styles.section}>
             <View style={styles.sectionHeader}>
-              <Ionicons name="settings-outline" size={24} color={purpleColor} />
-              <Text style={[styles.sectionTitle, { color: textColor }]}>
+              <Ionicons name="settings-outline" size={24} color={colors.primary} />
+              <Text style={[styles.sectionTitle, { color: colors.text }]}>
                 App Settings
               </Text>
             </View>
             
-            <View style={[styles.settingsCard, { backgroundColor: cardColor }]}>
+            <View style={[styles.settingsCard, { backgroundColor: colors.card, borderColor: colors.border }]}>
               <TouchableOpacity style={styles.settingItem}>
                 <View style={styles.settingInfo}>
-                  <Ionicons name="notifications-outline" size={20} color={textColor} />
-                  <Text style={[styles.settingLabel, { color: textColor }]}>
+                  <Ionicons name="notifications-outline" size={20} color={colors.text} />
+                  <Text style={[styles.settingLabel, { color: colors.text }]}>
                     Notifications
                   </Text>
                 </View>
-                <Ionicons name="chevron-forward" size={20} color={textColor} />
+                <Ionicons name="chevron-forward" size={20} color={colors.textSecondary} />
               </TouchableOpacity>
               
               <TouchableOpacity style={styles.settingItem}>
                 <View style={styles.settingInfo}>
-                  <Ionicons name="shield-outline" size={20} color={textColor} />
-                  <Text style={[styles.settingLabel, { color: textColor }]}>
+                  <Ionicons name="shield-outline" size={20} color={colors.text} />
+                  <Text style={[styles.settingLabel, { color: colors.text }]}>
                     Privacy & Data
                   </Text>
                 </View>
-                <Ionicons name="chevron-forward" size={20} color={textColor} />
+                <Ionicons name="chevron-forward" size={20} color={colors.textSecondary} />
               </TouchableOpacity>
               
               <TouchableOpacity style={styles.settingItem}>
                 <View style={styles.settingInfo}>
-                  <Ionicons name="help-circle-outline" size={20} color={textColor} />
-                  <Text style={[styles.settingLabel, { color: textColor }]}>
+                  <Ionicons name="help-circle-outline" size={20} color={colors.text} />
+                  <Text style={[styles.settingLabel, { color: colors.text }]}>
                     Help & Support
                   </Text>
                 </View>
-                <Ionicons name="chevron-forward" size={20} color={textColor} />
+                <Ionicons name="chevron-forward" size={20} color={colors.textSecondary} />
               </TouchableOpacity>
               
               <TouchableOpacity style={styles.settingItem}>
                 <View style={styles.settingInfo}>
-                  <Ionicons name="information-circle-outline" size={20} color={textColor} />
-                  <Text style={[styles.settingLabel, { color: textColor }]}>
+                  <Ionicons name="information-circle-outline" size={20} color={colors.text} />
+                  <Text style={[styles.settingLabel, { color: colors.text }]}>
                     About SkinSmart
                   </Text>
                 </View>
-                <Ionicons name="chevron-forward" size={20} color={textColor} />
+                <Ionicons name="chevron-forward" size={20} color={colors.textSecondary} />
               </TouchableOpacity>
               
               <View style={styles.settingItem}>
                 <View style={styles.settingInfo}>
-                  <Ionicons name="sparkles-outline" size={20} color={textColor} />
-                  <Text style={[styles.settingLabel, { color: textColor }]}>
+                  <Ionicons name="sparkles-outline" size={20} color={colors.text} />
+                  <Text style={[styles.settingLabel, { color: colors.text }]}>
                     Real AI Recommendations
                   </Text>
-                  <Text style={[styles.settingSubtext, { color: textColor, opacity: 0.7 }]}>
+                  <Text style={[styles.settingSubtext, { color: colors.textSecondary }]}>
                     {useRealAI ? 'Enabled (may have rate limits)' : 'Disabled (faster, no limits)'}
                   </Text>
                 </View>
                 <Switch
                   value={useRealAI}
                   onValueChange={toggleRealAI}
-                  trackColor={{ false: 'rgba(255,255,255,0.1)', true: purpleColor }}
-                  thumbColor={useRealAI ? 'white' : 'rgba(255,255,255,0.5)'}
+                  trackColor={{ false: colors.border, true: colors.primary }}
+                  thumbColor={useRealAI ? 'white' : colors.textSecondary}
                 />
               </View>
               
               <TouchableOpacity style={styles.settingItem} onPress={handleResetOnboarding}>
                 <View style={styles.settingInfo}>
-                  <Ionicons name="refresh-outline" size={20} color="#FF6B6B" />
-                  <Text style={[styles.settingLabel, { color: '#FF6B6B' }]}>
+                  <Ionicons name="refresh-outline" size={20} color={colors.error} />
+                  <Text style={[styles.settingLabel, { color: colors.error }]}>
                     Reset Onboarding
                   </Text>
-                  <Text style={[styles.settingSubtext, { color: textColor, opacity: 0.7 }]}>
+                  <Text style={[styles.settingSubtext, { color: colors.textSecondary }]}>
                     Show onboarding screens again
                   </Text>
                 </View>
-                <Ionicons name="chevron-forward" size={20} color="#FF6B6B" />
+                <Ionicons name="chevron-forward" size={20} color={colors.error} />
               </TouchableOpacity>
               
               <TouchableOpacity style={styles.settingItem} onPress={checkCurrentStatus}>
                 <View style={styles.settingInfo}>
-                  <Ionicons name="information-circle-outline" size={20} color={purpleColor} />
-                  <Text style={[styles.settingLabel, { color: textColor }]}>
+                  <Ionicons name="information-circle-outline" size={20} color={colors.primary} />
+                  <Text style={[styles.settingLabel, { color: colors.text }]}>
                     Check Onboarding Status
                   </Text>
-                  <Text style={[styles.settingSubtext, { color: textColor, opacity: 0.7 }]}>
+                  <Text style={[styles.settingSubtext, { color: colors.textSecondary }]}>
                     Current: {hasCompletedOnboarding === null ? 'Loading...' : hasCompletedOnboarding ? 'Completed' : 'Not completed'}
                   </Text>
                 </View>
-                <Ionicons name="chevron-forward" size={20} color={textColor} />
+                <Ionicons name="chevron-forward" size={20} color={colors.textSecondary} />
               </TouchableOpacity>
             </View>
           </View>
@@ -306,45 +302,45 @@ export default function SettingsScreen() {
           {/* Legal Section */}
           <View style={styles.section}>
             <View style={styles.sectionHeader}>
-              <Ionicons name="document-text-outline" size={24} color={purpleColor} />
-              <Text style={[styles.sectionTitle, { color: textColor }]}>
+              <Ionicons name="document-text-outline" size={24} color={colors.primary} />
+              <Text style={[styles.sectionTitle, { color: colors.text }]}>
                 Legal
               </Text>
             </View>
             
-            <View style={[styles.settingsCard, { backgroundColor: cardColor }]}>
+            <View style={[styles.settingsCard, { backgroundColor: colors.card, borderColor: colors.border }]}>
               <TouchableOpacity style={styles.settingItem}>
                 <View style={styles.settingInfo}>
-                  <Ionicons name="shield-outline" size={20} color={textColor} />
-                  <Text style={[styles.settingLabel, { color: textColor }]}>
+                  <Ionicons name="shield-outline" size={20} color={colors.text} />
+                  <Text style={[styles.settingLabel, { color: colors.text }]}>
                     Privacy Policy
                   </Text>
                 </View>
-                <Ionicons name="chevron-forward" size={20} color={textColor} />
+                <Ionicons name="chevron-forward" size={20} color={colors.textSecondary} />
               </TouchableOpacity>
               
               <TouchableOpacity style={styles.settingItem}>
                 <View style={styles.settingInfo}>
-                  <Ionicons name="document-text-outline" size={20} color={textColor} />
-                  <Text style={[styles.settingLabel, { color: textColor }]}>
+                  <Ionicons name="document-text-outline" size={20} color={colors.text} />
+                  <Text style={[styles.settingLabel, { color: colors.text }]}>
                     Terms of Service
                   </Text>
                 </View>
-                <Ionicons name="chevron-forward" size={20} color={textColor} />
+                <Ionicons name="chevron-forward" size={20} color={colors.textSecondary} />
               </TouchableOpacity>
               
               <View style={styles.settingItem}>
                 <View style={styles.settingInfo}>
-                  <Ionicons name="medical-outline" size={20} color={textColor} />
-                  <Text style={[styles.settingLabel, { color: textColor }]}>
+                  <Ionicons name="medical-outline" size={20} color={colors.text} />
+                  <Text style={[styles.settingLabel, { color: colors.text }]}>
                     Medical Disclaimer
                   </Text>
                 </View>
               </View>
             </View>
             
-            <View style={[styles.legalCard, { backgroundColor: cardColor, marginTop: 12 }]}>
-              <Text style={[styles.disclaimerText, { color: textColor, opacity: 0.8 }]}>
+            <View style={[styles.legalCard, { backgroundColor: colors.card, borderColor: colors.border, marginTop: 12 }]}>
+              <Text style={[styles.disclaimerText, { color: colors.textSecondary }]}>
                 This app provides skincare recommendations for informational purposes only. 
                 It is not a substitute for professional medical advice. For serious skin 
                 conditions, consult a licensed dermatologist.
@@ -376,7 +372,6 @@ const styles = StyleSheet.create({
     width: 44,
     height: 44,
     borderRadius: 22,
-    backgroundColor: 'rgba(255,255,255,0.1)',
     justifyContent: 'center',
     alignItems: 'center',
   },
@@ -413,7 +408,6 @@ const styles = StyleSheet.create({
     padding: 16,
     borderRadius: 12,
     borderWidth: 1,
-    borderColor: 'rgba(255,255,255,0.1)',
     marginBottom: 12,
   },
   routineHeader: {
@@ -437,7 +431,6 @@ const styles = StyleSheet.create({
     width: 32,
     height: 32,
     borderRadius: 16,
-    backgroundColor: 'rgba(255,107,107,0.1)',
     justifyContent: 'center',
     alignItems: 'center',
   },
@@ -489,7 +482,6 @@ const styles = StyleSheet.create({
     borderRadius: 12,
     alignItems: 'center',
     borderWidth: 1,
-    borderColor: 'rgba(255,255,255,0.1)',
   },
   emptyStateText: {
     fontSize: 18,
@@ -504,7 +496,6 @@ const styles = StyleSheet.create({
   settingsCard: {
     borderRadius: 12,
     borderWidth: 1,
-    borderColor: 'rgba(255,255,255,0.1)',
     overflow: 'hidden',
   },
   settingItem: {
@@ -516,11 +507,11 @@ const styles = StyleSheet.create({
     borderBottomWidth: 1,
     borderBottomColor: 'rgba(255,255,255,0.1)',
   },
-      settingInfo: {
-      flex: 1,
-      flexDirection: 'column',
-      gap: 4,
-    },
+  settingInfo: {
+    flex: 1,
+    flexDirection: 'column',
+    gap: 4,
+  },
   settingLabel: {
     fontSize: 16,
   },
@@ -532,7 +523,6 @@ const styles = StyleSheet.create({
     padding: 16,
     borderRadius: 12,
     borderWidth: 1,
-    borderColor: 'rgba(255,255,255,0.1)',
   },
   disclaimerText: {
     fontSize: 14,

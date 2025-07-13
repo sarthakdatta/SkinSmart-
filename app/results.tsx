@@ -4,7 +4,7 @@ import { Stack, useLocalSearchParams, useRouter } from 'expo-router';
 import React, { useEffect, useRef, useState } from 'react';
 import { Alert, Animated, Image, Linking, ScrollView, StyleSheet, Text, TouchableOpacity, View } from 'react-native';
 import { useSavedRoutines } from '../contexts/SavedRoutinesContext';
-import { useThemeColor } from '../hooks/useThemeColor';
+import { useTheme } from '../hooks/useTheme';
 import { StorageService } from '../services/storage';
 
 import { aiService, SkincareRoutine } from '../services/ai';
@@ -28,10 +28,13 @@ export default function ResultsScreen() {
   const progressAnim = useRef(new Animated.Value(0)).current;
   const stepOpacityAnim = useRef(new Animated.Value(0)).current;
   
-  const backgroundColor = useThemeColor({}, 'background');
-  const textColor = useThemeColor({}, 'text');
-  const purpleColor = '#5493eb';
-  const cardColor = '#f8f9fa';
+  const { colors } = useTheme();
+  const backgroundColor = colors.background;
+  const textColor = colors.text;
+  const primaryColor = colors.primary;
+  const secondaryColor = colors.secondary;
+  const accentColor = colors.accent;
+  const cardColor = colors.card;
 
   // Loading steps with descriptions
   const loadingSteps = [
@@ -182,49 +185,49 @@ export default function ResultsScreen() {
   };
 
   const ProductCard = ({ product }: { product: any }) => (
-    <View style={[styles.productCard, { backgroundColor: cardColor }]}>
+    <View style={[styles.productCard, { backgroundColor: colors.card }]}>
       <View style={styles.productHeader}>
         <View style={styles.productImageContainer}>
           <Ionicons 
             name={getProductIcon(product.image)} 
             size={32} 
-            color={purpleColor} 
+            color={primaryColor} 
           />
         </View>
         <View style={styles.productInfo}>
-          <Text style={[styles.productName, { color: textColor }]} numberOfLines={2}>
+          <Text style={[styles.productName, { color: colors.text }]} numberOfLines={2}>
             {product.name}
           </Text>
           <View style={styles.productMeta}>
-            <Text style={[styles.productBrand, { color: purpleColor }]}>
+            <Text style={[styles.productBrand, { color: primaryColor }]}>
               {product.brand || 'Unknown Brand'}
             </Text>
-            <Text style={[styles.productCategory, { color: textColor, opacity: 0.7 }]}>
+            <Text style={[styles.productCategory, { color: colors.textSecondary }]}>
               {product.category}
             </Text>
           </View>
         </View>
         <View style={styles.priceContainer}>
-          <Text style={[styles.productPrice, { color: purpleColor }]}>
+          <Text style={[styles.productPrice, { color: primaryColor }]}>
             {product.price}
           </Text>
         </View>
       </View>
       
-      <Text style={[styles.productDescription, { color: textColor, opacity: 0.8 }]}>
+      <Text style={[styles.productDescription, { color: colors.textSecondary }]}>
         {product.description}
       </Text>
 
       {/* Key Ingredients */}
       {product.ingredients && product.ingredients.length > 0 && (
         <View style={styles.ingredientsContainer}>
-          <Text style={[styles.ingredientsLabel, { color: purpleColor }]}>
+          <Text style={[styles.ingredientsLabel, { color: primaryColor }]}>
             Key Ingredients:
           </Text>
           <View style={styles.ingredientsList}>
             {product.ingredients.slice(0, 3).map((ingredient: string, index: number) => (
-              <View key={index} style={[styles.ingredientTag, { backgroundColor: 'rgba(84, 147, 235, 0.1)' }]}>
-                <Text style={[styles.ingredientText, { color: purpleColor }]}>
+              <View key={index} style={[styles.ingredientTag, { backgroundColor: primaryColor + '20' }]}>
+                <Text style={[styles.ingredientText, { color: primaryColor }]}>
                   {ingredient}
                 </Text>
               </View>
@@ -234,7 +237,7 @@ export default function ResultsScreen() {
       )}
       
       <TouchableOpacity
-        style={[styles.buyButton, { backgroundColor: purpleColor }]}
+        style={[styles.buyButton, { backgroundColor: accentColor }]}
         onPress={() => openAffiliateLink(product.affiliateLink)}
       >
         <Text style={styles.buyButtonText}>Buy Now</Text>
@@ -287,7 +290,7 @@ export default function ResultsScreen() {
                 ]} 
               />
             </View>
-            <Text style={[styles.progressText, { color: textColor }]}>
+            <Text style={[styles.progressText, { color: colors.text }]}>
               {Math.round((loadingStep / loadingSteps.length) * 100)}%
             </Text>
           </View>
@@ -297,7 +300,7 @@ export default function ResultsScreen() {
             style={[
               styles.loadingText,
               { 
-                color: textColor,
+                color: colors.text,
                 opacity: stepOpacityAnim
               }
             ]}
@@ -305,7 +308,7 @@ export default function ResultsScreen() {
             {loadingSteps[loadingStep - 1] || "Initializing..."}
           </Animated.Text>
           
-          <Text style={[styles.loadingSubtext, { color: textColor, opacity: 0.7 }]}>
+          <Text style={[styles.loadingSubtext, { color: colors.textSecondary }]}>
             This usually takes 10-15 seconds
           </Text>
 
@@ -317,7 +320,7 @@ export default function ResultsScreen() {
                 style={[
                   styles.dot,
                   {
-                    backgroundColor: purpleColor,
+                    backgroundColor: colors.primary,
                     transform: [{
                       scale: logoRotationAnim.interpolate({
                         inputRange: [index * 0.33, (index + 1) * 0.33, 1],
@@ -338,7 +341,7 @@ export default function ResultsScreen() {
     return (
       <View style={[styles.container, { backgroundColor }]}>
         <View style={styles.loadingContainer}>
-          <Text style={[styles.loadingText, { color: textColor }]}>
+          <Text style={[styles.loadingText, { color: colors.text }]}>
             No recommendations found
           </Text>
         </View>
@@ -357,39 +360,39 @@ export default function ResultsScreen() {
               style={styles.backButton} 
               onPress={() => router.back()}
             >
-              <Ionicons name="arrow-back" size={24} color={textColor} />
+              <Ionicons name="arrow-back" size={24} color={colors.text} />
             </TouchableOpacity>
-            <Text style={[styles.title, { color: textColor }]}>Your Routine</Text>
+            <Text style={[styles.title, { color: colors.text }]}>Your Routine</Text>
             <TouchableOpacity style={styles.shareButton} onPress={shareRoutine}>
-              <Ionicons name="share-outline" size={24} color={textColor} />
+              <Ionicons name="share-outline" size={24} color={colors.text} />
             </TouchableOpacity>
           </View>
 
           {/* Summary */}
-          <View style={[styles.summaryCard, { backgroundColor: cardColor }]}>
-            <Text style={[styles.summaryTitle, { color: textColor }]}>
+          <View style={[styles.summaryCard, { backgroundColor: colors.card }]}>
+            <Text style={[styles.summaryTitle, { color: colors.text }]}>
               Personalized for You
             </Text>
-            <Text style={[styles.summaryText, { color: textColor, opacity: 0.8 }]}>
+            <Text style={[styles.summaryText, { color: colors.textSecondary }]}>
               Based on your skin concerns and budget, here&apos;s your custom routine
             </Text>
-            <Text style={[styles.totalCost, { color: purpleColor }]}>
+            <Text style={[styles.totalCost, { color: accentColor }]}>
               Total Cost: {recommendations.totalCost}
             </Text>
           </View>
 
           {/* Symptoms Summary */}
-          <View style={[styles.symptomsCard, { backgroundColor: cardColor }]}>
+          <View style={[styles.symptomsCard, { backgroundColor: colors.card }]}>
             <View style={styles.symptomsHeader}>
-              <Ionicons name="medical" size={20} color={purpleColor} />
-              <Text style={[styles.symptomsTitle, { color: textColor }]}>
+              <Ionicons name="medical" size={20} color={primaryColor} />
+              <Text style={[styles.symptomsTitle, { color: colors.text }]}>
                 Your Skin Concerns
               </Text>
             </View>
             <View style={styles.symptomsList}>
               {params.symptoms && (params.symptoms as string).split(',').map((symptom: string, index: number) => (
-                <View key={index} style={[styles.symptomTag, { backgroundColor: 'rgba(84, 147, 235, 0.1)' }]}>
-                  <Text style={[styles.symptomText, { color: purpleColor }]}>
+                <View key={index} style={[styles.symptomTag, { backgroundColor: primaryColor + '20' }]}>
+                  <Text style={[styles.symptomText, { color: primaryColor }]}>
                     {symptom.charAt(0).toUpperCase() + symptom.slice(1).replace(/([A-Z])/g, ' $1')}
                   </Text>
                 </View>
@@ -401,10 +404,10 @@ export default function ResultsScreen() {
           {recommendations.aiInsights && (
             <View style={[styles.aiInsightsCard, { backgroundColor: cardColor }]}>
               <View style={styles.aiInsightsHeader}>
-                <Ionicons name="sparkles" size={20} color={purpleColor} />
-                <Text style={[styles.aiInsightsTitle, { color: textColor }]}>
-                  AI Analysis
-                </Text>
+                              <Ionicons name="sparkles" size={20} color={primaryColor} />
+              <Text style={[styles.aiInsightsTitle, { color: textColor }]}>
+                AI Analysis
+              </Text>
               </View>
               <Text style={[styles.aiInsightsText, { color: textColor, opacity: 0.8 }]}>
                 {recommendations.aiInsights}
@@ -415,7 +418,7 @@ export default function ResultsScreen() {
           {/* Morning Routine */}
           <View style={styles.routineSection}>
             <View style={styles.routineHeader}>
-              <Ionicons name="sunny" size={24} color={purpleColor} />
+              <Ionicons name="sunny" size={24} color={primaryColor} />
               <Text style={[styles.routineTitle, { color: textColor }]}>
                 Morning Routine
               </Text>
@@ -434,7 +437,7 @@ export default function ResultsScreen() {
           {/* Evening Routine */}
           <View style={styles.routineSection}>
             <View style={styles.routineHeader}>
-              <Ionicons name="moon" size={24} color={purpleColor} />
+              <Ionicons name="moon" size={24} color={primaryColor} />
               <Text style={[styles.routineTitle, { color: textColor }]}>
                 Evening Routine
               </Text>
@@ -454,14 +457,14 @@ export default function ResultsScreen() {
           {recommendations.tips && recommendations.tips.length > 0 && (
             <View style={[styles.tipsCard, { backgroundColor: cardColor }]}>
               <View style={styles.tipsHeader}>
-                <Ionicons name="bulb" size={20} color={purpleColor} />
+                <Ionicons name="bulb" size={20} color={primaryColor} />
                 <Text style={[styles.tipsTitle, { color: textColor }]}>
                   Personalized Tips
                 </Text>
               </View>
               {recommendations.tips.map((tip, index) => (
                 <View key={index} style={styles.tipItem}>
-                  <Text style={[styles.tipBullet, { color: purpleColor }]}>•</Text>
+                  <Text style={[styles.tipBullet, { color: primaryColor }]}>•</Text>
                   <Text style={[styles.tipText, { color: textColor, opacity: 0.8 }]}>
                     {tip}
                   </Text>
@@ -478,7 +481,7 @@ export default function ResultsScreen() {
                 styles.saveButton, 
                 { 
                   backgroundColor: cardColor, 
-                  borderColor: purpleColor,
+                  borderColor: primaryColor,
                   opacity: isSaving ? 0.6 : 1
                 }
               ]}
@@ -488,15 +491,15 @@ export default function ResultsScreen() {
               <Ionicons 
                 name={isSaved ? "checkmark-circle" : isSaving ? "checkmark-circle" : "bookmark-outline"} 
                 size={20} 
-                color={purpleColor} 
+                color={primaryColor} 
               />
-              <Text style={[styles.saveButtonText, { color: purpleColor }]}>
+              <Text style={[styles.saveButtonText, { color: primaryColor }]}>
                 {isSaved ? 'Saved!' : isSaving ? 'Saving...' : 'Save Routine'}
               </Text>
             </TouchableOpacity>
             
             <TouchableOpacity
-              style={[styles.newScanButton, { backgroundColor: purpleColor }]}
+              style={[styles.newScanButton, { backgroundColor: accentColor }]}
               onPress={() => router.push('/')}
             >
               <Ionicons name="camera" size={20} color="white" />
@@ -530,7 +533,7 @@ const styles = StyleSheet.create({
     width: 44,
     height: 44,
     borderRadius: 22,
-    backgroundColor: 'rgba(84, 147, 235, 0.1)',
+    backgroundColor: 'rgba(37, 99, 235, 0.15)',
     justifyContent: 'center',
     alignItems: 'center',
   },
@@ -542,7 +545,7 @@ const styles = StyleSheet.create({
     width: 44,
     height: 44,
     borderRadius: 22,
-    backgroundColor: 'rgba(84, 147, 235, 0.1)',
+    backgroundColor: 'rgba(37, 99, 235, 0.15)',
     justifyContent: 'center',
     alignItems: 'center',
   },
@@ -566,14 +569,14 @@ const styles = StyleSheet.create({
   progressBar: {
     width: '100%',
     height: 6,
-    backgroundColor: 'rgba(84, 147, 235, 0.2)',
+    backgroundColor: 'rgba(37, 99, 235, 0.2)',
     borderRadius: 3,
     overflow: 'hidden',
     marginBottom: 12,
   },
   progressFill: {
     height: '100%',
-    backgroundColor: '#5493eb',
+    backgroundColor: '#2563EB',
     borderRadius: 3,
   },
   progressText: {
@@ -625,7 +628,7 @@ const styles = StyleSheet.create({
     borderRadius: 16,
     marginBottom: 30,
     borderWidth: 1,
-    borderColor: 'rgba(84, 147, 235, 0.3)',
+    borderColor: 'rgba(37, 99, 235, 0.3)',
   },
   aiInsightsHeader: {
     flexDirection: 'row',
@@ -664,10 +667,18 @@ const styles = StyleSheet.create({
     width: 32,
     height: 32,
     borderRadius: 16,
-    backgroundColor: '#5493eb',
+    backgroundColor: '#2563EB',
     justifyContent: 'center',
     alignItems: 'center',
     marginTop: 8,
+    shadowColor: '#2563EB',
+    shadowOffset: {
+      width: 0,
+      height: 2,
+    },
+    shadowOpacity: 0.3,
+    shadowRadius: 4,
+    elevation: 4,
   },
   stepText: {
     color: 'white',
@@ -679,7 +690,15 @@ const styles = StyleSheet.create({
     padding: 16,
     borderRadius: 12,
     borderWidth: 1,
-    borderColor: 'rgba(84, 147, 235, 0.2)',
+    borderColor: 'rgba(37, 99, 235, 0.25)',
+    shadowColor: '#000',
+    shadowOffset: {
+      width: 0,
+      height: 2,
+    },
+    shadowOpacity: 0.1,
+    shadowRadius: 4,
+    elevation: 3,
   },
   productHeader: {
     flexDirection: 'row',
@@ -690,7 +709,7 @@ const styles = StyleSheet.create({
     width: 60,
     height: 60,
     borderRadius: 8,
-    backgroundColor: 'rgba(84, 147, 235, 0.1)',
+    backgroundColor: 'rgba(37, 99, 235, 0.15)',
     justifyContent: 'center',
     alignItems: 'center',
     marginRight: 12,
@@ -778,7 +797,7 @@ const styles = StyleSheet.create({
     padding: 16,
     borderRadius: 12,
     borderWidth: 1,
-    borderColor: 'rgba(84, 147, 235, 0.2)',
+    borderColor: 'rgba(37, 99, 235, 0.25)',
   },
   tipItem: {
     flexDirection: 'row',
@@ -787,7 +806,7 @@ const styles = StyleSheet.create({
   },
   tipBullet: {
     fontSize: 18,
-    color: '#5493eb',
+    color: '#2563EB',
     marginRight: 8,
   },
   tipText: {

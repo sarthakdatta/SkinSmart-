@@ -4,7 +4,7 @@ import { LinearGradient } from 'expo-linear-gradient';
 import { Stack, useRouter } from 'expo-router';
 import React, { useState } from 'react';
 import { ActivityIndicator, Alert, Keyboard, StyleSheet, Text, TextInput, TouchableOpacity, TouchableWithoutFeedback, View } from 'react-native';
-import { useThemeColor } from '../hooks/useThemeColor';
+import { useTheme } from '../hooks/useTheme';
 
 
 // Categorized symptoms with professional Ionicons (filled)
@@ -101,10 +101,11 @@ export default function SymptomsScreen() {
   const [aiError, setAiError] = useState<string | null>(null);
   const router = useRouter();
   
-  const backgroundColor = useThemeColor({}, 'background');
-  const textColor = useThemeColor({}, 'text');
+  const { colors } = useTheme();
+  const backgroundColor = colors.background;
+  const textColor = colors.text;
   const purpleColor = '#5493eb';
-  const cardColor = '#f8f9fa';
+  const cardColor = colors.card;
 
   const totalSlides = symptomCategories.length + 1; // +1 for budget slide
 
@@ -233,12 +234,12 @@ export default function SymptomsScreen() {
               </Text>
               <TextInput
                 style={[styles.textInput, { 
-                  backgroundColor: cardColor,
-                  color: textColor,
-                  borderColor: 'rgba(84, 147, 235, 0.2)'
+                  backgroundColor: colors.surface,
+                  color: colors.text,
+                  borderColor: colors.border
                 }]}
                 placeholder="E.g., I have sensitive skin, I'm pregnant, I use retinol..."
-                placeholderTextColor="rgba(111, 113, 118, 0.5)"
+                placeholderTextColor={colors.textSecondary}
                 value={otherConcernsText}
                 onChangeText={setOtherConcernsText}
                 multiline
@@ -270,22 +271,22 @@ export default function SymptomsScreen() {
                   key={budget.id}
                   style={[
                     styles.budgetCard,
-                    { backgroundColor: cardColor },
+                    { backgroundColor: colors.card },
                     isSelected && styles.budgetCardSelected
                   ]}
                   onPress={() => selectBudget(budget.id)}
                   activeOpacity={0.8}
                 >
-                  <Ionicons name={budget.icon as any} size={32} color={purpleColor} />
+                  <Ionicons name={budget.icon as any} size={32} color={colors.primary} />
                   <Text style={[
                     styles.budgetLabel,
-                    { color: isSelected ? 'white' : textColor }
+                    { color: isSelected ? 'white' : colors.text }
                   ]}>
                     {budget.label}
                   </Text>
                   <Text style={[
                     styles.budgetDescription,
-                    { color: isSelected ? 'rgba(255,255,255,0.8)' : 'rgba(111, 113, 118, 0.7)' }
+                    { color: isSelected ? 'rgba(255,255,255,0.8)' : colors.textSecondary }
                   ]}>
                     {budget.description}
                   </Text>
