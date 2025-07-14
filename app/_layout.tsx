@@ -6,13 +6,18 @@ import React, { useState } from 'react';
 import { View } from 'react-native';
 import 'react-native-reanimated';
 
+import { ErrorBoundary } from '@/components/ErrorBoundary';
 import SplashScreen from '@/components/SplashScreen';
 import { useTheme } from '@/hooks/useTheme';
 import { OnboardingProvider, useOnboarding } from '../contexts/OnboardingContext';
 import { SavedRoutinesProvider } from '../contexts/SavedRoutinesContext';
+import { crashReporter } from '../services/crashReporting';
+
+// Initialize crash reporting
+crashReporter.init();
 
 function AppContent() {
-  const { theme, colors } = useTheme();
+  const { colors } = useTheme();
   const [showSplash, setShowSplash] = useState(true);
   const { hasCompletedOnboarding } = useOnboarding();
   const [loaded] = useFonts({
@@ -20,7 +25,6 @@ function AppContent() {
   });
 
   if (!loaded) {
-    // Async font loading only occurs in development.
     return null;
   }
 
@@ -68,10 +72,12 @@ function AppContent() {
 
 export default function RootLayout() {
   return (
-    <OnboardingProvider>
-      <SavedRoutinesProvider>
-        <AppContent />
-      </SavedRoutinesProvider>
-    </OnboardingProvider>
+    <ErrorBoundary>
+      <OnboardingProvider>
+        <SavedRoutinesProvider>
+          <AppContent />
+        </SavedRoutinesProvider>
+      </OnboardingProvider>
+    </ErrorBoundary>
   );
 }

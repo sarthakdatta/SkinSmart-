@@ -1,5 +1,5 @@
-import AsyncStorage from '@react-native-async-storage/async-storage';
 import React, { createContext, ReactNode, useContext, useEffect, useState } from 'react';
+import { AppStorage } from '../utils/storage';
 
 interface OnboardingContextType {
   hasCompletedOnboarding: boolean | null;
@@ -27,42 +27,33 @@ export const OnboardingProvider: React.FC<OnboardingProviderProps> = ({ children
 
   const checkOnboardingStatus = async () => {
     try {
-      console.log('🔍 Checking onboarding status...');
-      const status = await AsyncStorage.getItem('hasCompletedOnboarding');
-      console.log('📱 Onboarding status from AsyncStorage:', status);
-      const isCompleted = status === 'true';
-      console.log('✅ Setting onboarding status to:', isCompleted);
-      setHasCompletedOnboarding(isCompleted);
+      const status = await AppStorage.getOnboardingStatus();
+      setHasCompletedOnboarding(status);
     } catch (error) {
-      console.error('❌ Error checking onboarding status:', error);
+      console.error('Error checking onboarding status:', error);
       setHasCompletedOnboarding(false);
     }
   };
 
   const resetOnboarding = async () => {
     try {
-      console.log('🔄 Resetting onboarding...');
-      await AsyncStorage.removeItem('hasCompletedOnboarding');
-      console.log('✅ Onboarding reset successfully');
+      await AppStorage.setOnboardingStatus(false);
       setHasCompletedOnboarding(false);
     } catch (error) {
-      console.error('❌ Error resetting onboarding status:', error);
+      console.error('Error resetting onboarding status:', error);
     }
   };
 
   const completeOnboarding = async () => {
     try {
-      console.log('🎉 Completing onboarding...');
-      await AsyncStorage.setItem('hasCompletedOnboarding', 'true');
-      console.log('✅ Onboarding completed successfully');
+      await AppStorage.setOnboardingStatus(true);
       setHasCompletedOnboarding(true);
     } catch (error) {
-      console.error('❌ Error completing onboarding:', error);
+      console.error('Error completing onboarding:', error);
     }
   };
 
   useEffect(() => {
-    console.log('🚀 OnboardingProvider mounted, checking status...');
     checkOnboardingStatus();
   }, []);
 

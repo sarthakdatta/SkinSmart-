@@ -1,13 +1,18 @@
 import { Ionicons } from '@expo/vector-icons';
-import * as Haptics from 'expo-haptics';
 import { LinearGradient } from 'expo-linear-gradient';
 import { Stack, useRouter } from 'expo-router';
 import React, { useState } from 'react';
-import { ActivityIndicator, Alert, Keyboard, StyleSheet, Text, TextInput, TouchableOpacity, TouchableWithoutFeedback, View } from 'react-native';
+import { Alert, ScrollView, StyleSheet, Text, View } from 'react-native';
+import { SafeAreaView } from 'react-native-safe-area-context';
+import { BudgetSelector } from '../components/symptoms/BudgetSelector';
+import { OtherConcernsInput } from '../components/symptoms/OtherConcernsInput';
+import { SymptomSelector } from '../components/symptoms/SymptomSelector';
+import { Button } from '../components/ui/Button';
 import { useTheme } from '../hooks/useTheme';
+import { FONT_SIZE, FONT_WEIGHT, SPACING } from '../utils/constants';
+import { haptics } from '../utils/haptics';
 
-
-// Categorized symptoms with professional Ionicons (filled)
+// Categorized symptoms with professional Ionicons
 const symptomCategories = [
   {
     id: 'texture-tone',
@@ -98,19 +103,12 @@ export default function SymptomsScreen() {
   const [currentSlide, setCurrentSlide] = useState(0);
   const [otherConcernsText, setOtherConcernsText] = useState('');
   const [isSubmitting, setIsSubmitting] = useState(false);
-  const [aiError, setAiError] = useState<string | null>(null);
   const router = useRouter();
   
   const { colors } = useTheme();
-  const backgroundColor = colors.background;
-  const textColor = colors.text;
-  const purpleColor = '#5493eb';
-  const cardColor = colors.card;
-
-  const totalSlides = symptomCategories.length + 1; // +1 for budget slide
+  const totalSlides = symptomCategories.length + 2; // +2 for budget and other concerns
 
   const toggleSymptom = (symptomId: string) => {
-    Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Light);
     setSelectedSymptoms(prev => 
       prev.includes(symptomId) 
         ? prev.filter(id => id !== symptomId)
@@ -119,19 +117,18 @@ export default function SymptomsScreen() {
   };
 
   const selectBudget = (budgetId: string) => {
-    Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Light);
     setSelectedBudget(budgetId);
   };
 
   const nextSlide = () => {
-    Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Light);
+    haptics.button();
     if (currentSlide < totalSlides - 1) {
       setCurrentSlide(currentSlide + 1);
     }
   };
 
   const prevSlide = () => {
-    Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Light);
+    haptics.button();
     if (currentSlide > 0) {
       setCurrentSlide(currentSlide - 1);
     }
@@ -146,12 +143,11 @@ export default function SymptomsScreen() {
       Alert.alert('Select Budget', 'Please select your budget range.');
       return;
     }
-    Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Medium);
+    
+    haptics.success();
     setIsSubmitting(true);
-    setAiError(null);
     
     try {
-      // Navigate to results screen
       router.push({
         pathname: '/results',
         params: {
@@ -163,233 +159,135 @@ export default function SymptomsScreen() {
     } catch (err) {
       console.error('Error in generateRecommendations:', err);
       setIsSubmitting(false);
-      setAiError('Failed to generate recommendations. Please try again.');
       Alert.alert('Error', 'Failed to generate recommendations. Please try again.');
     }
   };
 
-  const getSymptomStyle = (symptom: any, isSelected: boolean) => {
-    let styleArray: any[] = [styles.symptomButton];
-    
-    if (isSelected) {
-      styleArray.push(styles.symptomButtonSelected);
-    }
-    
-    // Use consistent corner radius for all buttons
-    styleArray.push(styles.symptomButtonRounded);
-    
-    return styleArray;
-  };
-
   const renderSlide = () => {
     if (currentSlide < symptomCategories.length) {
-      const category = symptomCategories[currentSlide];
       return (
-        <View style={styles.slideContainer}>
-          <View style={styles.slideHeader}>
-            <Text style={[styles.slideTitle, { color: textColor }]}>
-              {category.title}
-            </Text>
-            <Text style={[styles.slideDescription, { color: textColor }]}>
-              {category.description}
-            </Text>
-          </View>
-          
-          <View style={styles.symptomsGrid}>
-            {category.symptoms.map((symptom) => {
-              const isSelected = selectedSymptoms.includes(symptom.id);
-              return (
-                <TouchableOpacity
-                  key={symptom.id}
-                  style={getSymptomStyle(symptom, isSelected)}
-                  onPress={() => toggleSymptom(symptom.id)}
-                  activeOpacity={0.8}
-                >
-                  <Ionicons 
-                    name={symptom.icon as any} 
-                    size={24} 
-                    color={symptom.color} 
-                  />
-                  <Text style={[
-                    styles.symptomLabel,
-                    { color: isSelected ? 'white' : textColor }
-                  ]}>
-                    {symptom.label}
-                  </Text>
-                  {isSelected && (
-                    <View style={styles.checkmarkContainer}>
-                      <Ionicons name="checkmark" size={16} color="white" />
-                    </View>
-                  )}
-                </TouchableOpacity>
-              );
-            })}
-          </View>
-
-          {/* Text input for Other Concerns */}
-          {category.id === 'other-concerns' && (
-            <View style={styles.textInputContainer}>
-              <Text style={[styles.textInputLabel, { color: textColor }]}>
-                Tell us anything else about your skin
-              </Text>
-              <TextInput
-                style={[styles.textInput, { 
-                  backgroundColor: colors.surface,
-                  color: colors.text,
-                  borderColor: colors.border
-                }]}
-                placeholder="E.g., I have sensitive skin, I'm pregnant, I use retinol..."
-                placeholderTextColor={colors.textSecondary}
-                value={otherConcernsText}
-                onChangeText={setOtherConcernsText}
-                multiline
-                numberOfLines={4}
-                textAlignVertical="top"
-              />
-            </View>
-          )}
-        </View>
+        <SymptomSelector
+          category={symptomCategories[currentSlide]}
+          selectedSymptoms={selectedSymptoms}
+          onToggleSymptom={toggleSymptom}
+        />
+      );
+    } else if (currentSlide === symptomCategories.length) {
+      return (
+        <BudgetSelector
+          budgetOptions={budgetRanges}
+          selectedBudget={selectedBudget}
+          onSelectBudget={selectBudget}
+        />
       );
     } else {
-      // Budget slide
       return (
-        <View style={styles.slideContainer}>
-          <View style={styles.slideHeader}>
-            <Text style={[styles.slideTitle, { color: textColor }]}>
-              What&apos;s your budget?
-            </Text>
-            <Text style={[styles.slideDescription, { color: textColor }]}>
-              We&apos;ll recommend products within your range
-            </Text>
-          </View>
-          
-          <View style={styles.budgetContainer}>
-            {budgetRanges.map((budget) => {
-              const isSelected = selectedBudget === budget.id;
-              return (
-                <TouchableOpacity
-                  key={budget.id}
-                  style={[
-                    styles.budgetCard,
-                    { backgroundColor: colors.card },
-                    isSelected && styles.budgetCardSelected
-                  ]}
-                  onPress={() => selectBudget(budget.id)}
-                  activeOpacity={0.8}
-                >
-                  <Ionicons name={budget.icon as any} size={32} color={colors.primary} />
-                  <Text style={[
-                    styles.budgetLabel,
-                    { color: isSelected ? 'white' : colors.text }
-                  ]}>
-                    {budget.label}
-                  </Text>
-                  <Text style={[
-                    styles.budgetDescription,
-                    { color: isSelected ? 'rgba(255,255,255,0.8)' : colors.textSecondary }
-                  ]}>
-                    {budget.description}
-                  </Text>
-                  {isSelected && (
-                    <View style={styles.budgetCheckmark}>
-                      <Ionicons name="checkmark-circle" size={24} color="white" />
-                    </View>
-                  )}
-                </TouchableOpacity>
-              );
-            })}
-          </View>
-        </View>
+        <OtherConcernsInput
+          value={otherConcernsText}
+          onChangeText={setOtherConcernsText}
+        />
       );
     }
   };
+
+  const getSlideTitle = () => {
+    if (currentSlide < symptomCategories.length) {
+      return symptomCategories[currentSlide].title;
+    } else if (currentSlide === symptomCategories.length) {
+      return 'Budget';
+    } else {
+      return 'Additional Info';
+    }
+  };
+
+  const canProceed = () => {
+    if (currentSlide < symptomCategories.length) {
+      return selectedSymptoms.length > 0;
+    } else if (currentSlide === symptomCategories.length) {
+      return selectedBudget !== '';
+    }
+    return true; // Other concerns slide can always proceed
+  };
+
+  const isLastSlide = currentSlide === totalSlides - 1;
 
   return (
     <>
       <Stack.Screen options={{ headerShown: false }} />
-      <TouchableWithoutFeedback onPress={Keyboard.dismiss}>
-        <View style={[styles.container, { backgroundColor }]}>
-          {/* Header */}
-          <View style={styles.header}>
-            <TouchableOpacity 
-              style={styles.backButton} 
-              onPress={() => router.back()}
-            >
-              <Ionicons name="arrow-back" size={24} color={textColor} />
-            </TouchableOpacity>
-            <View style={styles.headerContent}>
-              <Text style={[styles.title, { color: textColor }]}>Skin Concerns</Text>
-              <Text style={[styles.subtitle, { color: textColor }]}>Tell us your skin symptoms</Text>
-            </View>
-            <View style={styles.placeholder} />
-          </View>
-
-          {/* Progress Indicator */}
+      <LinearGradient
+        colors={["#334d99", "#111827", "#111827"]} // Blue prominent at top 25%, then black
+        locations={[0, 0.25, 1]}
+        style={styles.container}
+      >
+        <SafeAreaView style={{ flex: 1 }}>
+          {/* Enhanced Progress Bar */}
           <View style={styles.progressContainer}>
-            <View style={styles.progressBar}>
-              <View style={[styles.progressFill, { width: `${((currentSlide + 1) / totalSlides) * 100}%` }]} />
+            <View style={[styles.progressBar, { backgroundColor: colors.surface }]}>
+              <LinearGradient
+                colors={[colors.primary, colors.secondary]}
+                style={[
+                  styles.progressFill, 
+                  { 
+                    width: `${((currentSlide + 1) / totalSlides) * 100}%`,
+                  }
+                ]} 
+              />
             </View>
-            <Text style={[styles.progressText, { color: textColor }]}>
-              {currentSlide + 1} of {totalSlides}
-            </Text>
+            <View style={styles.progressText}>
+              <View style={[styles.progressIcon, { backgroundColor: colors.primary + '20' }]}>
+                <Ionicons name="checkmark-circle" size={16} color={colors.primary} />
+              </View>
+              <Text style={[styles.progressLabel, { color: colors.text }]}>
+                Step {currentSlide + 1} of {totalSlides}
+              </Text>
+            </View>
           </View>
 
           {/* Slide Content */}
-          <View style={styles.slideWrapper}>
+          <ScrollView contentContainerStyle={styles.slideContent}>
             {renderSlide()}
-          </View>
+          </ScrollView>
 
-          {/* Navigation Buttons */}
-          <View style={styles.navigationContainer}>
-            {currentSlide > 0 && (
-              <TouchableOpacity
-                style={styles.navButton}
+          {/* Enhanced Navigation Buttons */}
+          <View style={[
+            styles.navigationContainer,
+            isLastSlide && styles.navigationContainerLastSlide
+          ]}>
+            {currentSlide > 0 && !isLastSlide && (
+              <Button
+                title="Back"
                 onPress={prevSlide}
-                activeOpacity={0.8}
-              >
-                <Ionicons name="chevron-back" size={24} color={textColor} />
-                <Text style={[styles.navButtonText, { color: textColor }]}>Back</Text>
-              </TouchableOpacity>
+                variant="secondary"
+                size="medium"
+                icon={<Ionicons name="arrow-back" size={20} color={colors.text} />}
+              />
             )}
             
-            {currentSlide < totalSlides - 1 ? (
-              <TouchableOpacity
-                style={[styles.navButton, styles.nextButton]}
+            {!isLastSlide && <View style={styles.navigationSpacer} />}
+            
+            {!isLastSlide ? (
+              <Button
+                title="Next"
                 onPress={nextSlide}
-                activeOpacity={0.8}
-              >
-                <Text style={[styles.navButtonText, { color: 'white' }]}>Next</Text>
-                <Ionicons name="chevron-forward" size={24} color="white" />
-              </TouchableOpacity>
+                variant="primary"
+                size="medium"
+                disabled={!canProceed()}
+                icon={<Ionicons name="arrow-forward" size={20} color="white" />}
+              />
             ) : (
-              <TouchableOpacity
-                style={[
-                  styles.generateButton,
-                  (selectedSymptoms.length === 0 || !selectedBudget || isSubmitting) && styles.generateButtonDisabled
-                ]}
+              <Button
+                title={isSubmitting ? "Generating..." : "Generate Routine"}
                 onPress={generateRecommendations}
-                disabled={selectedSymptoms.length === 0 || !selectedBudget || isSubmitting}
-                activeOpacity={0.8}
-              >
-                <LinearGradient
-                  colors={selectedSymptoms.length > 0 && selectedBudget && !isSubmitting ? ['#5493eb', '#7ba7f0'] : ['#666', '#777']}
-                  style={styles.generateButtonGradient}
-                  start={{ x: 0, y: 0 }}
-                  end={{ x: 1, y: 0 }}
-                >
-                  {isSubmitting ? (
-                    <ActivityIndicator color="white" style={{ marginRight: 8 }} />
-                  ) : null}
-                  <Text style={styles.generateButtonText}>
-                    {isSubmitting ? 'Working...' : 'Generate My Routine'}
-                  </Text>
-                  <Ionicons name="sparkles" size={20} color="white" />
-                </LinearGradient>
-              </TouchableOpacity>
+                variant="primary"
+                size="large"
+                disabled={!canProceed() || isSubmitting}
+                loading={isSubmitting}
+                icon={!isSubmitting ? <Ionicons name="sparkles" size={20} color="white" /> : undefined}
+              />
             )}
           </View>
-        </View>
-      </TouchableWithoutFeedback>
+        </SafeAreaView>
+      </LinearGradient>
     </>
   );
 }
@@ -398,229 +296,63 @@ const styles = StyleSheet.create({
   container: {
     flex: 1,
   },
-  header: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    justifyContent: 'space-between',
-    paddingTop: 60,
-    paddingBottom: 20,
-    paddingHorizontal: 20,
-  },
-  backButton: {
-    width: 44,
-    height: 44,
-    borderRadius: 22,
-    backgroundColor: 'rgba(84, 147, 235, 0.1)',
-    justifyContent: 'center',
-    alignItems: 'center',
-  },
-  headerContent: {
-    flex: 1,
-    alignItems: 'center',
-  },
-  title: {
-    fontSize: 24,
-    fontWeight: 'bold',
-    marginBottom: 4,
-  },
-  subtitle: {
-    fontSize: 16,
-    opacity: 0.7,
-  },
-  placeholder: {
-    width: 44,
-  },
   progressContainer: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    marginBottom: 30,
-    gap: 12,
-    paddingHorizontal: 20,
+    paddingHorizontal: SPACING.XL, // was SPACING.MD - match LoadingScreen
+    paddingTop: SPACING.MD,
+    paddingBottom: SPACING.XL,
   },
   progressBar: {
-    flex: 1,
-    height: 4,
-    backgroundColor: 'rgba(84, 147, 235, 0.2)',
-    borderRadius: 2,
-    overflow: 'hidden',
+    height: 8,
+    borderRadius: 4,
+    marginBottom: SPACING.MD,
+    width: '100%', // Ensure full width like LoadingScreen
+    shadowColor: '#000',
+    shadowOffset: { width: 0, height: 2 },
+    shadowOpacity: 0.1,
+    shadowRadius: 4,
+    elevation: 3,
   },
   progressFill: {
     height: '100%',
-    backgroundColor: '#5493eb',
-    borderRadius: 2,
+    borderRadius: 4, // was 3
+    shadowColor: '#5493eb',
+    shadowOffset: { width: 0, height: 0 },
+    shadowOpacity: 0.5,
+    shadowRadius: 4,
+    elevation: 2,
   },
   progressText: {
-    fontSize: 14,
-    opacity: 0.7,
-  },
-  slideWrapper: {
-    flex: 1,
-    paddingHorizontal: 20,
-  },
-  slideContainer: {
-    flex: 1,
-  },
-  slideHeader: {
-    marginBottom: 30,
-  },
-  slideTitle: {
-    fontSize: 28,
-    fontWeight: 'bold',
-    marginBottom: 8,
-  },
-  slideDescription: {
-    fontSize: 18,
-    opacity: 0.7,
-  },
-  symptomsGrid: {
     flexDirection: 'row',
-    flexWrap: 'wrap',
-    gap: 12,
-  },
-  symptomButton: {
-    position: 'relative',
     alignItems: 'center',
     justifyContent: 'center',
-    paddingHorizontal: 16,
-    paddingVertical: 12,
-    borderWidth: 1,
-    borderColor: 'rgba(84, 147, 235, 0.2)',
-    minWidth: 100,
-    minHeight: 80,
+    gap: SPACING.SM,
   },
-  symptomButtonSelected: {
-    backgroundColor: '#5493eb',
-    borderColor: '#5493eb',
-    shadowColor: '#5493eb',
-    shadowOffset: { width: 0, height: 4 },
-    shadowOpacity: 0.3,
-    shadowRadius: 8,
-    elevation: 6,
-  },
-  symptomButtonPill: {
-    borderRadius: 25,
-    flexDirection: 'row',
-    minWidth: 120,
-  },
-  symptomButtonRounded: {
-    borderRadius: 16,
-  },
-  symptomButtonSquare: {
-    borderRadius: 8,
-  },
-
-  symptomLabel: {
-    fontSize: 12,
-    fontWeight: '600',
-    textAlign: 'center',
-  },
-  checkmarkContainer: {
-    position: 'absolute',
-    top: 8,
-    right: 8,
-    width: 20,
-    height: 20,
-    borderRadius: 10,
-    backgroundColor: 'rgba(255,255,255,0.2)',
-    justifyContent: 'center',
-    alignItems: 'center',
-  },
-  textInputContainer: {
-    marginTop: 30,
-  },
-  textInputLabel: {
-    fontSize: 16,
-    fontWeight: '600',
-    marginBottom: 12,
-  },
-  textInput: {
-    borderWidth: 1,
+  progressIcon: {
+    width: 24,
+    height: 24,
     borderRadius: 12,
-    paddingHorizontal: 16,
-    paddingVertical: 16,
-    fontSize: 16,
-    minHeight: 100,
+    justifyContent: 'center',
+    alignItems: 'center',
   },
-  budgetContainer: {
-    gap: 12,
+  progressLabel: {
+    fontSize: FONT_SIZE.SM,
+    fontWeight: FONT_WEIGHT.MEDIUM,
   },
-  budgetCard: {
-    paddingVertical: 20,
-    paddingHorizontal: 24,
-    borderRadius: 16,
-    borderWidth: 1,
-    borderColor: 'rgba(84, 147, 235, 0.2)',
-    position: 'relative',
-  },
-  budgetCardSelected: {
-    backgroundColor: '#5493eb',
-    borderColor: '#5493eb',
-    shadowColor: '#5493eb',
-    shadowOffset: { width: 0, height: 4 },
-    shadowOpacity: 0.3,
-    shadowRadius: 8,
-    elevation: 6,
-  },
-  budgetIcon: {
-    marginBottom: 8,
-  },
-  budgetLabel: {
-    fontSize: 18,
-    fontWeight: 'bold',
-    marginBottom: 4,
-  },
-  budgetDescription: {
-    fontSize: 14,
-  },
-  budgetCheckmark: {
-    position: 'absolute',
-    top: 16,
-    right: 16,
+  slideContent: {
+    flexGrow: 1, // Allow content to grow and take available space
   },
   navigationContainer: {
     flexDirection: 'row',
-    justifyContent: 'space-between',
+    paddingHorizontal: SPACING.LG,
+    paddingVertical: SPACING.LG,
+    gap: SPACING.MD,
+  },
+  navigationContainerLastSlide: {
+    flexDirection: 'column',
     alignItems: 'center',
-    paddingHorizontal: 20,
-    paddingBottom: 40,
-    gap: 16,
+    gap: SPACING.MD,
   },
-  navButton: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    paddingVertical: 16,
-    paddingHorizontal: 24,
-    borderRadius: 12,
-    backgroundColor: 'rgba(84, 147, 235, 0.1)',
-    gap: 8,
-  },
-  nextButton: {
-    backgroundColor: '#5493eb',
-    marginLeft: 'auto',
-  },
-  navButtonText: {
-    fontSize: 16,
-    fontWeight: '600',
-  },
-  generateButton: {
-    borderRadius: 16,
-    overflow: 'hidden',
+  navigationSpacer: {
     flex: 1,
-  },
-  generateButtonDisabled: {
-    opacity: 0.6,
-  },
-  generateButtonGradient: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    justifyContent: 'center',
-    paddingVertical: 18,
-    paddingHorizontal: 32,
-    gap: 8,
-  },
-  generateButtonText: {
-    color: 'white',
-    fontSize: 18,
-    fontWeight: 'bold',
   },
 }); 

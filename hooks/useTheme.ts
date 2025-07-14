@@ -32,6 +32,20 @@ export interface ThemeColors {
   tabIconDefault: string;
   tabIconSelected: string;
   
+  // Neutral colors
+  neutral: {
+    50: string;
+    100: string;
+    200: string;
+    300: string;
+    400: string;
+    500: string;
+    600: string;
+    700: string;
+    800: string;
+    900: string;
+  };
+  
   // Legacy support
   purple: string;
   purpleLight: string;
@@ -70,6 +84,9 @@ export function useTheme(): { theme: Theme; colors: ThemeColors } {
     tabIconDefault: Colors.dark.tabIconDefault,
     tabIconSelected: Colors.dark.tabIconSelected,
     
+    // Neutral colors
+    neutral: Colors.neutral,
+    
     // Legacy support
     purple: Colors.purple,
     purpleLight: Colors.purpleLight,
@@ -81,7 +98,7 @@ export function useTheme(): { theme: Theme; colors: ThemeColors } {
 // Legacy hook for backward compatibility - always returns dark mode colors
 export function useThemeColor(
   props: { light?: string; dark?: string },
-  colorName: keyof typeof Colors.light & keyof typeof Colors.dark
+  colorName: keyof typeof Colors.dark
 ) {
   const { colors } = useTheme();
   
