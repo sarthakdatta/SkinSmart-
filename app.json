@@ -56,7 +56,8 @@
           "photosPermission": "Allow SkinSmart to access your photos to save your skincare routine.",
           "savePhotosPermission": "Allow SkinSmart to save photos to your library."
         }
-      ]
+      ],
+      "sentry-expo"
     ],
     "experiments": {
       "typedRoutes": true

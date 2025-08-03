@@ -220,6 +220,35 @@ export class AppStorage {
   }
 }
 
+// Review prompt tracking keys
+const FIRST_LAUNCH_DATE_KEY = 'firstLaunchDate';
+const LAUNCH_COUNT_KEY = 'launchCount';
+const HAS_SHOWN_REVIEW_PROMPT_KEY = 'hasShownReviewPrompt';
+
+export const ReviewPromptStorage = {
+  async incrementLaunchCount() {
+    const count = await StorageService.get<number>(LAUNCH_COUNT_KEY);
+    const newCount = (count ?? 0) + 1;
+    await StorageService.set(LAUNCH_COUNT_KEY, newCount);
+    return newCount;
+  },
+  async getLaunchCount() {
+    return (await StorageService.get<number>(LAUNCH_COUNT_KEY)) ?? 0;
+  },
+  async getFirstLaunchDate() {
+    return await StorageService.get<string>(FIRST_LAUNCH_DATE_KEY);
+  },
+  async setFirstLaunchDate(date: string) {
+    await StorageService.set(FIRST_LAUNCH_DATE_KEY, date);
+  },
+  async hasShownReviewPrompt() {
+    return (await StorageService.get<boolean>(HAS_SHOWN_REVIEW_PROMPT_KEY)) ?? false;
+  },
+  async setHasShownReviewPrompt() {
+    await StorageService.set(HAS_SHOWN_REVIEW_PROMPT_KEY, true);
+  },
+};
+
 // Export convenience functions
 export const storage = {
   set: StorageService.set,

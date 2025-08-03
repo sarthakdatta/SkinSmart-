@@ -1,7 +1,8 @@
 import { Ionicons } from '@expo/vector-icons';
 import { Stack, useRouter } from 'expo-router';
+import * as StoreReview from 'expo-store-review';
 import React, { useState } from 'react';
-import { Alert, ScrollView, StyleSheet, Switch, Text, TouchableOpacity, View } from 'react-native';
+import { Alert, Linking, ScrollView, StyleSheet, Switch, Text, TouchableOpacity, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { RoutineCard } from '../components/settings/RoutineCard';
 import { SettingsHeader } from '../components/settings/SettingsHeader';
@@ -210,20 +211,39 @@ export default function SettingsScreen() {
           <View style={styles.section}>
             <View style={styles.sectionHeader}>
               <Ionicons name="information-circle" size={24} color={colors.primary} />
-              <Text style={[styles.sectionTitle, { color: colors.text }]}>
-                App Information
-              </Text>
+              <Text style={[styles.sectionTitle, { color: colors.text }]}>App Info</Text>
             </View>
-            
-            <View style={[styles.infoItem, { backgroundColor: colors.card, borderColor: colors.border }]}>
-              <Text style={[styles.infoLabel, { color: colors.textSecondary }]}>Version</Text>
-              <Text style={[styles.infoValue, { color: colors.text }]}>1.0.0</Text>
-            </View>
-            
-            <View style={[styles.infoItem, { backgroundColor: colors.card, borderColor: colors.border }]}>
-              <Text style={[styles.infoLabel, { color: colors.textSecondary }]}>Build</Text>
-              <Text style={[styles.infoValue, { color: colors.text }]}>2024.1.0</Text>
-            </View>
+            {/* Feedback and Rate Us Buttons */}
+            <TouchableOpacity
+              style={[styles.settingItem, { backgroundColor: colors.card, borderColor: colors.border }]}
+              onPress={() => Linking.openURL('mailto:skinsmart96@gmail.com?subject=SkinSmart App Feedback')}
+              accessibilityLabel="Send Feedback"
+              accessibilityHint="Opens your email app to send feedback"
+            >
+              <View style={styles.settingInfo}>
+                <Text style={[styles.settingTitle, { color: colors.primary }]}>Send Feedback</Text>
+                <Text style={[styles.settingDescription, { color: colors.textSecondary }]}>Email us your thoughts or report a bug</Text>
+              </View>
+              <Ionicons name="mail" size={20} color={colors.primary} />
+            </TouchableOpacity>
+            <TouchableOpacity
+              style={[styles.settingItem, { backgroundColor: colors.card, borderColor: colors.border }]}
+              onPress={async () => {
+                if (await StoreReview.isAvailableAsync()) {
+                  StoreReview.requestReview();
+                } else {
+                  Alert.alert('Not Supported', 'App Store review is not available on this device.');
+                }
+              }}
+              accessibilityLabel="Rate Us"
+              accessibilityHint="Opens the App Store review prompt"
+            >
+              <View style={styles.settingInfo}>
+                <Text style={[styles.settingTitle, { color: colors.primary }]}>Rate Us</Text>
+                <Text style={[styles.settingDescription, { color: colors.textSecondary }]}>Leave a review on the App Store</Text>
+              </View>
+              <Ionicons name="star" size={20} color={colors.primary} />
+            </TouchableOpacity>
           </View>
         </ScrollView>
       </SafeAreaView>

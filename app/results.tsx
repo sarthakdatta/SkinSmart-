@@ -1,8 +1,9 @@
 import { Ionicons } from '@expo/vector-icons';
 import { LinearGradient } from 'expo-linear-gradient';
 import { Stack, useLocalSearchParams, useRouter } from 'expo-router';
+import * as StoreReview from 'expo-store-review';
 import React, { useEffect, useRef, useState } from 'react';
-import { Alert, ScrollView, StyleSheet, Text, View } from 'react-native';
+import { Alert, ScrollView, StyleSheet, Text, TouchableOpacity, View } from 'react-native';
 import { LoadingScreen } from '../components/results/LoadingScreen';
 import { ResultsHeader } from '../components/results/ResultsHeader';
 import { RoutineSection } from '../components/results/RoutineSection';
@@ -12,6 +13,7 @@ import { useTheme } from '../hooks/useTheme';
 import { aiService, SkincareRoutine } from '../services/ai';
 import { BORDER_RADIUS, FONT_SIZE, FONT_WEIGHT, SPACING } from '../utils/constants';
 import { haptics } from '../utils/haptics';
+import { ReviewPromptStorage } from '../utils/storage';
 
 export default function ResultsScreen() {
   const [isLoading, setIsLoading] = useState(true);
@@ -20,6 +22,7 @@ export default function ResultsScreen() {
   const [isSaving, setIsSaving] = useState(false);
   const [isSaved, setIsSaved] = useState(false);
   const hasGenerated = useRef(false);
+  const [showReviewPrompt, setShowReviewPrompt] = useState(false);
 
   const router = useRouter();
   const params = useLocalSearchParams();
@@ -68,6 +71,25 @@ export default function ResultsScreen() {
     generateRecommendations();
   }, [params, loadingSteps.length]);
 
+  useEffect(() => {
+    if (!isLoading && recommendations) {
+      (async () => {
+        // Check review prompt eligibility
+        const hasShown = await ReviewPromptStorage.hasShownReviewPrompt();
+        if (hasShown) return;
+        const launchCount = await ReviewPromptStorage.getLaunchCount();
+        const firstLaunch = await ReviewPromptStorage.getFirstLaunchDate();
+        if (!firstLaunch) return;
+        const daysSinceFirst = (Date.now() - new Date(firstLaunch).getTime()) / (1000 * 60 * 60 * 24);
+        if (launchCount >= 5 && daysSinceFirst >= 3) {
+          if (Math.random() < 0.5) {
+            setShowReviewPrompt(true);
+          }
+        }
+      })();
+    }
+  }, [isLoading, recommendations]);
+
   const saveRoutine = async () => {
     if (!recommendations || isSaving) return;
     
@@ -104,6 +126,14 @@ export default function ResultsScreen() {
   const shareRoutine = () => {
     haptics.button();
     Alert.alert('Share', 'Sharing functionality coming soon!');
+  };
+
+  const handleStarPress = async () => {
+    setShowReviewPrompt(false);
+    await ReviewPromptStorage.setHasShownReviewPrompt();
+    if (await StoreReview.isAvailableAsync()) {
+      StoreReview.requestReview();
+    }
   };
 
   if (isLoading) {
@@ -264,6 +294,38 @@ export default function ResultsScreen() {
         </ScrollView>
         {/* </SafeAreaView> */}
       </LinearGradient>
+      {showReviewPrompt && (
+        <View style={{
+          position: 'absolute',
+          top: 0,
+          left: 0,
+          right: 0,
+          bottom: 0,
+          backgroundColor: 'rgba(0,0,0,0.7)',
+          justifyContent: 'center',
+          alignItems: 'center',
+          zIndex: 1000,
+        }}>
+          <View style={{ backgroundColor: '#222', borderRadius: 16, padding: 24, alignItems: 'center', width: 300 }}>
+            <Text style={{ color: 'white', fontSize: 18, fontWeight: 'bold', marginBottom: 12, textAlign: 'center' }}>
+              Enjoying SkinSmart?
+            </Text>
+            <Text style={{ color: 'white', fontSize: 15, marginBottom: 20, textAlign: 'center' }}>
+              Tap a star to rate us on the App Store!
+            </Text>
+            <View style={{ flexDirection: 'row', marginBottom: 12 }}>
+              {[1,2,3,4,5].map((star) => (
+                <TouchableOpacity key={star} onPress={handleStarPress}>
+                  <Ionicons name="star" size={36} color="#FFD700" style={{ marginHorizontal: 4 }} />
+                </TouchableOpacity>
+              ))}
+            </View>
+            <TouchableOpacity onPress={() => setShowReviewPrompt(false)}>
+              <Text style={{ color: '#aaa', fontSize: 14, marginTop: 8 }}>Maybe later</Text>
+            </TouchableOpacity>
+          </View>
+        </View>
+      )}
     </>
   );
 }

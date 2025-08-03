@@ -12,6 +12,7 @@ import { useTheme } from '@/hooks/useTheme';
 import { OnboardingProvider, useOnboarding } from '../contexts/OnboardingContext';
 import { SavedRoutinesProvider } from '../contexts/SavedRoutinesContext';
 import { crashReporter } from '../services/crashReporting';
+import { ReviewPromptStorage } from '../utils/storage';
 
 // Initialize crash reporting
 crashReporter.init();
@@ -23,6 +24,17 @@ function AppContent() {
   const [loaded] = useFonts({
     SpaceMono: require('../assets/fonts/SpaceMono-Regular.ttf'),
   });
+
+  // Track launches and first launch date for review prompt
+  React.useEffect(() => {
+    (async () => {
+      await ReviewPromptStorage.incrementLaunchCount();
+      const firstLaunch = await ReviewPromptStorage.getFirstLaunchDate();
+      if (!firstLaunch) {
+        await ReviewPromptStorage.setFirstLaunchDate(new Date().toISOString());
+      }
+    })();
+  }, []);
 
   if (!loaded) {
     return null;

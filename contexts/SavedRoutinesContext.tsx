@@ -1,5 +1,6 @@
 import React, { createContext, ReactNode, useContext, useEffect, useState } from 'react';
-import { SavedRoutine, StorageService } from '../services/storage';
+import { SavedRoutine } from '../types';
+import { AppStorage } from '../utils/storage';
 
 interface SavedRoutinesContextType {
   savedRoutines: SavedRoutine[];
@@ -23,8 +24,8 @@ export const SavedRoutinesProvider: React.FC<SavedRoutinesProviderProps> = ({ ch
   const loadRoutines = async () => {
     try {
       setLoading(true);
-      const routines = await StorageService.getSavedRoutines();
-      setSavedRoutines(routines);
+      const routines = await AppStorage.getSavedRoutines();
+      setSavedRoutines(routines ?? []);
     } catch (error) {
       console.error('Error loading saved routines:', error);
     } finally {
@@ -34,7 +35,13 @@ export const SavedRoutinesProvider: React.FC<SavedRoutinesProviderProps> = ({ ch
 
   const saveRoutine = async (routine: Omit<SavedRoutine, 'id' | 'date'>): Promise<SavedRoutine> => {
     try {
-      const newRoutine = await StorageService.saveRoutine(routine);
+      // Generate id and date for the new routine
+      const newRoutine: SavedRoutine = {
+        ...routine,
+        id: Date.now().toString(),
+        date: new Date().toISOString().split('T')[0],
+      };
+      await AppStorage.saveRoutine(newRoutine);
       setSavedRoutines(prev => [newRoutine, ...prev]);
       return newRoutine;
     } catch (error) {
@@ -45,7 +52,7 @@ export const SavedRoutinesProvider: React.FC<SavedRoutinesProviderProps> = ({ ch
 
   const deleteRoutine = async (routineId: string): Promise<void> => {
     try {
-      await StorageService.deleteRoutine(routineId);
+      await AppStorage.deleteRoutine(routineId);
       setSavedRoutines(prev => prev.filter(routine => routine.id !== routineId));
     } catch (error) {
       console.error('Error deleting routine:', error);
@@ -59,7 +66,7 @@ export const SavedRoutinesProvider: React.FC<SavedRoutinesProviderProps> = ({ ch
 
   const clearAllRoutines = async (): Promise<void> => {
     try {
-      await StorageService.clearAllRoutines();
+      await AppStorage.clearSavedRoutines();
       setSavedRoutines([]);
     } catch (error) {
       console.error('Error clearing routines:', error);
