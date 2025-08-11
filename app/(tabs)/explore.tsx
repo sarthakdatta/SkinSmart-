@@ -11,7 +11,7 @@ import { Colors } from '@/constants/Colors';
 export default function TabTwoScreen() {
   return (
     <ParallaxScrollView
-      headerBackgroundColor={Colors.dark.background}
+      headerBackgroundColor={Colors.light.background}
       headerTitle="Explore">
       <ThemedView style={styles.titleContainer}>
         <ThemedText type="title">Explore</ThemedText>
@@ -59,10 +59,10 @@ export default function TabTwoScreen() {
           <ThemedText type="link">Learn more</ThemedText>
         </ExternalLink>
       </Collapsible>
-      <Collapsible title="Dark mode only">
+      <Collapsible title="Light mode only">
         <ThemedText>
-          This app is designed for dark mode only, providing a consistent and modern user experience. 
-          The theme system automatically applies dark mode colors throughout the app.
+          This app is designed for light mode only, providing a consistent and modern user experience. 
+          The theme system automatically applies light mode colors throughout the app.
         </ThemedText>
         <ExternalLink href="https://docs.expo.dev/develop/user-interface/color-themes/">
           <ThemedText type="link">Learn more</ThemedText>

@@ -103,10 +103,7 @@ export const LoadingScreen: React.FC<LoadingScreenProps> = ({
   });
 
   return (
-    <LinearGradient
-      colors={[colors.background, 'rgba(37, 99, 235, 0.05)', colors.background]}
-      style={styles.container}
-    >
+    <View style={[styles.container, { backgroundColor: colors.background }]}>
       <View style={styles.loadingContainer}>
         {/* Animated Logo with Glow */}
         <Animated.View
@@ -122,7 +119,7 @@ export const LoadingScreen: React.FC<LoadingScreenProps> = ({
           ]}
         >
           <LinearGradient
-            colors={['rgba(37, 99, 235, 0.2)', 'rgba(124, 58, 237, 0.1)', 'transparent']}
+            colors={['rgba(37, 99, 235, 0.1)', 'rgba(124, 58, 237, 0.05)', 'transparent']}
             style={styles.logoGlow}
           />
           <Image 
@@ -210,7 +207,7 @@ export const LoadingScreen: React.FC<LoadingScreenProps> = ({
           />
         </View>
       </View>
-    </LinearGradient>
+    </View>
   );
 };
 

@@ -18,7 +18,7 @@ export default function ThemeExample() {
           Modern Card
         </Text>
         <Text style={[styles.cardText, { color: colors.textSecondary }]}>
-          This card automatically adapts to light and dark mode using the new theme system.
+          This card automatically adapts to light mode using the new theme system.
         </Text>
         
         <View style={styles.buttonContainer}>
@@ -57,7 +57,7 @@ export default function ThemeExample() {
           Glass Effect Card
         </Text>
         <Text style={[styles.cardText, { color: colors.textSecondary }]}>
-          This card uses a glassmorphism effect that works in both light and dark modes.
+          This card uses a glassmorphism effect that works in light mode.
         </Text>
       </ModernCard>
     </View>

@@ -214,11 +214,7 @@ export default function SymptomsScreen() {
   return (
     <>
       <Stack.Screen options={{ headerShown: false }} />
-      <LinearGradient
-        colors={["#334d99", "#111827", "#111827"]} // Blue prominent at top 25%, then black
-        locations={[0, 0.25, 1]}
-        style={styles.container}
-      >
+      <View style={[styles.container, { backgroundColor: colors.background }]}>
         <SafeAreaView style={{ flex: 1 }}>
           {/* Enhanced Progress Bar */}
           <View style={styles.progressContainer}>
@@ -287,7 +283,7 @@ export default function SymptomsScreen() {
             )}
           </View>
         </SafeAreaView>
-      </LinearGradient>
+      </View>
     </>
   );
 }

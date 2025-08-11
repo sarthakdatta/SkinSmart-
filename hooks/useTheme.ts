@@ -1,6 +1,6 @@
 import { Colors } from '../constants/Colors';
 
-export type Theme = 'dark';
+export type Theme = 'light';
 
 export interface ThemeColors {
   // Background colors
@@ -52,17 +52,17 @@ export interface ThemeColors {
 }
 
 export function useTheme(): { theme: Theme; colors: ThemeColors } {
-  const theme: Theme = 'dark';
+  const theme: Theme = 'light';
   
   const colors: ThemeColors = {
     // Background colors
-    background: Colors.dark.background,
-    surface: Colors.dark.surface,
-    card: Colors.dark.card,
+    background: Colors.light.background,
+    surface: Colors.light.surface,
+    card: Colors.light.card,
     
     // Text colors
-    text: Colors.dark.text,
-    textSecondary: Colors.dark.textSecondary,
+    text: Colors.light.text,
+    textSecondary: Colors.light.textSecondary,
     
     // Interactive colors
     primary: Colors.primary,
@@ -76,13 +76,13 @@ export function useTheme(): { theme: Theme; colors: ThemeColors } {
     info: Colors.status.info,
     
     // Border and shadow
-    border: Colors.dark.border,
-    shadow: Colors.dark.shadow,
+    border: Colors.light.border,
+    shadow: Colors.light.shadow,
     
     // Icon colors
-    icon: Colors.dark.icon,
-    tabIconDefault: Colors.dark.tabIconDefault,
-    tabIconSelected: Colors.dark.tabIconSelected,
+    icon: Colors.light.icon,
+    tabIconDefault: Colors.light.tabIconDefault,
+    tabIconSelected: Colors.light.tabIconSelected,
     
     // Neutral colors
     neutral: Colors.neutral,
@@ -95,18 +95,18 @@ export function useTheme(): { theme: Theme; colors: ThemeColors } {
   return { theme, colors };
 }
 
-// Legacy hook for backward compatibility - always returns dark mode colors
+// Legacy hook for backward compatibility - always returns light mode colors
 export function useThemeColor(
   props: { light?: string; dark?: string },
-  colorName: keyof typeof Colors.dark
+  colorName: keyof typeof Colors.light
 ) {
   const { colors } = useTheme();
   
-  const colorFromProps = props.dark;
+  const colorFromProps = props.light;
   
   if (colorFromProps) {
     return colorFromProps;
   } else {
-    return Colors.dark[colorName];
+    return Colors.light[colorName];
   }
 } 

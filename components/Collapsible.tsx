@@ -12,7 +12,7 @@ interface CollapsibleProps {
 
 export default function Collapsible({ title, children, initiallyExpanded = false }: CollapsibleProps) {
   const [isExpanded, setIsExpanded] = useState(initiallyExpanded);
-  const theme = 'dark';
+  const theme = 'light';
 
   const toggleExpanded = () => {
     Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Light);
@@ -22,11 +22,11 @@ export default function Collapsible({ title, children, initiallyExpanded = false
   return (
     <View style={styles.container}>
       <TouchableOpacity style={styles.header} onPress={toggleExpanded}>
-        <Text style={[styles.title, { color: Colors.dark.text }]}>{title}</Text>
+        <Text style={[styles.title, { color: Colors.light.text }]}>{title}</Text>
         <Ionicons
           name={isExpanded ? 'chevron-up' : 'chevron-down'}
           size={20}
-          color={Colors.dark.text}
+          color={Colors.light.text}
         />
       </TouchableOpacity>
       
@@ -49,10 +49,10 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     paddingVertical: 12,
     paddingHorizontal: 16,
-    backgroundColor: Colors.dark.card,
+    backgroundColor: Colors.light.card,
     borderRadius: 8,
     borderWidth: 1,
-    borderColor: Colors.dark.border,
+    borderColor: Colors.light.border,
   },
   title: {
     fontSize: 16,

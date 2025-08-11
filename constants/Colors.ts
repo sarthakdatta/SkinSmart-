@@ -1,5 +1,5 @@
 /**
- * Modern color palette for SkinSmart - Dark Mode Only
+ * Modern color palette for SkinSmart - Light Mode Only
  * Deep ocean blue, soft lavender, and coral pink accents for a premium feel
  */
 
@@ -67,23 +67,23 @@ export const Colors = {
     info: infoBlue,
   },
   
-  // Dark Mode Only
-  dark: {
-    text: neutral50,
-    textSecondary: neutral300,
-    background: neutral900,
-    surface: neutral800,
-    card: neutral800,
+  // Light Mode Colors
+  light: {
+    text: neutral900,
+    textSecondary: neutral600,
+    background: neutral50,
+    surface: neutral100,
+    card: neutral100,
     tint: secondaryLavender,
-    icon: neutral300,
-    tabIconDefault: neutral500,
+    icon: neutral600,
+    tabIconDefault: neutral400,
     tabIconSelected: secondaryLavender,
-    border: neutral700,
-    shadow: 'rgba(0, 0, 0, 0.3)',
+    border: neutral200,
+    shadow: 'rgba(0, 0, 0, 0.1)',
   },
   
   // Legacy support (keeping for existing components)
   purple: secondaryLavender,
   purpleLight: '#A78BFA',
-  card: neutral800,
+  card: neutral100,
 };

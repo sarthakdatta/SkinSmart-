@@ -57,7 +57,8 @@
           "savePhotosPermission": "Allow SkinSmart to save photos to your library."
         }
       ],
-      "sentry-expo"
+      "sentry-expo",
+      "expo-font"
     ],
     "experiments": {
       "typedRoutes": true

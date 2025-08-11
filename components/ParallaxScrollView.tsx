@@ -27,7 +27,7 @@ interface ParallaxScrollViewProps {
 
 export default function ParallaxScrollView({
   children,
-  headerBackgroundColor = Colors.dark.background,
+  headerBackgroundColor = Colors.light.background,
   headerMinHeight = 60,
   headerMaxHeight = 200,
   headerTitle,
@@ -213,7 +213,7 @@ const styles = StyleSheet.create({
     right: 0,
     zIndex: 2,
     borderBottomWidth: 1,
-    borderBottomColor: Colors.dark.border,
+    borderBottomColor: Colors.light.border,
   },
   stickyHeaderContent: {
     flex: 1,

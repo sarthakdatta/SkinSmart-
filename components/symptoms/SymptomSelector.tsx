@@ -60,7 +60,7 @@ export const SymptomSelector: React.FC<SymptomSelectorProps> = ({
                     backgroundColor: isSelected
                       ? colors.primary + '18'
                       : colors.surface,
-                    borderColor: isSelected ? colors.primary : 'transparent',
+                    borderColor: isSelected ? colors.primary : colors.border,
                   },
                 ]}
               >
@@ -70,7 +70,7 @@ export const SymptomSelector: React.FC<SymptomSelectorProps> = ({
                     {
                       backgroundColor: isSelected
                         ? colors.primary
-                        : colors.neutral[800],
+                        : colors.neutral[200],
                     },
                   ]}
                 >

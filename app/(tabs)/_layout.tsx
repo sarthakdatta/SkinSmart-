@@ -10,7 +10,7 @@ export default function TabLayout() {
   return (
     <Tabs
       screenOptions={{
-        tabBarActiveTintColor: Colors.dark.tint,
+        tabBarActiveTintColor: Colors.light.tint,
         headerShown: false, // Ensure header is hidden for all tabs
         tabBarButton: HapticTab,
         tabBarBackground: TabBarBackground,

@@ -157,13 +157,7 @@ export default function ResultsScreen() {
   return (
     <>
       <Stack.Screen options={{ headerShown: false }} />
-      <LinearGradient
-        colors={["#334d99", "#111827", "#111827"]} // Blue prominent at top 25%, then black
-        locations={[0, 0.25, 1]}
-        style={styles.container}
-      >
-        {/* If you want to use SafeAreaView, wrap the content below in it, but do not set a backgroundColor */}
-        {/* <SafeAreaView style={{ flex: 1 }}> */}
+      <View style={[styles.container, { backgroundColor: colors.background }]}>
         <ScrollView style={styles.scrollView} showsVerticalScrollIndicator={false}>
           <ResultsHeader onShare={shareRoutine} />
 
@@ -292,8 +286,7 @@ export default function ResultsScreen() {
             />
           </View>
         </ScrollView>
-        {/* </SafeAreaView> */}
-      </LinearGradient>
+      </View>
       {showReviewPrompt && (
         <View style={{
           position: 'absolute',
@@ -306,14 +299,14 @@ export default function ResultsScreen() {
           alignItems: 'center',
           zIndex: 1000,
         }}>
-          <View style={{ backgroundColor: '#222', borderRadius: 16, padding: 24, alignItems: 'center', width: 300 }}>
-            <Text style={{ color: 'white', fontSize: 18, fontWeight: 'bold', marginBottom: 12, textAlign: 'center' }}>
+          <View style={[styles.reviewPrompt, { backgroundColor: colors.card }]}>
+            <Text style={[styles.reviewTitle, { color: colors.text }]}>
               Enjoying SkinSmart?
             </Text>
-            <Text style={{ color: 'white', fontSize: 15, marginBottom: 20, textAlign: 'center' }}>
+            <Text style={[styles.reviewText, { color: colors.textSecondary }]}>
               Tap a star to rate us on the App Store!
             </Text>
-            <View style={{ flexDirection: 'row', marginBottom: 12 }}>
+            <View style={styles.starsContainer}>
               {[1,2,3,4,5].map((star) => (
                 <TouchableOpacity key={star} onPress={handleStarPress}>
                   <Ionicons name="star" size={36} color="#FFD700" style={{ marginHorizontal: 4 }} />
@@ -321,7 +314,7 @@ export default function ResultsScreen() {
               ))}
             </View>
             <TouchableOpacity onPress={() => setShowReviewPrompt(false)}>
-              <Text style={{ color: '#aaa', fontSize: 14, marginTop: 8 }}>Maybe later</Text>
+              <Text style={[styles.maybeLater, { color: colors.textSecondary }]}>Maybe later</Text>
             </TouchableOpacity>
           </View>
         </View>
@@ -352,7 +345,7 @@ const styles = StyleSheet.create({
     marginBottom: SPACING.MD,
     shadowColor: '#000',
     shadowOffset: { width: 0, height: 4 },
-    shadowOpacity: 0.15,
+    shadowOpacity: 0.1,
     shadowRadius: 12,
     elevation: 6,
     overflow: 'hidden',
@@ -391,7 +384,7 @@ const styles = StyleSheet.create({
     marginBottom: SPACING.MD,
     shadowColor: '#000',
     shadowOffset: { width: 0, height: 4 },
-    shadowOpacity: 0.15,
+    shadowOpacity: 0.1,
     shadowRadius: 12,
     elevation: 6,
   },
@@ -422,7 +415,7 @@ const styles = StyleSheet.create({
     paddingVertical: SPACING.SM,
     borderRadius: BORDER_RADIUS.MD,
     borderWidth: 1,
-    borderColor: 'rgba(255, 255, 255, 0.1)',
+    borderColor: 'rgba(37, 99, 235, 0.2)',
   },
   symptomText: {
     fontSize: FONT_SIZE.SM,
@@ -435,7 +428,7 @@ const styles = StyleSheet.create({
     marginBottom: SPACING.MD,
     shadowColor: '#000',
     shadowOffset: { width: 0, height: 4 },
-    shadowOpacity: 0.15,
+    shadowOpacity: 0.1,
     shadowRadius: 12,
     elevation: 6,
   },
@@ -486,7 +479,7 @@ const styles = StyleSheet.create({
     marginBottom: SPACING.MD,
     shadowColor: '#000',
     shadowOffset: { width: 0, height: 4 },
-    shadowOpacity: 0.15,
+    shadowOpacity: 0.1,
     shadowRadius: 12,
     elevation: 6,
   },
@@ -514,5 +507,30 @@ const styles = StyleSheet.create({
   saveButtonContainer: {
     paddingHorizontal: SPACING.LG,
     paddingVertical: SPACING.LG,
+  },
+  reviewPrompt: {
+    borderRadius: 16,
+    padding: 24,
+    alignItems: 'center',
+    width: 300,
+  },
+  reviewTitle: {
+    fontSize: 18,
+    fontWeight: 'bold',
+    marginBottom: 12,
+    textAlign: 'center',
+  },
+  reviewText: {
+    fontSize: 15,
+    marginBottom: 20,
+    textAlign: 'center',
+  },
+  starsContainer: {
+    flexDirection: 'row',
+    marginBottom: 12,
+  },
+  maybeLater: {
+    fontSize: 14,
+    marginTop: 8,
   },
 }); 
